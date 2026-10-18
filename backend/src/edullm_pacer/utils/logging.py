@@ -25,7 +25,7 @@ def _configure_once() -> None:
     _loguru_logger.remove()  # drop default handler
     _loguru_logger.add(
         sys.stderr,
-        level=settings.log_level,
+        level=settings.log_level.upper(),
         format=(
             "<green>{time:YYYY-MM-DD HH:mm:ss}</green> | "
             "<level>{level: <8}</level> | "

@@ -3,7 +3,7 @@
 Uses the Groq API for fast, free LLM inference. Requires GROQ_API_KEY env var.
 Sign up free at console.groq.com.
 
-Default model: llama-3.1-70b-versatile (free tier, excellent quality)
+Default model: qwen/qwen3.8-27b
 """
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ class GroqGenerator(Generator):
 
     def __init__(
         self,
-        model_name: str = "llama-3.3-70b-versatile",
+        model_name: str = "qwen/qwen3.8-27b",
         api_key: str | None = None,
     ) -> None:
         self.name = model_name

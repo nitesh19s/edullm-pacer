@@ -31,7 +31,7 @@ from pydantic import BaseModel, Field
 
 from edullm_pacer.chunkers import get_chunker
 from edullm_pacer.embeddings import HashEmbedder, SentenceTransformerEmbedder
-from edullm_pacer.generation import AnthropicGenerator, DummyGenerator, GroqGenerator, Generator
+from edullm_pacer.generation import AnthropicGenerator, DummyGenerator, GroqGenerator, OpenAIGenerator, Generator
 from edullm_pacer.pipeline import RAGPipeline
 from edullm_pacer.schemas import ChunkingStrategy, Query
 from edullm_pacer.utils.logging import get_logger
@@ -82,12 +82,18 @@ _INDEX_DIR = Path(__file__).parents[4] / "data" / "index"
 async def lifespan(app: FastAPI):  # type: ignore[no-untyped-def]
     """Build the pipeline on startup, clean up on shutdown."""
     logger.info("Starting EduLLM-PACER API server")
-    if os.getenv("GROQ_API_KEY"):
+    if os.getenv("OPENAI_API_KEY"):
+        generator = OpenAIGenerator()
+        logger.info("Generator: OpenAI gpt-4o-mini")
+    elif os.getenv("GROQ_API_KEY"):
         generator = GroqGenerator()
+        logger.info("Generator: Groq")
     elif os.getenv("ANTHROPIC_API_KEY"):
         generator = AnthropicGenerator()
+        logger.info("Generator: Anthropic Claude")
     else:
         generator = DummyGenerator()
+        logger.warning("No LLM API key found — using DummyGenerator")
     embedder_model = os.getenv("EDULLM_EMBEDDER_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
     logger.info(f"Embedder: {embedder_model}")
     state.pipeline = build_default_pipeline(
@@ -219,6 +225,7 @@ class StatsResponse(BaseModel):
 
 
 @app.get("/")
+@app.get("/health")
 def root() -> dict[str, str]:
     return {"status": "ok", "service": "edullm-pacer", "version": "0.1.0"}
 

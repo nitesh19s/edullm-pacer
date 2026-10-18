@@ -6,7 +6,7 @@ ROOT="$(cd "$(dirname "$0")" && pwd)"
 
 # Load environment variables
 if [ -f "$ROOT/.env" ]; then
-    export $(grep -v '^#' "$ROOT/.env" | grep -v '^$' | xargs)
+    set -a && source "$ROOT/.env" && set +a
     echo "✅ Loaded .env"
 else
     echo "⚠️  No .env file found at $ROOT/.env"
@@ -22,7 +22,7 @@ sleep 1
 echo "🚀 Starting backend on http://localhost:8000 ..."
 cd "$ROOT/backend"
 # Note: to rebuild index use: ./backend/.venv/bin/python scripts/build_index.py --model BAAI/bge-large-en-v1.5
-.venv/bin/uvicorn edullm_pacer.api.server:app \
+PYTHONPATH=src .venv/bin/uvicorn edullm_pacer.api.server:app \
     --host 0.0.0.0 --port 8000 \
     > /tmp/edullm_backend.log 2>&1 &
 BACKEND_PID=$!

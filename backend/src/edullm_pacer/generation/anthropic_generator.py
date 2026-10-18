@@ -66,7 +66,6 @@ class AnthropicGenerator(Generator):
         message = client.messages.create(
             model=self.name,
             max_tokens=max_tokens,
-            temperature=temperature,
             system=self._system,
             messages=[{"role": "user", "content": prompt}],
         )

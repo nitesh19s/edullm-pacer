@@ -67,7 +67,7 @@ class EduLLMPlatform {
                 localStorage.setItem('edullm_api_key', DEFAULT_API_KEY);
             }
             this.apiClient = new EduLLMAPIClient({
-                baseURL: 'http://localhost:3000/api/v1',
+                baseURL: 'http://localhost:8000/api',
                 apiKey: savedKey,
                 timeout: 120000,  // 2 min — Ollama can be slow
                 retries: 1
@@ -543,69 +543,34 @@ class EduLLMPlatform {
             const startTime = Date.now();
 
             // ── Try backend RAG first ──────────────────────────────────────
-            if (this.backendAvailable && this.apiClient) {
-                try {
-                    const filters = this.getCurrentFilters();
-                    const casEnabled = document.getElementById('casToggle')?.checked !== false;
-                    const payload = {
-                        message,
-                        sessionId: this.backendSessionId || undefined,
-                        context: {
-                            subject:    filters.subject || undefined,
-                            grade:      filters.grade ? parseInt(filters.grade) : undefined,
-                            bloomLevel: this._inferBloomLevel(message)
-                        },
-                        retrievalConfig: { topK: 5, disableCAS: !casEnabled }
-                    };
+            try {
+                const filters = this.getCurrentFilters();
+                const res = await fetch('http://localhost:8000/api/query', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        query: message,
+                        k: 5,
+                        filters: filters.subject && filters.subject !== 'all'
+                            ? { subject: filters.subject } : null
+                    }),
+                    signal: AbortSignal.timeout(30000)
+                });
 
-                    const result = await this.apiClient.sendMessage(payload);
-
-                    if (result.success) {
-                        this.backendSessionId = result.data.sessionId;
-                        const msg = result.data.message;
-                        const ctx = result.data.retrievedContext || [];
-
-                        response = {
-                            text: msg.content,
-                            sources: ctx.map(c => ({
-                                label:          `NCERT ${c.metadata?.subject || 'Content'} Grade ${c.metadata?.grade || ''}${c.metadata?.chapter ? ' — ' + c.metadata.chapter : ''}`,
-                                cas:            c.cas,
-                                gradeMatch:     c.gradeMatch,
-                                prereqCoverage: c.prereqCoverage,
-                                bloomAlignment: c.bloomAlignment,
-                                similarity:     c.similarity
-                            })),
-                            confidence:   ctx.length > 0 ? 0.92 : 0.75,
-                            model:        msg.metadata?.model || 'llama3.2',
-                            responseTime: (msg.metadata?.responseTime || 0) / 1000,
-                            avgCAS:       msg.metadata?.avgCAS
-                        };
-
-                        this.statistics.avgResponseTime = response.responseTime;
-                        this.statistics.accuracyRate    = ctx.length > 0 ? 94 : 80;
-                        this.hideTypingIndicator();
-                        this.addMessageToChat(response.text, 'assistant', response.sources);
-
-                        // Auto-track as a learning interaction for progression analytics
-                        if (window.researchFeaturesManager) {
-                            const f = this.getCurrentFilters();
-                            window.researchFeaturesManager.trackLearningInteraction({
-                                conceptId:    message.trim().toLowerCase().replace(/\W+/g, '_').slice(0, 60),
-                                conceptName:  message.slice(0, 80),
-                                subject:      f.subject !== 'all' ? f.subject : 'General',
-                                grade:        f.grade ? parseInt(f.grade) : undefined,
-                                success:      true,
-                                responseTime: msg.metadata?.responseTime || 0,
-                                confidence:   ctx.length > 0 ? 0.92 : 0.75
-                            });
-                        }
-
-                        input.value = '';
-                        return;
-                    }
-                } catch (backendErr) {
-                    console.warn('⚠️ Backend RAG failed:', backendErr.message);
+                if (res.ok) {
+                    const data = await res.json();
+                    const sources = (data.sources || []).map(s => ({
+                        label: `NCERT ${s.subject || 'Content'} Grade ${s.grade || ''}`,
+                        subject: s.subject,
+                        grade: s.grade
+                    }));
+                    this.hideTypingIndicator();
+                    this.addMessageToChat(data.answer, 'assistant', sources);
+                    input.value = '';
+                    return;
                 }
+            } catch (backendErr) {
+                console.warn('⚠️ Backend RAG failed:', backendErr.message);
             }
             // ── End backend RAG ───────────────────────────────────────────
 
@@ -1803,7 +1768,7 @@ class EduLLMPlatform {
                 try {
                     if (!this.apiClient) {
                         this.apiClient = new EduLLMAPIClient({
-                            baseURL: 'http://localhost:3000/api/v1',
+                            baseURL: 'http://localhost:8000/api',
                             apiKey: localStorage.getItem('edullm_api_key') || ''
                         });
                     }
