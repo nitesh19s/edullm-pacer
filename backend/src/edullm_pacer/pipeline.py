@@ -124,6 +124,7 @@ class RAGPipeline:
                 "prompt": gen_out.prompt_tokens or 0,
                 "completion": gen_out.completion_tokens or 0,
             },
+            extra=gen_out.extra,
         )
         total_ms = (time.perf_counter() - overall_start) * 1000.0
 

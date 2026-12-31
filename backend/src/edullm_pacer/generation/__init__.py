@@ -18,6 +18,7 @@ from edullm_pacer.generation.anthropic_generator import AnthropicGenerator
 from edullm_pacer.generation.dummy import DummyGenerator
 from edullm_pacer.generation.groq_generator import GroqGenerator
 from edullm_pacer.generation.hf_local import HFLocalGenerator
+from edullm_pacer.generation.ollama_generator import OllamaGenerator
 from edullm_pacer.generation.openai_generator import OpenAIGenerator
 from edullm_pacer.generation.prompt import DEFAULT_SYSTEM, build_rag_prompt
 
@@ -29,6 +30,7 @@ __all__ = [
     "Generator",
     "GroqGenerator",
     "HFLocalGenerator",
+    "OllamaGenerator",
     "OpenAIGenerator",
     "available_generator_backends",
     "build_rag_prompt",

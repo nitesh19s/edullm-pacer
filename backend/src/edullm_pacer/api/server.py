@@ -31,10 +31,11 @@ from pydantic import BaseModel, Field
 
 from edullm_pacer.chunkers import get_chunker
 from edullm_pacer.embeddings import HashEmbedder, SentenceTransformerEmbedder
-from edullm_pacer.generation import AnthropicGenerator, DummyGenerator, GroqGenerator, OpenAIGenerator, Generator
+from edullm_pacer.generation import AnthropicGenerator, DummyGenerator, GroqGenerator, OllamaGenerator, OpenAIGenerator, Generator
 from edullm_pacer.pipeline import RAGPipeline
 from edullm_pacer.schemas import ChunkingStrategy, Query
 from edullm_pacer.utils.logging import get_logger
+from edullm_pacer.utils.research_logger import ResearchLogger
 
 logger = get_logger(__name__)
 
@@ -46,6 +47,7 @@ logger = get_logger(__name__)
 
 class AppState:
     pipeline: RAGPipeline | None = None
+    research_logger: ResearchLogger | None = None
     stats = {
         "total_queries": 0,
         "total_latency_ms": 0.0,
@@ -82,7 +84,13 @@ _INDEX_DIR = Path(__file__).parents[4] / "data" / "index"
 async def lifespan(app: FastAPI):  # type: ignore[no-untyped-def]
     """Build the pipeline on startup, clean up on shutdown."""
     logger.info("Starting EduLLM-PACER API server")
-    if os.getenv("OPENAI_API_KEY"):
+    provider = os.getenv("LLM_PROVIDER", "").lower()
+    if provider == "ollama":
+        generator = OllamaGenerator()
+        logger.info(f"Generator: Ollama ({generator.name})")
+        state.research_logger = ResearchLogger()
+        logger.info(f"Research logger active: {state.research_logger._path}")
+    elif os.getenv("OPENAI_API_KEY"):
         generator = OpenAIGenerator()
         logger.info("Generator: OpenAI gpt-4o-mini")
     elif os.getenv("GROQ_API_KEY"):
@@ -146,6 +154,11 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+from edullm_pacer.api.ollama_routes import router as ollama_router  # noqa: E402
+from edullm_pacer.api.task_routes import router as task_router      # noqa: E402
+app.include_router(ollama_router)
+app.include_router(task_router)
+
 # Mount the bundled web UI so the server is self-contained for demos.
 _STATIC_DIR = Path(__file__).parent / "static"
 if _STATIC_DIR.exists():
@@ -206,6 +219,7 @@ class CitedSource(BaseModel):
 class QueryResponse(BaseModel):
     answer: str
     sources: list[CitedSource]
+    model_name: str | None = None
     retrieval_latency_ms: float | None = None
     generation_latency_ms: float | None = None
     total_latency_ms: float
@@ -324,8 +338,19 @@ def query_endpoint(req: QueryRequest) -> QueryResponse:
     q = Query(query_id=f"q_{state.stats['total_queries']}", text=query_text)
     metadata_filter = req.filters.to_metadata_filter() if req.filters else None
 
+    # Thinking models (e.g. gemma4) need substantial headroom beyond the
+    # answer tokens; 2048 covers the thinking trace + a full answer.
+    # Use the generator's own configured temperature for reproducibility.
+    if isinstance(state.pipeline.generator, OllamaGenerator):
+        max_tokens   = 2048
+        temperature  = state.pipeline.generator._temperature
+    else:
+        max_tokens   = 512
+        temperature  = 0.2
+
     try:
-        result = state.pipeline.ask(q, k=req.k, metadata_filter=metadata_filter)
+        result = state.pipeline.ask(q, k=req.k, metadata_filter=metadata_filter,
+                                    max_tokens=max_tokens, temperature=temperature)
     except Exception as exc:  # noqa: BLE001
         logger.exception("Query failed")
         raise HTTPException(500, f"Query failed: {exc}") from exc
@@ -333,6 +358,28 @@ def query_endpoint(req: QueryRequest) -> QueryResponse:
     # Update stats.
     state.stats["total_queries"] += 1
     state.stats["total_latency_ms"] += result.total_latency_ms
+
+    # Research logging (Ollama runs only — extra is empty for cloud generators).
+    if state.research_logger is not None:
+        gen_extra = result.generation.extra
+        try:
+            state.research_logger.log(
+                question_id=q.query_id,
+                question=req.query,
+                model_tag=result.generation.model_name,
+                embedding_model=state.pipeline.embedder.name,
+                chunk_ids=[r.chunk.chunk_id for r in result.retrieval.retrieved],
+                answer=result.generation.answer,
+                latency_ms=result.generation.latency_ms,
+                prompt_tokens=result.generation.token_usage.get("prompt"),
+                completion_tokens=result.generation.token_usage.get("completion"),
+                model_digest=gen_extra.get("model_digest"),
+                num_ctx=gen_extra.get("num_ctx"),
+                temperature=gen_extra.get("temperature"),
+                seed=gen_extra.get("seed"),
+            )
+        except Exception as log_exc:
+            logger.warning(f"Research logger failed (non-fatal): {log_exc}")
 
     sources = []
     for i, r in enumerate(result.retrieval.retrieved, start=1):
@@ -351,6 +398,7 @@ def query_endpoint(req: QueryRequest) -> QueryResponse:
     return QueryResponse(
         answer=result.generation.answer,
         sources=sources,
+        model_name=result.generation.model_name,
         retrieval_latency_ms=result.retrieval.latency_ms,
         generation_latency_ms=result.generation.latency_ms,
         total_latency_ms=result.total_latency_ms,

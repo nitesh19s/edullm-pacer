@@ -179,6 +179,7 @@ class GenerationResult(BaseModel):
     model_name: str
     latency_ms: float | None = None
     token_usage: dict[str, int] = Field(default_factory=dict)
+    extra: dict[str, Any] = Field(default_factory=dict)
 
 
 # --------------------------------------------------------------------------

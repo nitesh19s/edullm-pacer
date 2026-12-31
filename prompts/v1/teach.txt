@@ -1,0 +1,9 @@
+{style_instruction}
+
+Topic / Chapter: {chapter}
+Student question: {query}
+
+Write a clear, well-structured explanation aimed at the student's level.
+- Use at least one context citation per paragraph.
+- Keep language accessible and encouraging.
+- End with a one-sentence summary beginning with "In summary:".

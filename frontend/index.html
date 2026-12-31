@@ -219,6 +219,10 @@
                             ⚪ Checking...
                         </span>
                     </div>
+                    <div class="health-indicator" style="margin-left: 1.5rem;">
+                        <span class="health-label">Local model:</span>
+                        <span id="ollamaStatus" style="font-size: 0.85rem; font-weight: 500;">⚪ Checking...</span>
+                    </div>
                     <div class="quick-actions">
                         <button class="btn-quick" onclick="window.eduLLM.switchSection('rag')">
                             <i class="fas fa-comments"></i> Quick Chat
@@ -682,6 +686,82 @@
                         </div>
                         <div id="sessionHistoryList" class="session-history-list">
                             <p class="text-muted" style="padding:8px 12px;font-size:0.82rem">Loading...</p>
+                        </div>
+                    </div>
+
+                    <!-- Model selector bar -->
+                    <div class="model-selector-bar" style="display:flex;align-items:center;gap:0.75rem;padding:0.5rem 1rem;border-top:1px solid hsl(var(--border));background:hsl(var(--muted)/0.3);">
+                        <label for="ollamaModelSelect" style="font-size:0.8rem;color:hsl(var(--muted-foreground));white-space:nowrap;">
+                            <i class="fas fa-microchip"></i> Local model:
+                        </label>
+                        <select id="ollamaModelSelect" style="font-size:0.8rem;padding:0.2rem 0.5rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));cursor:pointer;" title="Select local Ollama model">
+                            <option value="">— cloud (default) —</option>
+                            <option value="gemma4:12b">gemma4:12b (main)</option>
+                            <option value="gemma4:e4b">gemma4:e4b (low-resource)</option>
+                            <option value="ornith-1.5:9b">ornith-1.5:9b (comparison)</option>
+                        </select>
+                        <span id="ollamaModelBadge" style="font-size:0.75rem;color:hsl(var(--muted-foreground));"></span>
+                    </div>
+
+                    <!-- Task Toolbar (Master Spec v1) -->
+                    <div id="taskToolbar" style="border-top:1px solid hsl(var(--border));background:hsl(var(--muted)/0.2);padding:0.5rem 1rem;display:flex;flex-wrap:wrap;align-items:flex-start;gap:0.6rem;">
+                        <div style="display:flex;align-items:center;gap:0.4rem;">
+                            <label for="taskSelect" style="font-size:0.78rem;color:hsl(var(--muted-foreground));white-space:nowrap;">
+                                <i class="fas fa-tasks"></i> Task:
+                            </label>
+                            <select id="taskSelect" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));">
+                                <option value="">— chat (default) —</option>
+                                <option value="teach">Teach</option>
+                                <option value="lesson_plan">Lesson Plan</option>
+                                <option value="questions">Generate Questions</option>
+                                <option value="feedback">Give Feedback</option>
+                            </select>
+                        </div>
+                        <div id="taskChapterRow" style="display:none;align-items:center;gap:0.4rem;">
+                            <label for="taskChapter" style="font-size:0.78rem;color:hsl(var(--muted-foreground));white-space:nowrap;">Chapter:</label>
+                            <input id="taskChapter" type="text" placeholder="e.g. Acids &amp; Bases" style="font-size:0.8rem;padding:0.2rem 0.5rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));width:140px;">
+                        </div>
+                        <div id="taskStyleRow" style="display:none;align-items:center;gap:0.4rem;">
+                            <label for="taskStyle" style="font-size:0.78rem;color:hsl(var(--muted-foreground));">Style:</label>
+                            <select id="taskStyle" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));">
+                                <option value="direct">Direct</option>
+                                <option value="socratic">Socratic</option>
+                                <option value="story">Story</option>
+                            </select>
+                        </div>
+                        <div id="taskPlanRow" style="display:none;align-items:center;gap:0.4rem;flex-wrap:wrap;">
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));">Minutes:</label>
+                            <input id="taskMinutes" type="number" min="10" max="120" value="40" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));width:52px;">
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));">Class size:</label>
+                            <input id="taskClassSize" type="text" value="30" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));width:46px;">
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));">Resources:</label>
+                            <input id="taskResources" type="text" value="textbook, blackboard" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));width:140px;">
+                        </div>
+                        <div id="taskQuestionsRow" style="display:none;align-items:center;gap:0.4rem;flex-wrap:wrap;">
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));">Count:</label>
+                            <input id="taskN" type="number" min="1" max="20" value="5" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));width:46px;">
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));">Types:</label>
+                            <select id="taskQTypes" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));">
+                                <option value="MCQ">MCQ</option>
+                                <option value="SAQ">SAQ</option>
+                                <option value="LAQ">LAQ</option>
+                                <option value="MCQ, SAQ">MCQ + SAQ</option>
+                            </select>
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));">Difficulty:</label>
+                            <select id="taskDifficulty" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));">
+                                <option value="easy">Easy</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="hard">Hard</option>
+                                <option value="mixed">Mixed</option>
+                            </select>
+                        </div>
+                        <div id="taskFeedbackRow" style="display:none;align-items:flex-start;gap:0.4rem;flex-wrap:wrap;width:100%;">
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));white-space:nowrap;padding-top:3px;">Marks:</label>
+                            <input id="taskMarks" type="text" value="5" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));width:46px;">
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));white-space:nowrap;padding-top:3px;">Rubric:</label>
+                            <input id="taskRubric" type="text" placeholder="optional rubric…" style="font-size:0.8rem;padding:0.2rem 0.4rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));flex:1;min-width:120px;">
+                            <label style="font-size:0.78rem;color:hsl(var(--muted-foreground));padding-top:3px;">Student answer:</label>
+                            <textarea id="taskStudentAnswer" rows="2" placeholder="Paste the student's answer here…" style="font-size:0.8rem;padding:0.3rem 0.5rem;border-radius:4px;border:1px solid hsl(var(--border));background:hsl(var(--background));color:hsl(var(--foreground));width:100%;resize:vertical;"></textarea>
                         </div>
                     </div>
 

@@ -94,6 +94,13 @@ class EduLLMPlatform {
             console.warn('⚠️ Backend init failed:', e.message);
         }
 
+        // ── Ollama local model check ──────────────────────────────────────
+        this._ollamaSelectedModel = '';
+        this._initOllama();
+
+        // ── Task toolbar (Master Spec v1) ─────────────────────────────────
+        this._initTaskToolbar();
+
         this.bindEvents();
         this.initializeStatistics();
         this.generateSampleChunks();
@@ -515,6 +522,128 @@ class EduLLMPlatform {
         setInterval(() => this.fetchBackendStats(), 30000);
     }
 
+    // ── Ollama integration ────────────────────────────────────────────────
+
+    async _initOllama() {
+        const statusEl = document.getElementById('ollamaStatus');
+        const selectEl = document.getElementById('ollamaModelSelect');
+        const badgeEl  = document.getElementById('ollamaModelBadge');
+
+        const BASE = 'http://localhost:8000';
+
+        const setStatus = (online, label) => {
+            if (!statusEl) return;
+            statusEl.textContent = online ? `🟢 ${label}` : `🔴 ${label}`;
+            statusEl.style.color = online
+                ? 'hsl(142 76% 36%)'
+                : 'hsl(0 72% 51%)';
+        };
+
+        try {
+            const res = await fetch(`${BASE}/api/ollama/health`, { signal: AbortSignal.timeout(4000) });
+            if (res.ok) {
+                const data = await res.json();
+                setStatus(true, `connected (${data.default_model || 'ollama'})`);
+
+                // Populate selector with installed+allowed models.
+                const modRes = await fetch(`${BASE}/api/ollama/models`, { signal: AbortSignal.timeout(4000) });
+                if (modRes.ok) {
+                    const modData = await modRes.json();
+                    const installed = modData.generation?.installed || [];
+                    if (selectEl) {
+                        // Keep the "cloud (default)" option, add installed models.
+                        while (selectEl.options.length > 1) selectEl.remove(1);
+                        for (const name of installed) {
+                            const opt = document.createElement('option');
+                            opt.value = name;
+                            const labels = {
+                                'gemma4:12b': 'gemma4:12b (main)',
+                                'gemma4:e4b': 'gemma4:e4b (low-resource)',
+                                'ornith-1.5:9b': 'ornith-1.5:9b (comparison)',
+                            };
+                            opt.textContent = labels[name] || name;
+                            selectEl.appendChild(opt);
+                        }
+                    }
+                }
+            } else {
+                setStatus(false, 'offline');
+            }
+        } catch {
+            setStatus(false, 'offline');
+        }
+
+        // Wire model selector.
+        if (selectEl) {
+            selectEl.addEventListener('change', () => {
+                this._ollamaSelectedModel = selectEl.value;
+                if (badgeEl) {
+                    badgeEl.textContent = selectEl.value
+                        ? `Using local: ${selectEl.value}`
+                        : '';
+                }
+            });
+        }
+    }
+
+    // Returns the model override header value for fetch calls, or null.
+    _ollamaModelHeader() {
+        return this._ollamaSelectedModel || null;
+    }
+
+    _initTaskToolbar() {
+        const sel = document.getElementById('taskSelect');
+        if (!sel) return;
+
+        const rows = {
+            chapter:   document.getElementById('taskChapterRow'),
+            style:     document.getElementById('taskStyleRow'),
+            plan:      document.getElementById('taskPlanRow'),
+            questions: document.getElementById('taskQuestionsRow'),
+            feedback:  document.getElementById('taskFeedbackRow'),
+        };
+
+        const show = (el) => { if (el) el.style.display = 'flex'; };
+        const hide = (el) => { if (el) el.style.display = 'none'; };
+
+        const update = () => {
+            const task = sel.value;
+            // Hide all task-specific rows first.
+            Object.values(rows).forEach(hide);
+            if (!task) return;
+            // Chapter shown for every task.
+            show(rows.chapter);
+            if (task === 'teach')        show(rows.style);
+            if (task === 'lesson_plan')  show(rows.plan);
+            if (task === 'questions')    show(rows.questions);
+            if (task === 'feedback')     show(rows.feedback);
+        };
+
+        sel.addEventListener('change', update);
+        update();
+    }
+
+    _currentTask() {
+        const sel = document.getElementById('taskSelect');
+        return sel ? sel.value : '';
+    }
+
+    _taskParams() {
+        return {
+            chapter:        document.getElementById('taskChapter')?.value       || '',
+            style:          document.getElementById('taskStyle')?.value         || 'direct',
+            minutes:        parseInt(document.getElementById('taskMinutes')?.value) || 40,
+            size:           document.getElementById('taskClassSize')?.value     || '30',
+            resources:      document.getElementById('taskResources')?.value     || 'textbook, blackboard',
+            n:              parseInt(document.getElementById('taskN')?.value)   || 5,
+            types:          document.getElementById('taskQTypes')?.value        || 'MCQ',
+            difficulty:     document.getElementById('taskDifficulty')?.value    || 'medium',
+            student_answer: document.getElementById('taskStudentAnswer')?.value || '',
+            marks:          document.getElementById('taskMarks')?.value         || '5',
+            rubric:         document.getElementById('taskRubric')?.value        || '',
+        };
+    }
+
     async sendMessage() {
         try {
             const input = document.getElementById('chatInput');
@@ -542,20 +671,60 @@ class EduLLMPlatform {
             let response;
             const startTime = Date.now();
 
-            // ── Try backend RAG first ──────────────────────────────────────
+            // ── Try backend RAG / task first ──────────────────────────────
             try {
                 const filters = this.getCurrentFilters();
-                const res = await fetch('http://localhost:8000/api/query', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        query: message,
-                        k: 5,
-                        filters: filters.subject && filters.subject !== 'all'
-                            ? { subject: filters.subject } : null
-                    }),
-                    signal: AbortSignal.timeout(30000)
-                });
+                const reqHeaders = { 'Content-Type': 'application/json' };
+                const ollamaModel = this._ollamaModelHeader();
+                if (ollamaModel) reqHeaders['X-Ollama-Model'] = ollamaModel;
+
+                const task = this._currentTask();
+                let res;
+
+                if (task) {
+                    // ── Master Spec v1 task endpoint ──
+                    const tp = this._taskParams();
+                    const lang = document.getElementById('languageSelect')?.value || 'en';
+                    res = await fetch('http://localhost:8000/api/task', {
+                        method: 'POST',
+                        headers: reqHeaders,
+                        body: JSON.stringify({
+                            task,
+                            query: message,
+                            k: 5,
+                            language: lang,
+                            filters: filters.subject && filters.subject !== 'all'
+                                ? { subject: filters.subject } : null,
+                            subject: filters.subject !== 'all' ? (filters.subject || '') : '',
+                            grade:   filters.grade   !== 'all' ? (filters.grade   || '') : '',
+                            chapter:        tp.chapter,
+                            style:          tp.style,
+                            minutes:        tp.minutes,
+                            size:           tp.size,
+                            resources:      tp.resources,
+                            n:              tp.n,
+                            types:          tp.types,
+                            difficulty:     tp.difficulty,
+                            student_answer: tp.student_answer,
+                            marks:          tp.marks,
+                            rubric:         tp.rubric,
+                        }),
+                        signal: AbortSignal.timeout(60000)
+                    });
+                } else {
+                    // ── Baseline RAG ──
+                    res = await fetch('http://localhost:8000/api/query', {
+                        method: 'POST',
+                        headers: reqHeaders,
+                        body: JSON.stringify({
+                            query: message,
+                            k: 5,
+                            filters: filters.subject && filters.subject !== 'all'
+                                ? { subject: filters.subject } : null
+                        }),
+                        signal: AbortSignal.timeout(30000)
+                    });
+                }
 
                 if (res.ok) {
                     const data = await res.json();
@@ -564,15 +733,25 @@ class EduLLMPlatform {
                         subject: s.subject,
                         grade: s.grade
                     }));
+                    const modelTag = data.model_name || (ollamaModel ? ollamaModel : null);
+                    const checkBadge = (() => {
+                        if (!data.check_results) return '';
+                        const all = Object.values(data.check_results);
+                        const failed = all.filter(r => !r.passed);
+                        if (!failed.length) return '';
+                        return `\n\n⚠️ Check notices: ${failed.map(r => r.details).join('; ')}`;
+                    })();
+                    const taskBadge = data.task ? ` [${data.task}]` : '';
+                    const attribution = modelTag ? `\n\n*— ${modelTag}${taskBadge}*` : '';
                     this.hideTypingIndicator();
-                    this.addMessageToChat(data.answer, 'assistant', sources);
+                    this.addMessageToChat(data.answer + checkBadge + attribution, 'assistant', sources);
                     input.value = '';
                     return;
                 }
             } catch (backendErr) {
                 console.warn('⚠️ Backend RAG failed:', backendErr.message);
             }
-            // ── End backend RAG ───────────────────────────────────────────
+            // ── End backend RAG / task ────────────────────────────────────
 
             // Check if LLM is configured
             if (window.llmService && window.llmService.isConfigured) {

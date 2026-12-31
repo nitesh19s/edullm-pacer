@@ -1,0 +1,17 @@
+A student has answered the following question. Provide constructive, encouraging feedback.
+
+Question: {query}
+
+Student's answer:
+{student_answer}
+
+Marks available: {marks}
+Marking rubric: {rubric}
+
+Structure your feedback as follows:
+1. **Score**: Awarded marks / {marks} — give a brief justification.
+2. **Strengths**: What the student understood correctly (cite relevant context passages).
+3. **Gaps / Misconceptions**: What is missing or incorrect, with corrections (cite context).
+4. **One improvement tip**: A single, actionable suggestion for the student.
+
+Address the student directly (use "you"). Be supportive and specific.
