@@ -34,7 +34,8 @@ data/db/*.db-wal
 data/raw/ncert-pdfs/**/*.pdf
 data/raw/ncert-pdfs/**/*.jpg
 data/raw/ncert-pdfs/**/*.DS_Store
-data/benchmark/
+data/benchmark/*
+!data/benchmark/eval_100.csv
 data/labels/
 data/index/
 
