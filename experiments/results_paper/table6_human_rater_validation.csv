@@ -1,4 +1,8 @@
 metric,dimension,value
-pearson_H1_vs_Groq_Llama-3.3-70B,overall,0.228
-pearson_H1_vs_Groq_Llama-3.1-8B,overall,0.232
-pearson_H1_vs_Gemini_2.5_Flash,overall,0.129
+cohen_kappa_h1_h2,grade_match,0.526
+cohen_kappa_h1_h2,prereq_coverage,0.546
+cohen_kappa_h1_h2,bloom_fit,0.582
+cohen_kappa_h1_h2,overall_mean,0.551
+pearson_H1_vs_gemma4:12b_(Ollama),overall,0.722
+pearson_H2_vs_gemma4:12b_(Ollama),overall,0.722
+pearson_avg_human_vs_gemma4:12b_(Ollama),overall,0.745

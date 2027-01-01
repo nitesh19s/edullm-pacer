@@ -42,6 +42,26 @@ class Settings(BaseSettings):
     default_generator: str = "meta-llama/Llama-3.1-8B-Instruct"
     log_level: str = "INFO"
 
+    # --- LLM provider selection ---
+    # Set LLM_PROVIDER=ollama to use local Ollama instead of cloud APIs.
+    # Cloud providers are still selected by their API key env vars when
+    # LLM_PROVIDER is not set (existing behaviour is preserved).
+    llm_provider: str | None = None
+
+    # --- Ollama (local LLM) ---
+    ollama_base_url: str = "http://localhost:11434"
+    ollama_model: str = "gemma4:12b"
+    ollama_num_ctx: int = 16384
+    ollama_temperature: float = 0.0
+    ollama_seed: int = 42
+    ollama_timeout: int = 300          # seconds
+
+    # --- Ollama embeddings (optional, off by default) ---
+    ollama_embed_model: str = "embeddinggemma-2:740m"
+    ollama_embed_index_dir: Path = Field(default=Path("./data/index_ollama"))
+    ollama_embed_query_prefix: str = ""
+    ollama_embed_doc_prefix: str = ""
+
     # --- Derived paths ---
     @property
     def raw_dir(self) -> Path:

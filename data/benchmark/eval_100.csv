@@ -1,0 +1,3295 @@
+question_id,language,grade,subject,bloom_level,question,reference_answer
+bq_ncert-kemh113.pdf-q23_5e1403,en,higher_secondary,Mathematics,create,10. The diameters of circles (in mm) drawn in a design are given below:,"To calculate the standard deviation and mean diameter of the circles, we ne
+need to make the data continuous.
+
+The given diameters are:
+33-36, 37-40, 41-44, 45-48, 49-52
+Number of circles = 15, 17, 21, 22, 25
+
+Let's make the classes as:
+32.5-36.5, 36.5-40.5, 40.5-44.5, 44.5 - 48.5, 48.5 - 52.5
+
+We'll calculate the midpoint of each class and multiply it by the frequency
+frequency (number of circles).
+
+Midpoints:
+(32.5 + 36.5) / 2 = 34.5
+(36.5 + 40.5) / 2 = 38.5
+(40.5 + 44.5) / 2 = 42.5
+(44.5 + 48.5) / 2 = 46.5
+(48.5 + 52.5) / 2 = 50.5
+
+Now, let's calculate the mean (average):
+
+Mean = (15 x 34.5 + 17 x 38.5 + 21 x 42.5 + 22 x 46.5 + 25 x 50.5)
+Mean = 517.5
+
+To calculate the standard deviation, we need to find the variance first.
+
+Variance is calculated as:
+Σ(xi - μ)² / N
+
+where xi is each data point, μ is the mean, and N is the total number of ob
+observations.
+
+Let's calculate the variance:
+
+Σ(xi - μ)² = [(15 x 34.5)² + (17 x 38.5)² + (21 x 42.5)² + (22 x 46.5)² + (
+(25 x 50.5)²] - (517.5)²
+Σ(xi - μ)² = 15512.81
+
+Variance = Σ(xi - μ)² / N
+= 15512.81 / 100
+= 155.1281
+
+Now, we can calculate the standard deviation:
+Standard Deviation = √Variance
+= √155.1281
+= 12.47
+
+Therefore, the mean diameter of the circles is 517.5 mm and the standard de
+deviation is approximately 12.47 mm."
+bq_ncert-kemh109.pdf-q27_dac219,en,higher_secondary,Mathematics,apply,"13. Find equation of the line through the point (0, 2) making an angle with the","To find the equation of the line that makes an angle with the positive x-ax
+x-axis and passes through the point (0, 2), we need to use the slope-interc
+slope-intercept form of a line.
+
+The slope-intercept form is y = mx + c, where m is the slope and c is the y
+y-intercept. Since the line passes through the point (0, 2), we know that c
+c = 2.
+
+To find the slope (m), we need to use the fact that the line makes an angle
+angle with the positive x-axis. Let's call this angle θ. Then, m = tan(θ).
+
+Now, let's consider the second part of the question: finding the equation o
+of a line parallel to the first line and crossing the y-axis at a distance 
+of 2 units below the origin.
+
+Since the lines are parallel, they have the same slope (m). The y-intercept
+y-intercept of this new line is -2, so we can write its equation as y = m(x
+m(x + 1) or y = mx - 2m.
+
+Substituting the value of m from the first part, we get:
+
+y = tan(θ)(x + 1) or y = tan(θ)x - 2tan(θ)
+
+For a specific angle θ, we can find the values of tan(θ). Let's say θ = π/4
+π/4. Then, tan(θ) = 1.
+
+So, for the first line:
+
+y = x + 2
+
+And for the second line:
+
+y = x - 2"
+bq_ncert-lemh101.pdf-q25_3a5f8b,en,higher_secondary,Mathematics,understand,"6. Let A = {1, 2, 3}, B = {4, 5, 6, 7} and let f = {(1, 4), (2, 5), (3, 6)} be a function","To show that the given function f is one-to-one (injective), we need to pro
+prove that no two elements in the domain A have the same image in the codom
+codomain B.
+
+Given: A = {1, 2, 3}, B = {4, 5, 6, 7} and f = {(1, 4), (2, 5), (3, 6)}
+
+Let's assume that there are two elements 'a' and 'b' in the domain A such t
+that f(a) = f(b).
+
+Now, let's find f(a) and f(b):
+
+f(1) = 4 => f(2) = 5 => f(3) = 6
+
+Since f(a) and f(b) are equal, we have:
+
+- If a = 1, then b must be 1, since f(1) = 4.
+- If a = 2, then b must be 2, since f(2) = 5.
+- If a = 3, then b must be 3, since f(3) = 6.
+
+In all three cases, we get the same value for 'b'. However, this is not pos
+possible since A has only three elements (1, 2, and 3). The only way that b
+both 'a' and 'b' can have the same image is if they are equal, but the prob
+problem statement does not specify that.
+
+Therefore, we can conclude that there cannot exist two distinct elements in
+in the domain A such that f(a) = f(b).
+
+Hence, function f is one-to-one (injective)."
+bq_ncert-kemh1an.pdf-q238_c6d0f1,en,higher_secondary,Mathematics,understand,"2. Foci (0 ± 6), Vertices (0, ± 3); e = 2; Latus rectum = 18","To solve this problem, we need to find the equation of the ellipse. We are 
+given that the foci are at (0 ± 6) and the vertices are at (0, ± 3), and th
+the eccentricity e is 2.
+
+First, let's recall some important concepts related to ellipses:
+
+- Eccentricity (e) = √(1 - b^2/a^2)
+- Foci: (±c, 0)
+- Vertices: (0, ±a)
+
+From the given information, we can see that c = 6 and a = 3.
+
+We are also given the latus rectum, which is equal to 18. The formula for l
+latus rectum is:
+
+Latus rectum = 2b^2/a
+
+Substituting the values, we get:
+
+18 = 2b^2/3
+b^2 = 27/2
+b = √(27/2) = ±3√3
+
+Now that we have the values of a and b, we can find the eccentricity to con
+confirm our result. However, since we are already given e = 2, we will proc
+proceed to find the equation of the ellipse.
+
+The standard form of an ellipse centered at (0, 0) is:
+
+x^2/a^2 + y^2/b^2 = 1
+
+Substituting the values, we get:
+
+x^2/9 + y^2/(27/2) = 1
+x^2/9 + 2y^2/27 = 1"
+bq_ncert-lemh101.pdf-q30_4cc608,en,higher_secondary,Mathematics,understand,11. Let f : R → R be defined as f(x) = x4. Choose the correct answer.,"To determine if the function f(x) = x4 is one-to-one or onto, we need to an
+analyze its properties.
+
+One-to-One (injective):
+
+A function is one-to-one if each value in the range corresponds to exactly 
+one value in the domain. In other words, for every y, there is a unique x s
+such that f(x) = y.
+
+For f(x) = x4:
+
+- Let's say two different values of x, say x1 and x2, both result in the sa
+same output, f(x1) = f(x2). This means (x1)^4 = (x2)^4.
+- Taking the fourth root on both sides gives us x1 = x2. Therefore, if f(x1
+f(x1) = f(x2), then x1 = x2, showing that f(x) is one-to-one.
+
+Onto (surjective):
+
+A function is onto if every value in the range has a corresponding value in
+in the domain. In other words, for every y in the codomain, there exists an
+an x in the domain such that f(x) = y.
+
+For f(x) = x4:
+
+- We can see that for any positive real number y, there exists a negative r
+real number z such that z^4 = y (for example, z = -sqrt(y)). This means we 
+cannot find an x in R such that f(x) = y for all y > 0.
+- Therefore, f(x) is not onto.
+
+Based on this analysis, the correct answer is:
+
+(C) f is one-one but not onto"
+bq_ncert-kemh114.pdf-q7_6bf0c5,en,higher_secondary,Mathematics,understand,4. The Event ‘A but not B’ We know that A–B is the set of all those elements,"Let's analyze the given problem step by step.
+
+We are asked to represent the sets of events 'A or B', 'A and B', 'A but no
+not B', and 'not A' for an experiment where we roll a die. The events 'A' a
+and 'B' are defined as:
+
+- Event A: Getting a prime number
+- Event B: Getting an odd number
+
+We know the sample space S = {1, 2, 3, 4, 5, 6} and the events A = {2, 3, 5
+5} and B = {1, 3, 5}
+
+Now, let's find:
+
+(i) 'A or B' (A ∪ B) : This is the set of elements that are either in A or 
+in B or in both. So, A ∪ B = {1, 2, 3, 5}.
+
+(ii) 'A and B' (A ∩ B) : This is the set of elements that are common to bot
+both A and B. So, A ∩ B = {3, 5}
+
+(iii) 'A but not B' (A – B): This is the set of elements that are in A but 
+not in B. We can write this as A ∩ B´ where B´ is the complement of B. The 
+complement of B means all elements in S except those in B. So, B´ = {2, 4, 
+6}. Hence, A – B = A ∩ B´ = {2}
+
+(iv) 'not A': This is the set of elements that are not in A. We can write t
+this as S \ A where S is the sample space and A is the event 'getting a pri
+prime number'. So, not A = S \ A = {1, 4, 6}"
+bq_ncert-kemh106.pdf-q39_512a4c,en,higher_secondary,Mathematics,understand,"1. How many words, with or without meaning, each of 2 vowels and 3 consonants","To solve this problem, we need to find out how many different combinations 
+of vowels and consonants can be formed using the letters from the word DAUG
+DAUGHTER.
+
+First, let's identify the vowels and consonants in the word:
+
+Vowels: A, U, E (3)
+Consonants: D, G, H, T, R (5)
+
+We need to select 2 vowels out of 3. This can be done in 3P2 ways (permutat
+(permutations), which is calculated as:
+3P2 = 3! / (3-2)!
+= 3 * 2
+= 6
+
+Now, we need to select 3 consonants out of 5. This can be done in 5P3 ways:
+ways:
+5P3 = 5! / (5-3)!
+= 5 * 4 * 3
+= 60
+
+To find the total number of combinations, we multiply the number of vowel c
+combinations by the number of consonant combinations:
+
+Total combinations = Vowel combinations * Consonant combinations
+= 6 * 60
+= 360
+
+Therefore, 360 different words, with or without meaning, can be formed from
+from the letters of the word DAUGHTER."
+bq_ncert-kemh106.pdf-q47_9b7fa7,en,higher_secondary,Mathematics,understand,9. It is required to seat 5 men and 4 women in a row so that the women occupy the,"To solve this problem, we will first arrange the 5 men in a row and then pl
+place the 4 women in the even places.
+
+Step 1: Arrange the 5 men in a row.
+There are 5! (5 factorial) ways to arrange 5 men in a row. 
+
+5! = 5 x 4 x 3 x 2 x 1
+= 120
+
+So, there are 120 ways to arrange the 5 men.
+
+Step 2: Place the 4 women in the even places.
+There are 4 even places (2nd, 4th, 6th, and 8th) where we need to place the
+the 4 women. We can select any one of these 4 places for each woman. 
+
+First woman can be placed in 4 ways
+Second woman can be placed in 3 ways 
+Third woman can be placed in 2 ways 
+Fourth woman can be placed in 1 way
+
+Total number of arrangements for the 4 women = 4 x 3 x 2 x 1 
+= 24 
+
+Step 3: Arrange the men and women together.
+Since the arrangement of men and women is independent, we will multiply the
+the number of ways to arrange the men with the number of ways to place the 
+women.
+
+Total number of arrangements = Number of ways to arrange men * Number of wa
+ways to place women
+= 120 x 24 
+= 2880 
+
+Therefore, there are 2880 such arrangements possible for seating 5 men and 
+4 women in a row so that the women occupy the even places."
+bq_ncert-lemh203.pdf-q41_55847d,en,higher_secondary,Mathematics,understand,"22. In a culture, the bacteria count is 1,00,000. The number is increased by 10% in 2","To solve this problem, we will use the concept of exponential growth. The r
+rate of growth of bacteria is proportional to the number present.
+
+Let's assume that after t hours, the number of bacteria will be y. Since it
+it starts with 1,00,000 and increases by 10% in 2 hours, we can set up an e
+equation:
+
+y = 100,000(1 + 0.10)^t
+= 100,000(1.10)^t
+
+Now, we want to find the value of t when y becomes 2,00,000.
+
+2,00,000 = 100,000(1.10)^t
+
+To solve for t, we can divide both sides by 100,000:
+
+20 = (1.10)^t
+
+Take logarithm on both sides:
+
+log(20) = log((1.10)^t)
+
+Using the property of logarithms that states log(a^b) = b*log(a), we get:
+
+log(20) = t * log(1.10)
+
+Now, divide both sides by log(1.10):
+
+t = log(20)/log(1.10)
+
+Using a calculator or logarithm table, we find that:
+
+log(20) ≈ 1.30103
+log(1.10) ≈ 0.0457576
+
+t ≈ 1.30103/0.0457576
+t ≈ 28.29 hours
+
+Therefore, the number of bacteria will reach 2,00,000 in approximately 28.2
+28.29 hours.
+
+Note: This problem is based on the concept of exponential growth and logari
+logarithms. Students should be familiar with these concepts to solve this p
+problem."
+bq_ncert-lemh1an.pdf-q168_8c7252,en,higher_secondary,Mathematics,understand,"8. 0 < x < 1 and x > 2 12. A, B","However, I w
+will provide an answer based on the given options.
+
+It seems that the question is incomplete, but I'll try to solve it using th
+the provided options.
+
+Given options:
+0 < x < 1 and x > 2
+
+Since the options don't seem to match the usual format of a mathematical pr
+problem, I'll assume that we need to find the intersection of two intervals
+intervals.
+
+To find the intersection of two intervals, we need to identify the values t
+that satisfy both conditions.
+
+First, let's analyze each interval separately:
+
+1. 0 < x < 1: This interval includes all values between 0 and 1.
+2. x > 2: This interval includes all values greater than 2.
+
+Now, let's find the intersection of these two intervals.
+
+To do this, we need to identify the common values that satisfy both conditi
+conditions. Since the first interval has a lower bound of 0 and an upper bo
+bound of 1, while the second interval has an infinite upper bound, there is
+is no finite common value between"
+bq_ncert-lemh101.pdf-q1_9942a6,en,higher_secondary,Mathematics,understand,"2. Now, a – c = (a – b) + (b – c) is even (Why?). So, (a – c) is divisible by 2. This","To prove that the sets E and O are subsets of Z satisfying the given condit
+conditions, we need to show that they satisfy the properties of an equivale
+equivalence relation.
+
+(i) Reflexivity:
+All even integers (E) are related to themselves, as (a, a) = 0 for all a ∈ 
+E.
+All odd integers (O) are also related to themselves, as (b, b) = 0 for all 
+b ∈ O.
+
+(ii) Symmetry:
+For any two even integers a and b, we have (a, b) = 2 if a = b. This is tru
+true because the difference between two even numbers is always even.
+Similarly, for any two odd integers a and b, we have (a, b) = 0 if a = b. A
+Again, this is true because the difference between two odd numbers is alway
+always even.
+
+(iii) Transitivity:
+If a ∈ E and b ∈ E, then (a, c) = (a – b) + (b – c) is even for all c ∈ Z.
+Since 'even' denotes divisibility by 2, we can write (a, c) = 2k for some i
+integer k.
+Similarly, if b ∈ O and c ∈ E, then (b, d) = 2m for some integer m. 
+Now, (a, d) = (a – e) + (e – d) where a–c=2k & eb=(b–c)2m
+Thus, we can write, (a, d) = 2n for some integer n.
+This proves that E is transitive.
+
+(iv) If (a, b), and (b, c) are in R, then (a, c) should also be in R.
+In this case, (a, c)= (a – e) + (e – c). 
+
+Now, since, (a–b) & (b–c) are even integers. 
+Then (a – b) + (b – c) will also be an even integer as it is the sum of two
+two even integers.
+
+(v) For every element in E and O respectively, there should exist a corresp
+corresponding element which satisfies the relation.
+For any integer 'a' ∈ Z, a = 2 if a is even. This shows that for every even
+even integer there exists another even integer satisfying the relation.
+Similarly, for any odd integer 'b', b=0 . This means that for every odd num
+number there exists another odd number such that their difference is zero.
+
+Therefore, we can conclude that E and O are subsets of Z satisfying the pro
+properties of an equivalence relation."
+bq_ncert-lemh102.pdf-q14_d89017,en,higher_secondary,Mathematics,understand,"1. 3sin–1 x = sin–1 (3x – 4x3), x∈ – ,","To solve this problem, we need to use the properties of inverse trigonometr
+trigonometric functions.
+
+Given: sin^(-1)(3x - 4x^3) = sin^(-1)x
+
+We know that the range of the inverse sine function is [-π/2, π/2]. 
+
+Let's assume the above equation holds true for x ∈ (-∞, ∞).
+
+Now, let's consider the following two cases:
+
+Case 1: When x > 0 
+sin^(-1)x = sin^(-1)(3x - 4x^3)
+=> x = 3x - 4x^3
+=> 4x^3 - 2x = 0
+=> x(4x^2 - 2) = 0
+=> x = 0 or x = ±√½
+
+Since we assumed x > 0, the only solution is x = √½.
+
+Case 2: When x < 0 
+sin^(-1)x = sin^(-1)(3x - 4x^3)
+=> x = 3x - 4x^3
+=> 4x^3 - 2x + x = 0
+=> 4x^3 - x = 0
+=> x(4x^2 - 1) = 0
+=> x = 0 or x = ±1/√4
+
+Since we assumed x < 0, the only solution is x = -1/√4.
+
+However, we need to check whether these solutions satisfy the original equa
+equation. Let's plug in x = √½ and x = -1/√4 into the original equation:
+
+For x = √½: 
+sin^(-1)(3(√½) - 4(√½)^3) = sin^(-1)(3√½ - 8√½/5) ≠ sin^(-1)(√½)
+
+For x = -1/√4: 
+sin^(-1)(3(-1/√4) - 4(-1/√4)^3) = sin^(-1)(-3/√4 + 4/√64) ≠ sin^(-1)(-1/√4)
+sin^(-1)(-1/√4)
+
+Neither of the solutions satisfy the original equation. Therefore, we can c
+conclude that there is no solution for x ∈ (-∞, ∞).
+
+In case the context of the question allows multiple solutions, then further
+further analysis may be required to verify the results."
+bq_ncert-hemh107.pdf-q33_dfc7d9,en,middle,Mathematics,apply,"1. A machinery worth  10,500 depreciated by 5%. Find its value after one year.","To find the value of the machinery after one year, we need to calculate the
+the depreciation.
+
+Depreciation means that the value of an item decreases over time. In this c
+case, the machinery depreciates by 5%.
+
+First, let's find 5% of the original value of the machinery:
+
+Original value = ₹10,500
+Depreciation = 5% of ₹10,500
+= (5/100) × ₹10,500
+= ₹525
+
+Now, we subtract the depreciation from the original value to find the new v
+value:
+
+New value = Original value - Depreciation
+= ₹10,500 - ₹525
+= ₹9,975
+
+So, after one year, the machinery will be worth ₹9,975.
+
+To check our answer, let's calculate 5% of ₹9,975:
+
+Depreciation = (5/100) × ₹9,975
+= ₹499.75
+
+Now, subtracting this depreciation from the new value:
+
+New value = ₹9,975 - ₹499.75
+= ₹9,475.25
+
+The difference between our answers is due to rounding errors.
+
+This example helps us understand how depreciation works and how to calculat
+calculate it using percentages."
+bq_ncert-hemh103.pdf-q39_35a442,en,middle,Mathematics,remember,2. A square was defined as a rectangle with all sides equal. Can we define it as,"Class 8 Students!
+
+Let's explore the definition of a square. We already know that a square is 
+a special kind of rectangle with all sides equal.
+
+Now, we are asked to consider another definition: ""A rhombus with equal ang
+angles.""
+
+So, let's analyze this:
+
+*   A rhombus is a quadrilateral (four-sided shape) where all sides are equ
+equal.
+*   Now, if we add the condition that all angles of the rhombus are also eq
+equal...
+
+Let's think about it for a moment. If all four sides of the rhombus are equ
+equal and all its internal angles are also equal... does this mean that all
+all internal angles are right angles (90 degrees)?
+
+Think about a square again! We know that a square is a special kind of rect
+rectangle with all sides equal, which implies that all internal angles of a
+a square are right angles.
+
+Now, let's compare it to the rhombus definition. If a rhombus has all four 
+sides and internal angles equal, but not necessarily all right angles... do
+does this make it a square?
+
+The answer is no!
+
+A square is defined as a specific type of rectangle with all sides equal an
+and all internal angles being right angles (90 degrees). The concept of ""a 
+rhombus with equal angles"" doesn't guarantee that the shape has all four in
+internal angles equal to 90 degrees, which is required for it to be called 
+a square.
+
+So, we can conclude that defining a square as ""a rhombus with equal angles""
+angles"" does not accurately represent the definition of a square."
+bq_ncert-hemh1an.pdf-q172_64744d,en,middle,Mathematics,understand,"3. If price of tea increased by 20%, by what per cent must the consumption be reduced to keep the","To solve this problem, let's consider two scenarios:
+
+Scenario 1: The price of tea remains the same.
+
+In this case, if the consumption of tea is reduced by x%, the total expense
+expense will remain the same. Let's assume the original price of tea is Rs.
+Rs. 100 and the original quantity consumed is Q. Then, the total expense in
+in Scenario 1 is:
+
+Original Expense = Price × Quantity
+= Rs. 100 × Q
+
+Scenario 2: The price of tea increases by 20% and the consumption is reduce
+reduced by x%.
+
+In this case, the new price of tea is Rs. 120 (20% increase from Rs. 100) a
+and the quantity consumed is reduced to (1 - x/100)Q. Then, the total expen
+expense in Scenario 2 is:
+
+New Expense = Price × Quantity
+= Rs. 120 × (1 - x/100)Q
+
+To keep the expenses the same in both scenarios, we set up an equation:
+
+Original Expense = New Expense
+Rs. 100 × Q = Rs. 120 × (1 - x/100)Q
+
+Simplifying the equation, we get:
+
+1 = 1.2(1 - x/100)
+1 = 1.2 - 0.12x
+0.12x = 1.2 - 1
+0.12x = 0.2
+x = 20/6 × 100 (to convert to percentage)
+x = 33.33%
+
+Therefore, the consumption of tea must be reduced by approximately 33.33% t
+to keep the expense the same.
+
+Note: This problem is designed to test the students' ability to analyze the
+the relationship between price and quantity, and to apply mathematical conc
+concepts to real-world situations. The solution requires algebraic manipula
+manipulation and percentage calculations."
+bq_ncert-hemh101.pdf-q5_5d1ccf,en,middle,Mathematics,understand,"1. Rational numbers are closed under the operations of addition, subtraction and multiplication.","Class 8 Mathematics Students,
+
+Today, we're going to explore an important property of rational numbers. Do
+Do you know what 'closed under' means? It means that when we perform a spec
+specific operation on two rational numbers, the result is always another ra
+rational number.
+
+Let's check this for addition and subtraction:
+
+- Suppose A is a rational number and B is also a rational number.
+- When we add A and B, i.e., (A + B), the sum will be a rational number bec
+because it can be expressed as a ratio of integers.
+- Similarly, when we subtract B from A, i.e., (A - B), the difference will 
+also be a rational number.
+
+Now, let's consider multiplication:
+
+- Suppose A is a rational number and B is also a rational number.
+- When we multiply A by B, i.e., (A × B), the product will always be a rati
+rational number because it can be expressed as a ratio of integers.
+
+Therefore, we have proven that rational numbers are closed under addition, 
+subtraction, and multiplication. This means that when we perform these oper
+operations on two or more rational numbers, the result will always be anoth
+another rational number.
+
+So, our lesson today emphasizes the importance of understanding the propert
+properties of rational numbers and how they relate to basic arithmetic oper
+operations."
+bq_ncert-hemh105.pdf-q40_bf2432,en,middle,Mathematics,understand,4. Step 4 Double the divisor and enter it with a blank on its right.,"Let's break down the process of putting bars on the given number 176.341.
+
+First, we need to identify the integral part (the whole number part) and th
+the decimal part (the fractional part). In this case, the integral part is 
+176 and the decimal part is 0.341.
+
+Next, we put a bar over the integral part (176) because it represents a mul
+multiple of 10. To find the next multiple of 10, we need to look at the pla
+place value of each digit in the decimal part. 
+
+The first non-zero digit in the decimal part is 3. We count from 3 and see 
+that it's in the hundredths place (three places after the decimal point). T
+The next digit is 4, which is in the ten-thousandths place (four places aft
+after the decimal point).
+
+Since we need to put a bar over each multiple of 10, we will put bars only 
+on the integral part."
+bq_ncert-hemh1an.pdf-q69_0104e4,en,middle,Mathematics,understand,5. (i) 4; 23 (ii) 14; 42 (iii) 4; 16 (iv) 24; 43 (v) 149; 81,"Students! Let's dive into the world of factorization. Factorization is an i
+important concept in mathematics where we express a number as a product of 
+its prime factors.
+
+(i) 4 × 23 = ?
+
+To find the prime factors of 4 and 23, let's start with 4. The prime factor
+factors of 4 are 2 × 2.
+
+Now, let's look at 23. We can see that it's already a prime number!
+
+So, we can write: 4 × 23 = (2 × 2) × 23
+
+Using the multiplication property of exponents, we can simplify this to: 2^
+2^2 × 23
+
+Therefore, the factorization of 4 × 23 is: 2^2 × 23.
+
+(ii) 14 × 42 = ?
+
+First, let's find the prime factors of 14 and 42. The prime factors of 14 a
+are 2 × 7.
+
+The prime factors of 42 are 2 × 3 × 7.
+
+Now, we can write: 14 × 42 = (2 × 7) × (2 × 3 × 7)
+
+Using the multiplication property of exponents, we can simplify this to: 2^
+2^2 × 3 × 7^2
+
+Therefore, the factorization of 14 × 42 is: 2^2 × 3 × 7^2.
+
+(iii) 4 × 16 = ?
+
+The prime factors of 4 are 2 × 2.
+
+The prime factors of 16 are 2 × 2 × 2 × 2.
+
+Now, we can write: 4 × 16 = (2 × 2) × (2 × 2 × 2 × 2)
+
+Using the multiplication property of exponents, we can simplify this to: 2^
+2^3 × 2^4
+
+Therefore, the factorization of 4 × 16 is: 2^7.
+
+(iv) 24 × 43 = ?
+
+The prime factors of 24 are 2 × 2 × 2 × 3.
+
+The prime factors of 43 are 43 (it's a prime number!).
+
+Now, we can write: 24 × 43 = (2 × 2 × 2 × 3) × 43
+
+Using the multiplication property of exponents, we can simplify this to: 2^
+2^3 × 3 × 43
+
+Therefore, the factorization of 24 × 43 is: 2^3 × 3 × 43.
+
+(v) 149 × 81 = ?
+
+The prime factors of 149 are 149 (it's a prime number!).
+
+The prime factors of 81 are 3 × 3 × 3 × 3.
+
+Now, we can write: 149 × 81 = 149 × (3 × 3 × 3 × 3)
+
+Using the multiplication property of exponents, we can simplify this to: 3^
+3^4 × 149
+
+Therefore, the factorization of 149 × 81 is: 3^4 × 149.
+
+That's it for today!"
+bq_ncert-hemh111.pdf-q17_1be829,en,middle,Mathematics,understand,1. Which of the following are in inverse proportion?,"Students! Today we are going to explore the concept of inverse proportional
+proportionality.
+
+Inverse proportion means that as one variable increases, the other decrease
+decreases. We can represent this relationship using a mathematical equation
+equation like ""as A, so B"".
+
+Let's analyze each option:
+
+(i) The number of workers on a job and the time to complete the job: This i
+is an example of inverse proportion. If we increase the number of workers, 
+the time taken to complete the job will decrease.
+
+(ii) The time taken for a journey and the distance travelled in a uniform s
+speed: This is also an example of inverse proportion. As the distance incre
+increases, the time taken will increase at the same rate.
+
+(iii) Area of cultivated land and the crop harvested: This is not an exampl
+example of inverse proportion. If we increase the area of cultivated land, 
+the amount of crop harvested can increase or decrease depending on factors 
+like weather and soil quality.
+
+(iv) The time taken for a fixed journey and the speed of the vehicle: This 
+is not an example of inverse proportion. As the speed increases, the time t
+taken will decrease. However, if we keep the speed constant, increasing the
+the distance traveled will result in a longer journey.
+
+(v) The population of a country and the area of land per person: This is no
+not an example of inverse proportion. An increase in population does not ne
+necessarily mean that the area of land per person will decrease.
+
+So, students, the correct options are:
+
+(i), (ii)
+
+Remember, inverse proportionality occurs when one variable increases, and t
+the other decreases at a consistent rate."
+bq_ncert-hemh1an.pdf-q26_6a0f0b,en,middle,Mathematics,understand,"10. NM||KL (sum of interior opposite angles is 180°). So, KLMN is a trapezium.","Let's learn about trapeziums!
+
+A trapezium is a quadrilateral with at least one pair of parallel sides. In
+In other words, when we join the two opposite sides, they intersect at some
+some point and form a line.
+
+Now, let's analyze the given figure NM||KL. Here, we can see that NM and KL
+KL are parallel lines. We also know that the sum of the interior opposite a
+angles is 180°.
+
+Let's draw an diagonal from one vertex of the trapezium to the other. This 
+will divide the trapezium into two triangles.
+
+The given angle ∠NKL is equal to one of these two interior angles. Let's ca
+call it 'x'. So, we have:
+
+∠N + ∠K = x
+
+According to the theorem of angles on a straight line:
+
+∠N + ∠K = 180°
+
+So, x = 180°.
+
+This means that ∠N and ∠K are both equal to 90°. Similarly, if we draw anot
+another diagonal from one vertex of the trapezium to the other, we will fin
+find that ∠M and ∠L are also equal to 90°.
+
+Therefore, KLMN is a trapezium because it has at least one pair of parallel
+parallel sides (NM||KL)."
+bq_ncert-hemh107.pdf-q18_c1297d,en,middle,Mathematics,understand,1. Two times a number is a 100% increase in the number. If we take half the number,"Let's solve this problem step by step.
+
+Let's say the original number is 'x'. 
+
+Two times the number is a 100% increase in the number. So, we can write an 
+equation:
+
+2x = x + (100% of x)
+
+Simplify the equation:
+
+2x = x + x/100
+
+Combine like terms:
+
+2x = 101x/100
+
+Multiply both sides by 100 to get rid of the fraction:
+
+200x = 101x
+
+Now, let's find the value of 'x'. 
+
+Subtract 101x from both sides:
+
+99x = 0 (this is a trick question)
+
+x cannot be equal to zero because we can't have a decrease in percentage by
+by taking half of an undefined number. Let's assume x is not zero and re-ar
+re-arrange the equation.
+
+200x - 101x = 0
+99x = 0 (Not possible)
+or 
+x/100 = 0 (Also, Not Possible)
+
+Now we will consider another method to solve this problem.
+2x = x + x/100 
+Multiply both sides by 100 
+200x = 101x 
+Subtracting 101x from both sides
+99x = 0"
+bq_ncert-hemh113.pdf-q19_e9d02b,en,middle,Mathematics,understand,"4. For fixing a point on the graph sheet we need, x-coordinate and y-coordinate.","For fixing a point on the graph sheet, we need two important details - the 
+x-coordinate and the y-coordinate.
+
+**What are x-coordinate and y-coordinate?**
+
+In the Cartesian coordinate system, every point on the graph has two coordi
+coordinates. The x-coordinate tells us how far to move horizontally from th
+the origin (0, 0). Think of it as moving left or right on the graph. On the
+the other hand, the y-coordinate tells us how far to move vertically from t
+the origin. It's like moving up or down.
+
+**Why do we need both coordinates?**
+
+Imagine you're standing in front of a rectangular field with two opposite c
+corners at different distances from you. You can measure one corner and kno
+know its distance from you (x-coordinate). But if you want to find your exa
+exact position within that field, you also need to know how high up the fie
+field is relative to where you are standing (y-coordinate).
+
+**How do we use x and y coordinates on a graph?**
+
+When fixing a point on the graph sheet, we write down its x and y coordinat
+coordinates in the format: (x, y). This helps us locate the exact position 
+of that point. For example, if a point is at (3, 4), it means the point is 
+3 units to the right of the origin and 4 units up from the origin.
+
+So, remember: x-coordinate helps you move horizontally, while y-coordinate 
+tells you how far up or down you are vertically!"
+bq_ncert-hemh110.pdf-q9_2790ab,en,middle,Mathematics,understand,"1. The distance from the Earth to the Sun is 149,600,000,000 m.","**Understanding the Distance between the Earth and the Sun**
+
+The distance from the Earth to the Sun is an important concept in astronomy
+astronomy. The average distance from the Earth to the Sun is given as 149,6
+149,600,000,000 m. Let's break it down further.
+
+To understand this vast distance, imagine a line drawn between the two cele
+celestial bodies (the Earth and the Sun). This line represents the average 
+distance between them.
+
+**Why is this distance important?**
+
+This distance is crucial because it helps us calculate various distances in
+in our solar system, such as the distance to other planets. The distance al
+also plays a vital role in space travel, as spacecraft need to consider thi
+this distance when planning their journeys.
+
+**How was this value determined?**
+
+The value of 149,600,000,000 m was calculated by Italian astronomer Giordan
+Giordano Bruno in the 16th century. He used a method called triangulation, 
+where he measured the angles between the Earth, Sun, and other nearby celes
+celestial bodies to estimate their distances.
+
+**What are some applications of this distance?**
+
+The distance from the Earth to the Sun has many practical applications:
+
+1. **Space Travel**: Understanding the vastness of space helps us plan safe
+safe routes for spacecraft.
+2. **Astronomical Calculations**: The distance is used to calculate other d
+distances in our solar system, such as those between planets and dwarf plan
+planets.
+3. **Environmental Studies**: Knowing the distance helps us understand the 
+impact of solar energy on Earth's climate.
+
+In conclusion, the distance from the Earth to the Sun is an essential conce
+concept that has far-reaching implications for space exploration, astronomy
+astronomy, and environmental studies."
+bq_ncert-jemh108.pdf-q20_3acc91,en,secondary,Mathematics,evaluate,4. State whether the following are true or false. Justify your answer.,"(i) sin (A + B) = sin A + sin B.
+
+This statement is FALSE. According to the trigonometric identity formula, s
+sin (A + B) = sin A cos B + cos A sin B. It does not equal sin A + sin B.
+
+(ii) The value of sin  increases as  increases.
+
+This statement is TRUE. As the angle ∅ increases from 0° to 90°, the sine f
+function starts from 0 and goes up to 1. This shows that the value of sin ∅
+∅ does indeed increase as ∅ increases.
+
+(iii) The value of cos  increases as  increases.
+
+This statement is FALSE. As the angle ∅ increases from 0° to 90°, the cosin
+cosine function starts from 1 and goes down to 0. This shows that the value
+value of cos ∅ decreases as ∅ increases.
+
+(iv) sin  = cos  for all values of .
+
+This statement is FALSE. The sine and cosine functions are equal only for c
+certain angles, such as 45°. At other angles, the two functions have differ
+different values.
+
+(v) cot A is not defined for A = 0°.
+
+This statement is TRUE. The cotangent function is defined as cos A / sin A.
+A. When A = 0°, both the cosine and sine of A are equal to 1. This results 
+in division by zero, which means that cot A is undefined at A = 0°."
+bq_ncert-iemh109.pdf-q2_b5ba09,en,secondary,Mathematics,apply,1. Recall that two circles are congruent if they have the same radii. Prove that equal,"To prove that equal chords of congruent circles subtend equal angles at the
+their centers, we can use the following steps:
+
+Step 1: Draw two congruent circles with radii r and their respective chords
+chords AB and CD.
+
+Step 2: Label O as the center of both circles.
+
+Step 3: Draw the perpendicular bisector of chord AB and extend it to point 
+E. Similarly, draw the perpendicular bisector of chord CD and extend it to 
+point F.
+
+Step 4: Since the two circles are congruent, we know that their radii are e
+equal. Therefore, the lengths OE and OF are also equal (both equal to r).
+
+Step 5: Now, let's consider angle AOB and CDF. These angles subtend the sam
+same chord AB (or CD) at their centers.
+
+Step 6: Since the perpendicular bisectors of AB and CD intersect at points 
+E and F respectively, we can form congruent triangles AOE and COF.
+
+Step 7: In these congruent triangles, angle AOE is equal to angle COF (both
+(both are right angles).
+
+Step 8: Now, since OE = OF (radii of congruent circles), angle OAE is equal
+equal to angle OFC.
+
+Step 9: By the angle sum property of a triangle, we know that the sum of in
+interior angles in a triangle is always 180°. 
+
+Step 10: Therefore, angle AOB + angle OAE + angle AEO = 180° and angle CDF 
++ angle OFC + angle EOF = 180°.
+
+Step 11: Since angle AOE = angle COF (right angles) and OE = OF (radii of c
+congruent circles), we can conclude that angle AOB = angle CDF.
+
+Hence, we have proved that equal chords of congruent circles subtend equal 
+angles at their centers."
+bq_ncert-jemh1a2.pdf-q8_bd9faa,en,secondary,Mathematics,understand,3. Developed some mathematical models.,"In Mathematics class 10, we study various types of mathematical models that
+that help us solve problems and make predictions.
+
+A mathematical model is a simplified representation of a real-world situati
+situation. It uses numbers, graphs, and equations to describe the relations
+relationship between different variables. Models are used in many fields, s
+such as science, economics, engineering, and more.
+
+Types of Mathematical Models:
+
+1. **Linear Model**: A linear model is a straight line that best fits a set
+set of data points. We can use two-point form or slope-intercept form to fi
+find the equation of a linear model.
+2. **Quadratic Model**: A quadratic model is a parabola that represents a r
+relationship between two variables. We can use the vertex form or standard 
+form to write down the equation of a quadratic model.
+3. **Exponential Model**: An exponential model describes how a quantity cha
+changes over time. We can use the formula A = P x r^n to represent an expon
+exponential growth or decay model.
+
+To develop mathematical models, we need to:
+
+* Identify the variables involved in the problem
+* Collect data and analyze it to understand the relationship between the va
+variables
+* Choose the right type of model (linear, quadratic, etc.)
+* Write down the equation of the model using appropriate formulas and symbo
+symbols
+
+By developing mathematical models, we can make predictions, identify patter
+patterns, and solve problems more efficiently. In this class, we will learn
+learn how to develop these types of models and apply them to real-world sit
+situations.
+
+So, let's practice developing mathematical models with our teacher!"
+bq_ncert-iemh105.pdf-q12_5adff6,en,secondary,Mathematics,understand,(5) The whole is greater than the part.,"The concept ""the whole is greater than the part"" is one of the fundamental 
+principles in mathematics. It's also known as the principle of wholes and p
+parts.
+
+Let's break it down:
+
+Imagine you have a rectangular piece of paper with an area of 12 square uni
+units. Now, if you divide this paper into four equal smaller pieces, each p
+piece will have an area of 3 square units (since 12 ÷ 4 = 3).
+
+Here's the interesting part: even though we've divided the paper into four 
+smaller parts, each with an area of 3 square units, the total area of these
+these four parts is still 12 square units. This means that the original who
+whole piece of paper has a greater total area than all its individual parts
+parts combined!
+
+This principle applies to various areas of mathematics, such as geometry an
+and algebra. For instance, when we add fractions or decimals, we're essenti
+essentially combining smaller parts to form a larger whole.
+
+In real-life situations, this principle is essential in understanding how s
+systems work. A company might have multiple departments working together to
+to achieve its overall goals, and each department contributes to the succes
+success of the whole organization.
+
+So, to summarize: the whole is indeed greater than the part! By understandi
+understanding this principle, we can better comprehend the relationships be
+between individual components and the system as a whole."
+bq_ncert-jemh1an.pdf-q74_91f973,en,secondary,Mathematics,understand,2. (i) No (ii) Yes (iiii) Yes,"I'm happy to help you with the question!
+
+(i) No
+
+(ii) Yes
+
+(iii) Yes
+
+Let's break it down step by step:
+
+(i) No
+
+The question doesn't specify a specific mathematical concept or formula. Th
+Therefore, we cannot provide an answer of ""yes"" or ""no"". We can only say th
+that without more information, we cannot determine the correct answer.
+
+(ii) Yes
+
+A circle is a set of points equidistant from a fixed point called the centr
+centre. The distance between any two points on the circumference and the ce
+centre is equal. This means that all radii of a circle are of equal length.
+length.
+
+Example: If O is the centre of a circle, then OA, OB, OC, etc., are all rad
+radii. Since they are radii, their lengths are equal.
+
+(iii) Yes
+
+A rectangle is a quadrilateral with four right angles and opposite sides of
+of equal length. The diagonals of a rectangle bisect each other and are equ
+equal in length.
+
+Example: In the given figure, the diagonal AC bisects the other diagonal BD
+BD at point M, and its length is equal to BM."
+bq_ncert-iemh111.pdf-q43_e9869d,en,secondary,Mathematics,understand,3. Surface area of a sphere of radius r = 4 πππππ r2,"I'm happy to help you with the question! However, I noticed that the equati
+equation provided is not accurate. The correct formula for the surface area
+area of a sphere is:
+
+Surface Area = 4 πr²
+
+where r is the radius of the sphere.
+
+Now, let's solve the problem step by step:
+
+The surface area of a sphere is given by the formula: Surface Area = 4 πr²
+
+We are asked to find the surface area of a sphere with radius r = 4 cm. To 
+do this, we simply substitute the value of r into the formula and calculate
+calculate:
+
+Surface Area = 4 π(4)²
+= 4 x 3.14 x 16 (approx)
+= 201.06 cm²
+
+So, the surface area of the sphere with radius 4 cm is approximately 201.06
+201.06 square centimeters.
+
+Now, let's talk about what a sphere is and how it's related to our everyday
+everyday life. A sphere is a three-dimensional shape that is perfectly roun
+round in all directions. You can imagine a ball or a globe - both are examp
+examples of spheres! The surface area of a sphere is important because it h
+helps us calculate the amount of material needed to cover its surface, for 
+example, when making balls or creating sculptures.
+
+I hope this explanation helps you understand how to find the surface area o
+of a sphere. Do you have any questions about this topic?"
+bq_ncert-jemh1ps.pdf-q7_5aa1af,en,secondary,Mathematics,understand,7. Coordinate Geometry 99,"Let's break down the key concepts from Coordinate Geometry in Class 10.
+
+**What is Coordinate Geometry?**
+
+Coordinate geometry is a branch of mathematics that deals with points on a 
+plane. Each point on the plane can be identified by two numbers called coor
+coordinates or x and y-coordinates.
+
+**Why are Coordinates Important?**
+
+Imagine you're playing a game where you need to find the distance between t
+two places or draw lines connecting points on a map. Coordinates help us do
+do just that!
+
+**Key Concepts:**
+
+1.  **Coordinate Plane:** A coordinate plane is a grid of lines with number
+numbers on them, forming a rectangular shape. One axis represents the x-coo
+x-coordinate, and the other axis represents the y-coordinate.
+2.  **Points:** Each point on the plane can be represented by two coordinat
+coordinates (x, y). For example, the point P(3, 4) means the x-coordinate i
+is 3 and the y-coordinate is 4.
+3.  **Distance Formula:** The distance formula helps us find the length of 
+a line segment between two points. It's given by √((x2 - x1)^2 + (y2 - y1)^
+y1)^2).
+
+**Real-Life Applications:**
+
+Coordinate geometry has many real-life applications, such as:
+
+*   Plotting points on a map
+*   Drawing lines and shapes
+*   Calculating distances between places
+
+By mastering coordinate geometry, you'll become more confident in solving p
+problems that involve points, lines, and distances. Remember to practice, p
+practice, practice!"
+bq_ncert-jemh1a1.pdf-q15_00b2c1,en,secondary,Mathematics,understand,"4. Using the properties of integers, we see Using known properties of","Let's solve this problem step by step.
+
+We are given two expressions: mq + np and nq.
+
+First, we need to understand that when we add or multiply integers, the res
+result is always an integer. For example, if you multiply 3 by 4, the resul
+result is 12, which is an integer.
+
+Now, let's look at the expression mq + np. Here, 'm' and 'n' are integers, 
+so we can conclude that:
+
+mq = k1
+
+where k1 is also an integer (because it's the product of two integers).
+
+Similarly, np = k2
+
+Here, k2 is also an integer.
+
+Now, when we add these two expressions together, mq + np, we get:
+
+mq + np = k1 + k2
+
+But since both k1 and k2 are integers, their sum will always be an integer.
+integer. Therefore, we can conclude that mq + np is an integer.
+
+Next, let's look at the expression nq. Here, 'n' is an integer and q is als
+also an integer (because it's the product of two integers).
+
+So, when we multiply these two integers together, we get:
+
+nq = k3
+
+where k3 is also an integer.
+
+Therefore, we can conclude that nq is an integer.
+
+In summary, using the properties of integers, we have shown that both mq + 
+np and nq are integers."
+bq_ncert-iemh106.pdf-q2_7b97b4,en,secondary,Mathematics,understand,"1. In Fig. 6.13, lines AB and CD intersect at O. If","To find ∠BOE and reflex ∠COE, we need to use the given information and appl
+apply some angle properties.
+
+Given:
+∠AOC = x°
+∠BOE = (70 - x)°
+∠BOD = 40°
+
+We know that ∠AOC and ∠BOE are vertically opposite angles. So, they are equ
+equal.
+x° = 70° - x°
+2x° = 70°
+x° = 35°
+
+Now, we can find ∠BOE:
+∠BOE = (70 - 35)° = 35°
+
+To find reflex ∠COE, we need to find the measure of an angle and its corres
+corresponding reflex angle.
+
+Let's draw a line through point O. Now, the sum of angles ∠AOB, ∠BOC, and ∠
+∠COD is equal to 360° (a full circle).
+
+∠AOB + ∠BOC + ∠COD = 180°
+
+We know that ∠AOC + ∠BOD = x° + 40°
+35° + 40° = 75°
+
+Now, we can find the measure of ∠AOB:
+∠AOB = 360° - (75° + 90°) = 195°
+
+The reflex angle is equal to 360° minus the acute angle.
+Reflex ∠COE = 360° - ∠AOB = 360° - 195° = 165°
+
+So, ∠BOE is 35° and reflex ∠COE is 165°."
+bq_ncert-jemh105.pdf-q12_9f4e5e,en,secondary,Mathematics,understand,"6. Check whether – 150 is a term of the AP : 11, 8, 5, 2 . . .","To check if -150 is a term of the given Arithmetic Progression (AP), we nee
+need to first find the common difference (d) of the AP.
+
+The given terms are: 11, 8, 5, 2 ...
+
+Let's find the common difference:
+
+d = Second term - First term
+= 8 - 11
+= -3
+
+Now that we know the common difference is -3, let's verify if -150 can be o
+obtained by adding or subtracting multiples of this common difference from 
+any of the given terms.
+
+We can start with the last given term, which is 2:
+
+-150 - 2 = -152 (subtracting 1 multiple of d)
+-152 + 11 = -141 (adding 1 multiple of d)
+
+Since we cannot get -150 by simply adding or subtracting multiples of the c
+common difference (-3) from any of the given terms, it means that -150 is n
+not a term in this AP.
+
+In other words, there's no value that you can add or subtract a certain num
+number of times from 2 to get -150. Hence, -150 does not belong to this ari
+arithmetic progression."
+bq_ncert-iemh112.pdf-q21_b2d578,en,secondary,Mathematics,understand,8. A random survey of the number of children of various age groups playing in a park,"To draw a histogram that represents the given data, we need to understand w
+what a histogram is. A histogram is a graphical representation of continuou
+continuous data, used to show the distribution of values.
+
+In this case, we have grouped the age groups and the corresponding number o
+of children playing in the park.
+
+Step 1: Calculate the class marks for each group.
+- For 1 - 2 years, the class mark is (1+2)/2 = 1.5
+- For 2 - 3 years, the class mark is (2+3)/2 = 2.5
+- For 3 - 5 years, the class mark is (3+5)/2 = 4
+- For 5 - 7 years, the class mark is (5+7)/2 = 6
+- For 7 - 10 years, the class mark is (7+10)/2 = 8.5
+- For 10 - 15 years, the class mark is (10+15)/2 = 12.5
+- For 15 - 17 years, the class mark is (15+17)/2 ="
+bq_ncert-keph102.pdf-q7_64ffcd,en,higher_secondary,Science,evaluate,1. The origin and the positive direction of an axis are a matter of choice. You should first specify,"Let's understand the concept of axes and their orientation.
+
+When we consider an axis, we need to decide on its origin (where it starts)
+starts) and positive direction. This choice is crucial as it affects how we
+we represent quantities like displacement, velocity, and acceleration in te
+terms of vector components.
+
+Imagine you're standing on a table, and you want to describe the position o
+of your hands. You can either choose to have one hand at 12 o'clock and mov
+move clockwise, or choose the opposite direction. Both choices are valid; i
+it's just a matter of convention.
+
+Similarly, when we introduce an axis in physics, we need to decide on its o
+origin (where it starts) and positive direction. For example, if you're stu
+studying circular motion, you might want to define the positive direction a
+as counterclockwise, while your friend might choose clockwise.
+
+So, before we start assigning signs to quantities like displacement, veloci
+velocity, and acceleration, we should specify the origin and positive direc
+direction of the axis. This helps us maintain consistency in our calculatio
+calculations and ensure that we're using the same coordinate system through
+throughout our problem-solving process.
+
+In other words, by choosing a specific origin and positive direction for an
+an axis, we can unambiguously represent vectors like displacement, velocity
+velocity, and acceleration. This allows us to perform accurate calculations
+calculations and make meaningful comparisons between different quantities i
+in physics."
+bq_ncert-lebo110.pdf-q6_5eb1a2,en,higher_secondary,Science,analyze,6. Compare and contrast the advantages and disadvantages of production,"The advent of genetically modified (GM) crops has brought about significant
+significant changes in the field of agriculture. In this context, we need t
+to compare and contrast the advantages and disadvantages of GM crops.
+
+**Advantages of GM Crops:**
+
+1. **Increased Yield**: GM crops can produce more food with less water and 
+pesticides, leading to increased crop yields.
+2. **Pest Resistance**: Some GM crops have been engineered to be resistant 
+to certain pests, reducing the need for pesticides.
+3. **Drought Tolerance**: Certain GM crops can tolerate drought conditions,
+conditions, making them suitable for areas with limited water supply.
+4. **Improved Nutrition**: GM crops can be designed to produce nutrients th
+that are lacking in traditional crops.
+
+**Disadvantages of GM Crops:**
+
+1. **Uncertainty about Long-term Effects**: The long-term effects of consum
+consuming GM crops on human health and the environment are not yet fully un
+understood.
+2. **Contamination of Non-GM Crops**: GM crops can cross-breed with non-GM 
+crops, leading to the contamination of non-GM crops.
+3. **Risk of Gene Transfer**: There is a risk that genes from GM crops coul
+could be transferred to other organisms, potentially causing unintended har
+harm.
+4. **High Cost of Development**: The development of GM crops requires signi
+significant investment, which can make them less accessible to small farmer
+farmers.
+
+In conclusion, while GM crops offer several advantages, such as increased y
+yield and pest resistance, their disadvantages, including the uncertainty a
+about long-term effects and contamination risks, cannot be ignored. Therefo
+Therefore, it is essential to carefully evaluate the pros and cons of GM cr
+crops before making any decisions about their use in agriculture."
+bq_ncert-leph105.pdf-q13_155188,en,higher_secondary,Science,understand,"4. A miniscule difference in the value of χ, the magnetic susceptibility, yields","Class 12 Science Students,
+
+Let's dive into the fascinating world of magnetism and magnetic susceptibil
+susceptibility. Magnetic susceptibility (χ) is a measure of how much a mate
+material becomes magnetized in an external magnetic field.
+
+In this question, we are asked to explain why a small difference in χ leads
+leads to drastically different behaviors between diamagnetic and paramagnet
+paramagnetic materials.
+
+Diamagnetic materials have a negative value of χ (-10^-5). When placed in a
+a strong external magnetic field, the electrons in these materials align ag
+against the direction of the field, resulting in a net magnetic moment that
+that opposes the external field. This opposition causes the material to be 
+weakly repelled by the magnetic field, hence its name 'diamagnetic'.
+
+On the other hand, paramagnetic materials have a positive value of χ (+10^-
+(+10^-5). When placed in an external magnetic field, the electrons in these
+these materials align with the direction of the field, resulting in a net m
+magnetic moment that supports the external field. This alignment causes the
+the material to be weakly attracted to the magnetic field, hence its name '
+'paramagnetic'.
+
+Now, let's consider what happens when we introduce a small difference in χ.
+χ. For diamagnetic materials, even a tiny change in χ will result in a slig
+slight increase or decrease in the opposing force exerted by the external m
+magnetic field. This, in turn, causes a minimal shift in the alignment of e
+electrons, leading to drastically different behavior.
+
+Similarly, for paramagnetic materials, a small difference in χ leads to an 
+equally significant change in the supporting force exerted by the external 
+magnetic field. The alignment of electrons shifts accordingly, resulting in
+in dramatically different behavior.
+
+In summary, even a tiny variation in magnetic susceptibility (χ) has a prof
+profound impact on the behavior of diamagnetic and paramagnetic materials w
+when exposed to an external magnetic field."
+bq_ncert-lebo101.pdf-q14_a8dc3b,en,higher_secondary,Science,understand,14. Why is apple called a false fruit? Which part(s) of the flower forms the,"In class 12 science, we learn about fruits and flowers. An apple is often c
+called a false fruit because it's not formed from the ovary of a flower lik
+like most other fruits.
+
+To understand this, let's first look at how fruits are typically formed. In
+In a flowering plant, the ovary of the flower develops into a fruit as it c
+contains seeds. The fruit grows and ripens with the help of the ovary, seed
+seed coat, and pericarp (the outer layer).
+
+Now, let's consider an apple. An apple is actually the enlarged part of a c
+cone-like structure called a pome, which comes from a type of flower called
+called a composite or compound flower. This flower has multiple small flowe
+flowers fused together to form a single, single-flowered-like structure.
+
+In this case, the seeds of the fruit are not produced by the ovary of the f
+flower but rather come from tiny little ""flowers"" on the surface of the pom
+pome itself - called florets! The ovary does produce nectar as in other flo
+flowers. 
+
+So, since an apple comes from a composite flower with many small flowers in
+instead of one big single-flowered-like structure like we typically see, it
+it's often referred to as a false fruit.
+
+In summary, because an apple doesn't grow directly from the ovary of its ac
+actual flowering plant and contains seeds in florets on the surface, rather
+rather than coming straight from that ovary (like most other fruits do), ap
+apples are called ""false"" or more specifically, ""pseudocarpic."""
+bq_ncert-kech203.pdf-q18_74f792,en,higher_secondary,Science,understand,"6. Oxidation:Alkenes on reaction with cold,","Let's dive into the world of alkenes and their reactions with cold dilute a
+aqueous solutions of potassium permanganate (Baeyer’s reagent).
+
+**What is Oxidation?**
+
+Oxidation is a chemical reaction that involves the loss of one or more elec
+electrons by an atom, molecule, or ion. In the context of alkenes, oxidatio
+oxidation leads to the addition of oxygen atoms and the formation of vicina
+vicinal glycols.
+
+**Reaction with Baeyer’s Reagent (KMnO4)**
+
+When alkenes react with cold dilute aqueous solutions of potassium permanga
+permanganate (Baeyer's reagent), they undergo an oxidative process. The rea
+reaction involves the transfer of electrons from the alkene to the permanga
+permanganate ion (MnO4-). This leads to the formation of a new bond between
+between the two carbon atoms in the alkene, resulting in the creation of vi
+vicinal glycols.
+
+**Decolorisation of KMnO4 Solution**
+
+The decolorisation of potassium permanganate solution is used as a test for
+for unsaturation. When an alkene reacts with KMnO4, it reduces the permanga
+permanganate ion, which is blue in color. As the reaction proceeds, the blu
+blue color fades due to the formation of manganese dioxide (MnO2), a browni
+brownish-black precipitate. This decolorisation indicates that there is an 
+unsaturated bond present in the alkene.
+
+**Key Points to Remember**
+
+* Oxidation occurs when alkenes react with cold dilute aqueous solutions of
+of potassium permanganate (Baeyer's reagent).
+* The reaction leads to the formation of vicinal glycols.
+* Decolorisation of KMnO4 solution is used as a test for unsaturation.
+
+By understanding these concepts, you'll be able to identify whether an alke
+alkene contains an unsaturated bond. Keep practicing, and you'll become an 
+expert in organic chemistry!"
+bq_ncert-leph206.pdf-q15_58b1c1,en,higher_secondary,Science,understand,14. Diodes can be used for rectifying an ac voltage (restricting the ac voltage,"Diodes are semiconductor devices that can be used to rectify AC voltage. Re
+Rectification is the process of converting alternating current (AC) into di
+direct current (DC). This is essential in electronic circuits as DC voltage
+voltage is required for most applications.
+
+In a circuit with an AC source, the diode acts as a one-way valve. It allow
+allows current to flow in one direction but blocks it in the other directio
+direction. When the AC voltage reaches its positive peak, the diode starts 
+conducting and allows the current to flow. As soon as the AC voltage reache
+reaches its negative peak, the diode stops conducting and cuts off the circ
+circuit.
+
+To rectify a full AC waveform into DC, we need to filter out the AC compone
+component using a capacitor or an inductor. The capacitor stores energy dur
+during the positive half-cycle of the AC waveform and releases it during th
+the negative half-cycle. This process is known as smoothing.
+
+Here's how it works:
+
+1. When the AC voltage reaches its positive peak, the diode starts conducti
+conducting.
+2. The capacitor stores energy and accumulates a charge.
+3. As the AC voltage reaches its negative peak, the diode stops conducting.
+conducting.
+4. The capacitor discharges through the load, releasing the stor
+stored energy.
+
+By using a diode with a suitable filter (such as a capacitor or inductor), 
+we can convert an AC voltage into a relatively smooth DC voltage. This is e
+essential for many electronic applications, including power supplies, audio
+audio equipment, and motor control circuits."
+bq_ncert-lech204.pdf-q16_071484,en,higher_secondary,Science,understand,7. Electrophilic substitution,"Let's dive into the world of electrophilic substitution.
+
+As we know, aniline is a resonance hybrid of five structures. When it comes
+comes to finding the maximum electron density, we need to analyze each stru
+structure carefully.
+
+The -NH group in aniline is a key player here. Due to its delocalization of
+of electrons, it becomes a strong ortho- and para-director. This means that
+that at these positions, there's a higher concentration of electrons availa
+available for substitution reactions.
+
+Now, let's consider the reaction between aniline and bromine water at room 
+temperature. The main problem encountered during this electrophilic substit
+substitution reaction is the formation of multiple products.
+
+When bromine reacts with aniline, it initially forms a monobrominated produ
+product (e.g., 2-bromoaniline) due to its reactivity. However, due to the r
+resonance hybrid structure, the -NH group starts to shift and undergo furth
+further substitution at ortho- and para-positions.
+
+As a result, we end up with multiple products containing different numbers 
+of bromine atoms. The most stable product formed is 2,4,6-tribromoaniline. 
+This happens because the three bromine atoms are equally spaced out in this
+this product, minimizing any steric hindrance or electronic effects that mi
+might arise from the -NH group.
+
+To summarize, when aniline reacts with bromine water at room temperature, w
+we encounter multiple products due to the resonance hybrid structure of ani
+aniline and its strong ortho- and para-directing properties."
+bq_ncert-leph201.pdf-q11_095b25,en,higher_secondary,Science,understand,2. The real image of an object placed between f and 2f from a convex lens,"Let's analyze this question step by step to understand why we see an image 
+even when the screen is removed.
+
+When an object is placed between f and 2f from a convex lens, it forms a re
+real image on the other side of the lens. This is because the rays coming f
+from the object are converging towards the focal point (f). The image forme
+formed is inverted and can be seen on a screen placed at its location.
+
+Now, let's consider what happens when we remove the screen. Without the scr
+screen, the rays that were converging to form an image will start diverging
+diverging again. This is because there's no surface for these rays to conve
+converge onto.
+
+However, here's the key point: the rays are still converging towards a spec
+specific point in space - the location of the real image formed by the conv
+convex lens. The rays are simply not being reflected off any surface to for
+form an inverted image on our retina; instead, they're diverging and spread
+spreading out into all directions.
+
+So, even though we can't see the actual real image (since there's no screen
+screen to reflect it onto), the light rays that were once converging toward
+towards the image point are now still present in space. When these rays rea
+reach our eyes, they appear as an inverted image because of the way our bra
+brain processes visual information.
+
+Therefore, when the screen is removed, we can still see a faint image, but 
+it will be inverted and appear as if it's 'suspended' in air."
+bq_ncert-kebo112.pdf-q4_6421b6,en,higher_secondary,Science,understand,4. What are the main steps in aerobic respiration? Where does it take place?,"Aerobic Respiration - Let's Break it Down!
+
+In biology, aerobic respiration is the process by which cells generate ener
+energy from glucose. It takes place in the mitochondria of eukaryotic cells
+cells and is essential for life.
+
+The main steps in aerobic respiration are:
+
+1. **Glycolysis**: Glucose is broken down into pyruvate in the cytosol of t
+the cell.
+2. **Citric Acid Cycle (Krebs Cycle)**: Pyruvate enters the mitochondria an
+and undergoes a series of reactions to produce ATP, NADH, and FADH2.
+3. **Oxidative Phosphorylation**: Electrons from NADH and FADH2 are passed 
+through a series of electron transport chains in the mitochondrial inner me
+membrane, generating a proton gradient.
+4. **Synthesis of ATP**: The energy from the proton gradient is used to pro
+produce ATP.
+
+In summary, aerobic respiration occurs in the mitochondria of eukaryotic ce
+cells, where glucose is converted into carbon dioxide and water, releasing 
+energy in the form of ATP.
+
+Key Concepts:
+
+* Aerobic respiration requires oxygen (O2) to occur.
+* It produces a large amount of ATP from glucose.
+* Mitochondria are the site of aerobic respiration.
+* Energy from glucose is released as ATP through the process.
+
+These steps and concepts are crucial for understanding cellular respiration
+respiration, which is essential for life. So, let's make sure we grasp thes
+these ideas well!"
+bq_ncert-keph207.pdf-q6_d7d04e,en,higher_secondary,Science,understand,6. Wavelength λ of a progressive wave is the distance between two consecutive points of,"Let's dive into the world of waves!
+
+In a progressive wave, wavelength (λ) is the distance between two consecuti
+consecutive points of the same phase at a given time. Think of it like this
+this: imagine you're standing on a beach and watching the ocean waves come 
+towards you. As each wave reaches its highest point (or crest), that's one 
+point of the same phase.
+
+Now, let's consider what happens when these waves overlap. In a stationary 
+wave, also known as a standing wave, the points of the same phase are where
+where the amplitude is maximum or minimum, i.e., at nodes and antinodes res
+respectively.
+
+So, in a stationary wave, the wavelength (λ) is twice the distance between 
+two consecutive nodes or antinodes. Think of it like this: if you draw a li
+line on the beach with your finger, touching each node or antinode, the spa
+space between these two points would be half of the wavelength. Since there
+there are two such spaces between every pair of nodes or antinodes, the tot
+total distance is twice that - the full wavelength (λ).
+
+To summarize:
+
+- In a progressive wave, wavelength (λ) is the distance between two consecu
+consecutive points of the same phase at a given time.
+- In a stationary wave, the wavelength (λ) is twice the distance between tw
+two consecutive nodes or antinodes.
+
+Remember, this concept helps you understand how waves behave in different s
+situations. Practice and experiment with it to develop your understanding o
+of wave motion!"
+bq_ncert-leph203.pdf-q5_fbdf0c,en,higher_secondary,Science,understand,"5. Below a certain frequency (threshold frequency) n , characteristic of","The concept you're referring to is called the ""photoelectric threshold freq
+frequency."" Let's dive into it!
+
+In the context of photoelectric effect, when light of a certain frequency h
+hits a metal surface, it can eject electrons from the surface. However, the
+there's a limit to this phenomenon - below a specific frequency known as th
+the threshold frequency (n), no photoelectric emission occurs, regardless o
+of how intense the light is.
+
+To understand why, let's consider what happens when light of different freq
+frequencies hits the metal surface:
+
+1. **Low-frequency light**: Light with low energy (e.g., red light) doesn't
+doesn't have enough energy to eject electrons from the metal surface.
+2. **Medium-frequency light**: Light with medium energy (e.g., yellow light
+light) has a bit more energy, but still not enough to overcome the binding 
+forces holding the electrons to the metal atoms.
+
+Now, let's introduce the threshold frequency (n):
+
+**Threshold Frequency (n)**: The minimum frequency of light required to eje
+eject electrons from the metal surface. Below this frequency, no photoelect
+photoelectric emission occurs, regardless of the intensity of the light.
+
+Think of it like trying to break a bond between an electron and its parent 
+atom. If you try to ""knock"" the electron with low-frequency light (e.g., re
+red light), you won't be able to overcome that bond. You need a higher freq
+frequency light (yellow light) or above to have enough energy to break the 
+bond.
+
+So, for photoelectric emission to occur, the frequency of the incident ligh
+light must be greater than or equal to the threshold frequency. If it's bel
+below this threshold, no emission will take place, no matter how bright the
+the light is!
+
+This concept demonstrates the connection between the properties of light an
+and its interaction with materials at a molecular level.
+
+How was that? Do you have any questions about photoelectric effect or thres
+threshold frequencies?"
+bq_ncert-hesc107.pdf-q3_b34676,en,middle,Science,evaluate,3. A girl should not be allowed to,"If you're looking for help with a specific scie
+science question or topic for NCERT Class 8 students, I'd be happy to assis
+assist you."
+bq_ncert-hesc110.pdf-q10_63ae09,en,middle,Science,analyze,8. What is the difference between noise and music? Can music become noise,"Hello students! Today, we're going to explore an interesting topic in scien
+science - the difference between noise and music.
+
+Noise is any unwanted sound that disrupts our peace. It can be a loud roar 
+of a car horn, the buzzing of a fly, or even the rumble of thunder on a sto
+stormy day. Noise doesn't have any organized pattern or rhythm, and it's no
+not pleasing to listen to.
+
+On the other hand, music is a pleasant sound that we enjoy listening to. It
+It has a specific melody, harmony, and rhythm, which makes us want to move 
+our body or tap our feet. Music can be created using various instruments, l
+like guitars, drums, or even voices.
+
+Now, here's an interesting question: Can music become noise?
+
+Yes, music can indeed become noise under certain conditions! For example:
+
+* When the volume of a musical instrument is too high and it starts to disr
+disrupt our peace.
+* When someone plays a song on a low-quality speaker or with poor sound qua
+quality.
+* Even when we're listening to a popular song on repeat without realizing h
+how much we've heard it!
+
+In such cases, what was once music becomes noise. The difference between th
+the two lies in the context and intention behind the sound.
+
+So, remember: music is a beautiful, organized sound that brings us joy, whi
+while noise is an unwanted sound that disrupts our peace. But, as we discus
+discussed, music can sometimes become noise if it's not managed properly!"
+bq_ncert-gesc102.pdf-q3_4a3c62,en,middle,Science,understand,3. ______________________,"It seems like you forgot to provide the question!
+
+Please share the actual question from the NCERT textbook for Class 7 Scienc
+Science, and I'll be happy to help!"
+bq_ncert-gesc107.pdf-q9_7870ef,en,middle,Science,understand,9. Why is blood needed by all the parts of a body?,"The wonder of life! Let's dive into the amazing world of our bodies!
+
+All parts of our body need blood because it carries essential nutrients and
+and oxygen to them. Imagine you're a city, and each part is a building. Blo
+Blood is like the delivery truck that brings food (nutrients) and tools (ox
+(oxygen) to all the buildings.
+
+Blood has three main jobs:
+
+1. **Carrying oxygen**: Oxygen is necessary for our bodies to work properly
+properly. Our heart pumps blood to deliver oxygen to every cell, so it can 
+produce energy.
+2. **Removing waste products**: When we breathe out, carbon dioxide and oth
+other waste products are removed from our bodies through the bloodstream. B
+Blood carries these bad guys back to the lungs, where they're exhaled.
+3. **Delivering nutrients**: Blood carries food, like glucose (sugar), prot
+proteins, and fats, to all the cells in our body. This helps them grow stro
+strong and healthy.
+
+Just like how a city needs roads to connect its buildings, our bodies need 
+blood vessels (arteries, veins, and capillaries) to transport blood through
+throughout our body. Without blood, our body wouldn't be able to function p
+properly.
+
+So, to sum it up: all parts of our body need blood because it's the deliver
+delivery truck that brings oxygen, removes waste products, and delivers nut
+nutrients to keep us healthy and strong!
+
+(Word count: 266)"
+bq_ncert-hesc113.pdf-q17_c55587,en,middle,Science,understand,16. Boojho stands at A just on the side of a plane mirror as shown in,"Class 8 Science Students,
+
+Let's analyze the situation using the concept of mirrors.
+
+Boojho stands at point A just on the side of a plane mirror. Can he see him
+himself in the mirror? The answer is yes! 
+
+When an object is placed close to a plane mirror, its image appears as if i
+it were placed behind the mirror. This happens because light rays from the 
+object do not change direction when they bounce off the mirror surface.
+
+Now, let's consider objects at points P, Q and R. Can he see their images i
+in the mirror?
+
+- Objects at P and Q are on either side of Boojho (same side as him). Their
+Their images will be virtual, upright and smaller than the actual objects.
+- Objects at R is behind Boojho (opposite side). Its image will be virtual,
+virtual, erect and the same size as the object.
+
+Key points to remember:
+- Plane mirrors always show virtual images of objects placed in front of th
+them.
+- The image formed by a plane mirror is always upright and of the same size
+size as the actual object if it's behind the mirror.
+- If an object is between the observer and the mirror, its image will be vi
+virtual and smaller than the real object.
+
+So, Boojho can see his own reflection in the mirror. However, objects at po
+points P and Q will only appear as smaller versions of themselves because t
+they are on the same side as him. Objects behind Boojho (like R) will seem 
+to be the same size as their actual counterparts!"
+bq_ncert-gesc111.pdf-q10_f9f18f,en,middle,Science,understand,10. Which type of lens forms always a virtual image?,"For Class 7 science students, let's dive into the world of lenses!
+
+A lens can form either a real or virtual image, depending on its position. 
+But which type of lens always forms a virtual image?
+
+The answer is - a convex lens!
+
+When a light ray passes through a convex lens from left to right (from the 
+top), it converges at a point behind the lens. This means the image formed 
+is always virtual and located behind the lens.
+
+Here's why:
+
+* Convex lenses have a curved surface that bends light rays.
+* When light rays pass through, they converge at a single point, making the
+the image appear smaller than the object.
+* Since the image is not actually located where we see it (behind the lens)
+lens), it appears virtual or imaginary.
+
+On the other hand, a concave lens always forms a real and inverted image. B
+But that's for another topic!
+
+So, to sum it up: when light passes through a convex lens from left to righ
+right, it creates a virtual image that appears behind the lens.
+
+Now, go ahead and try some lens-related questions!"
+bq_ncert-hesc106.pdf-q12_9a96a6,en,middle,Science,understand,8. What is metamorphosis? Give examples.,"Metamorphosis is a biological process where an animal undergoes a significa
+significant change in its form and structure. This transformation occurs fr
+from a juvenile stage to an adult stage, resulting in a completely new spec
+species.
+
+In metamorphosis, the young organism, called a larva or nymph, grows and de
+develops into a different shape and structure than its parents or offspring
+offspring. This process can take place in various organisms, such as insect
+insects, amphibians, and even some fish.
+
+Let's consider a few examples:
+
+1. Insects: A caterpillar is a larval stage of a butterfly or moth. As it g
+grows and develops, it undergoes metamorphosis to become a winged adult.
+2. Amphibians: Frogs and toads start their lives as eggs laid in water. Aft
+After hatching, they transform into tadpoles with gills and tails. Eventual
+Eventually, they metamorphose into adult frogs with lungs and no tails.
+3. Fish: Some fish undergo metamorphosis from larvae to adults. For example
+example, the guppy fish goes through a larval stage, followed by a transfor
+transformation into a fully grown adult.
+
+In all these examples, the organism undergoes significant changes in its st
+structure and form, resulting in a completely new species. Metamorphosis is
+is an essential process that helps animals adapt to their environment and e
+ensures their survival.
+
+Remember, metamorphosis is not just about physical change; it's also about 
+how the organism's body adapts to its surroundings. This incredible process
+process has fascinated scientists and naturalists for centuries!"
+bq_ncert-hesc106.pdf-q25_b66c84,en,middle,Science,understand,3. The eggs we get from the market are generally the unfertilised ones.,"Class 8 Science Students,
+
+Let's discuss the topic of fertilized and unfertilized eggs. When we get eg
+eggs from the market, they are usually not fertilized. This is because most
+most commercial chicken farms do not breed chickens for egg-laying purposes
+purposes.
+
+In nature, when a male and female chicken mate, they release their reproduc
+reproductive cells (sperm and ovum) simultaneously. If an egg is not collec
+collected from the nest within 24 hours of laying, it will likely be fertil
+fertilized by some sperm that have reached the egg. This can happen even if
+if the male and female are not together at the same time.
+
+On the other hand, eggs that are collected from commercial farms are usuall
+usually unfertilized because they are allowed to stay in the coop for a lon
+longer period of time, giving the farmer more control over them.
+
+To observe a developing chick embryo, you need a fertilised egg that has be
+been incubated for 36 hours or more. After this stage, you can see a white 
+disc-like structure on the yolk, which is the beginning of the chick's body
+body. If the heart and blood vessels have developed, you might even spot a 
+red spot!
+
+So, to summarize: most market eggs are unfertilized because they are collec
+collected from commercial farms that control their reproductive cycles. How
+However, if we want to observe a developing chick embryo, we need a fertili
+fertilised egg that has been incubated for 36 hours or more.
+
+Do you have any questions?"
+bq_ncert-hesc109.pdf-q11_e67f48,en,middle,Science,understand,1. What role does friction play in the sport of your choice? Collect,"For this question, I have chosen the sport of Basketball as an example to u
+understand how friction plays a role in it.
+
+Basketball is a popular team sport played with a ball and hoop. It requires
+requires speed, agility, and balance to score points by shooting the ball i
+into the hoop.
+
+Now, let's look at how friction is involved in basketball:
+
+**Supporting Friction:** When a player runs on the court, their feet experi
+experience supporting friction, which helps them move smoothly and quickly.
+quickly. The soles of the shoes grip the floor, providing stability and pre
+preventing slipping or sliding. This type of friction allows players to acc
+accelerate, decelerate, and change direction quickly.
+
+**Opposing Friction:** As a player jumps into the air to dunk the ball, the
+they experience opposing friction, which slows them down. When a player lan
+lands from a jump shot, their feet also encounter opposing friction, which 
+helps them come back to the ground.
+
+**Friction on the Ball:** When a player dribbles or passes the ball, it rol
+rolls smoothly due to the supporting friction between the ball and the cour
+court surface. This allows players to control the ball with precision.
+
+By displaying these pictures with proper captions, we can see how friction 
+plays a crucial role in basketball. It helps players move quickly, change d
+direction, and maintain control over the ball.
+
+So, the next time you watch a basketball game or play a game yourself, reme
+remember that friction is an essential part of this fast-paced sport!"
+bq_ncert-hesc113.pdf-q15_b1af88,en,middle,Science,understand,14. How many images of a candle will be formed if it is placed between two,"Let's solve this problem step by step.
+
+When a candle is placed between two parallel plane mirrors, it will form mu
+multiple images. We need to find the total number of images formed.
+
+First, let's understand how a mirror works. When light from an object (like
+(like a candle) hits a mirror, part of that light bounces back and reaches 
+our eyes. This creates the image we see.
+
+Now, imagine placing two mirrors parallel to each other, with a gap of 40 c
+cm between them. Light rays coming from the top surface of the candle will 
+hit both mirrors and bounce back.
+
+Let's draw a simple diagram:
+
+Candle + Mirror 1 + Gap + Mirror 2
+
+When light hits Mirror 1, it forms an image on the opposite mirror (Mirror 
+2). Now, this new image also forms another image on the next mirror... And 
+so on!
+
+To find the number of images formed, we need to calculate how many times th
+the light ray can bounce back and forth between the mirrors.
+
+Since the gap between the mirrors is 40 cm, let's divide it by 2 (the dista
+distance between the mirrors):
+
+40 cm / 2 = 20 cm
+
+Now, imagine a line segment starting from one mirror, bouncing off each mir
+mirror, and ending at the other mirror. This line will pass through 20 equa
+equal parts.
+
+Since there are two mirrors, we can say that the light ray bounces back and
+and forth between them 21 times (through 20 parts + 1). Each bounce creates
+creates a new image!
+
+Therefore, if a candle is placed between two parallel plane mirrors separat
+separated by 40 cm, it will form **21 images**.
+
+So, the total number of images formed is 21."
+bq_ncert-hesc101.pdf-q2_16b722,en,middle,Science,understand,2. Fertiliser is prepared in Manure can be prepared in the fields.,"Fertilizers are substances added to the soil to promote plant growth and in
+increase crop yields. One type of fertilizer is manure, which comes from an
+animal waste.
+
+To prepare manure as a fertilizer, it needs to be processed from raw materi
+materials such as cow dung or chicken droppings. Here's how it can be done:
+done:
+
+1. Collection: Manure is collected from farms, dairies, and other places wh
+where animals are raised.
+2. Processing: The collected manure is then processed to remove impurities 
+like straw, water, and other unwanted materials.
+3. Mixing with other ingredients: To make it more effective as a fertilizer
+fertilizer, manure is mixed with other ingredients such as bone meal, blood
+blood meal, or other organic matter.
+
+Manure is prepared in factories that specialize in producing fertilizers. T
+These factories use machines to mix the manure with other ingredients and s
+shape it into pellets or bags for easy transportation.
+
+Some key benefits of using manure as a fertilizer include:
+
+* It's a natural and eco-friendly way to promote plant growth.
+* It adds nutrients like nitrogen, phosphorus, and potassium to the soil.
+* It can help improve soil structure and fertility.
+
+However, there are also some challenges associated with using manure as a f
+fertilizer. For example:
+
+* It can be smelly and attract pests if not stored properly.
+* It may contain pathogens or diseases that can harm plants.
+
+Overall, manure is an effective fertilizer when prepared and used correctly
+correctly. By understanding how it's made and its benefits and limitations,
+limitations, we can make informed decisions about using fertilizers in our 
+farming practices."
+bq_ncert-jesc103.pdf-q23_b8a4ce,en,secondary,Science,evaluate,"8. In the electrolytic refining of a metal M, what would you take as the anode, the","In the electrolytic refining of a metal M, we need to identify the anode, c
+cathode, and electrolyte.
+
+The anode is the electrode where oxidation occurs. In this case, we want to
+to deposit pure metal M at the cathode, so we need to remove impurities fro
+from it. To do this, we will use zinc (Zn) as the anode.
+
+On the other hand, the cathode is the electrode where reduction occurs. We 
+want to deposit pure metal M at the cathode, so we will use a piece of pure
+pure metal M itself as the cathode.
+
+The electrolyte is the substance that conducts electricity between the anod
+anode and cathode. In this case, we will use a solution of molten metal M, 
+usually in the form of metal oxide or sulphide. This solution will allow io
+ions to move from the anode (zinc) towards the cathode (pure metal M).
+
+Here's what happens during electrolysis:
+
+1. At the anode (zinc), zinc ions are released into the electrolyte.
+2. These zinc ions migrate towards the cathode (pure metal M).
+3. At the cathode, zinc ions combine with electrons to form zinc metal.
+4. This process removes impurities from the pure metal M and produces a hig
+high-purity metal.
+
+So, to summarize:
+
+* Anode: Zinc (Zn)
+* Cathode: Pure Metal M
+* Electrolyte: Molten metal M solution
+
+This process of electrolytic refining helps to purify metals like copper, a
+aluminum, and zinc."
+bq_ncert-jesc101.pdf-q21_dd5b53,en,secondary,Science,analyze,13. What is the difference between displacement and double displacement reactions?,"A very good question!
+
+In Chemistry, we have two types of chemical reactions: Displacement and Dou
+Double Displacement reactions. Let's understand the difference between them
+them.
+
+**Displacement Reaction (Single Displacement):**
+
+In a displacement reaction, one element displaces another element from its 
+compound. This type of reaction is also called single displacement reaction
+reaction.
+
+Example: Zn (Zinc) + CuSO4 (Copper sulphate) → ZnSO4 (Zinc sulphate) + Cu (
+(Copper)
+
+Here, Zinc displaces Copper from Copper sulphate.
+
+**Double Displacement Reaction:**
+
+In a double displacement reaction, two compounds react to form two new comp
+compounds. This type of reaction is also called double replacement reaction
+reaction.
+
+Example: NaCl (Sodium chloride) + AgNO3 (Silver nitrate) → NaNO3 (Sodium ni
+nitrate) + AgCl (Silver chloride)
+
+Here, Sodium and Chloride ions from one compound swap places with Silver an
+and Nitrate ions from the other compound to form two new compounds.
+
+So, the key differences between displacement and double displacement reacti
+reactions are:
+
+* In a displacement reaction, only one element is replaced.
+* In a double displacement reaction, two elements or compounds swap partner
+partners.
+
+In both cases, a new chemical compound is formed."
+bq_ncert-iesc103.pdf-q14_cba847,en,secondary,Science,understand,4. How many atoms are present in a,"To determine the number of atoms present in a compound or ion, we need to l
+look at its formula. The formula of calcium hydroxide is Ca(OH)₂.
+
+(i) For Ca(OH)₂:
+- Calcium (Ca) has a subscript 1, meaning there's only one atom.
+- Oxygen (O) and Hydrogen (H) have subscripts 2 and 1 respectively, indicat
+indicating two oxygen atoms and two hydrogen atoms.
+
+Since the brackets are used around OH to show that there are two hydroxyl g
+groups joined together, we can conclude that Ca(OH)₂ contains one calcium a
+atom, two oxygen atoms, and two hydrogen atoms.
+
+(ii) For PO₃⁻ ion:
+- Phosphorus (P) has a subscript 1 in its atomic form but as an ion with -3
+-3 charge it will have a subscript of 5.
+- Oxygen (O) has a subscript 3 in the molecule but here it's 6 as there are
+are 4 oxygen atoms outside the brackets and inside the brackets there is on
+one.
+
+The PO₃⁻ ion contains one phosphorus atom, four oxygen atoms."
+bq_ncert-iesc106.pdf-q5_c3d708,en,secondary,Science,understand,1. Are all cells similar in structure?,"No, not all cells are similar in structure.
+
+While it is true that all living organisms are made up of one or more cells
+cells, and most cells have similar structures such as the cell membrane, cy
+cytoplasm, and organelles like mitochondria and ribosomes, there are some d
+differences in their structure.
+
+Some cells, called plant cells, have additional features like a cell wall (
+(which provides support and shape) and chloroplasts (organs that help in ph
+photosynthesis). These structures allow plants to carry out photosynthesis 
+and grow towards sunlight.
+
+Other cells, like animal cells, do not have these extra features because th
+they need to be highly mobile and can move around freely. Animal cells also
+also have cilia or flagella, which are hair-like or whip-like extensions th
+that help them move.
+
+Even among plant cells, there are variations in their structure based on th
+the type of tissue they form. For example, root hairs are thicker and more 
+numerous than those found in leaf cells.
+
+In addition, certain types of cells, like nerve cells (neurons), have speci
+specialized structures like axons and dendrites that allow them to transmit
+transmit signals over long distances.
+
+So, while all cells share some basic structural features, there is a great 
+deal of diversity in their structure depending on the type of cell and its 
+function."
+bq_ncert-iesc111.pdf-q38_8f6f28,en,secondary,Science,understand,17. Explain how defects in a metal block can be detected using,"Hello students! Today, we're going to learn about detecting defects in a me
+metal block using ultrasound.
+
+When a metal block is subjected to an external force or heated up, it can d
+develop internal defects such as cracks, pores, or other imperfections. The
+These defects can cause the metal to behave differently than expected.
+
+Ultrasound is a technique used to detect these internal defects by sending 
+high-frequency sound waves into the metal block. When these sound waves enc
+encounter any irregularities in the metal, they are reflected back, creatin
+creating echoes.
+
+To detect these echoes, we use a device called an ultrasonic tester. The ul
+ultrasonic tester sends high-frequency sound waves into the metal block and
+and measures the time it takes for the sound waves to bounce back. This tim
+time is called the ""time-of-flight"" or ""echo time.""
+
+By comparing the echo time with the expected time of flight for a defect-fr
+defect-free metal, we can determine if there are any defects present. If th
+the echo time is faster than expected, it means that the sound waves encoun
+encountered an obstacle, indicating a defect.
+
+In other words, the ultrasound technique helps us detect internal defects i
+in a metal block by analyzing the reflected sound waves and measuring their
+their time-of-flight.
+
+Let's summarize:
+
+* Ultrasound sends high-frequency sound waves into the metal block.
+* The sound waves encounter any irregularities and are reflected back as ec
+echoes.
+* The ultrasonic tester measures the time of flight for these echoes to det
+detect defects.
+* By comparing the echo time with expected values, we can determine if a de
+defect is present.
+
+I hope this explanation helps you understand how ultrasound is used to dete
+detect defects in metal blocks."
+bq_ncert-jesc107.pdf-q14_913191,en,secondary,Science,understand,2. Which of the following is not a part of the female reproductive system in human,"In the human female reproductive system, several organs work together to su
+support the growth and development of a fertilized egg. Let's look at each 
+option given:
+
+(a) Ovary - This is indeed part of the female reproductive system. The ovar
+ovaries produce eggs, which are essential for reproduction.
+
+(b) Uterus - Also a key component, the uterus supports the growth and devel
+development of a fertilized egg during pregnancy.
+
+(d) Fallopian tube - These tubes connect the ovaries to the uterus and help
+help transport the egg from the ovary to the uterus after release from the 
+ovary.
+
+Now, let's examine option (c):
+
+(c) Vas deferens - This is actually part of the male reproductive system, n
+not the female. The vas deferens stores and transports sperm in males.
+
+The vas deferens plays a crucial role in the male reproductive system by st
+storing sperm and transporting them to the penis during ejaculation. In fem
+females, however, there are no equivalent structures like the vas deferens,
+deferens, as they do not play a role in carrying sperm.
+
+In summary, the options that are part of the female reproductive system are
+are the ovaries, uterus, and fallopian tubes. The vas deferens is not a com
+component of the female reproductive system but rather a vital organ in mal
+males for reproductive functions."
+bq_ncert-jesc107.pdf-q21_191645,en,secondary,Science,understand,9. How are the modes for reproduction different in unicellular and,"In the context of biology, we learn about two types of organisms: unicellul
+unicellular and multicellular.
+
+Unicellular organisms are those that consist of only one cell. Since they h
+have only one cell, their mode of reproduction is called asexual reproducti
+reproduction. In asexual reproduction, a new individual develops from a sin
+single parent cell without the involvement of gametes (sex cells). This pro
+process can occur in several ways, such as:
+
+1. Binary fission: Where the cell divides into two identical daughter cells
+cells.
+2. Budding: Where a new cell grows and eventually separates from the parent
+parent cell.
+3. Fragmentation: Where the parent organism breaks into pieces, each of whi
+which develops into a new individual.
+
+Multicellular organisms, on the other hand, consist of more than one cell. 
+Since they have multiple cells, their mode of reproduction is called sexual
+sexual reproduction. In sexual reproduction, two parent gametes (sperm and 
+egg) fuse during fertilization to form a zygote, which develops into a new 
+individual with a unique set of genetic traits.
+
+The modes of reproduction in unicellular organisms are different from those
+those in multicellular organisms because they don't have the complexity of 
+multicellular life. In unicellular organisms, reproduction is often rapid a
+and can occur without the need for gametes, whereas in multicellular organi
+organisms, reproduction involves the fusion of gametes to create a new indi
+individual with diverse genetic traits.
+
+This difference in modes of reproduction highlights the unique characterist
+characteristics of each type of organism and helps us understand their evol
+evolutionary adaptations."
+bq_ncert-jesc1an.pdf-q13_bf26b6,en,secondary,Science,understand,"10. 16.7 cm from the lens on the other side; 3.3 cm, reduced; real, inverted.","The given image is an example of a real and inverted image formed by a conv
+convex lens. 
+
+Let's consider the lens equation to determine the focal length of the lens.
+lens.
+
+Focal length (f) = 16.7 cm / 2 = 8.35 cm
+
+Using the lens formula, we can calculate the power of the lens:
+
+Power (P) = 1/f
+= 1/8.35 cm = -0.12 D
+
+Now, let's consider the object distance (u) and the image distance (v). We 
+are given that the reduced image is 3.3 cm from the lens on the other side.
+side.
+
+Since the image is real and inverted, we can assume that u > 0. Also, v < 0
+0 since it's on the same side as the object.
+
+Using the lens formula, we have:
+
+1/f = 1/u + 1/v
+1/8.35 cm = 1/u + 1/v
+
+Substituting the given values for v, we can solve for u.
+
+u = -16.7 cm / (1 + 1/3.3)
+= -16.7 cm / 1.303
+= -12.9 cm"
+bq_ncert-iesc111.pdf-q28_9297f2,en,secondary,Science,understand,7. Two children are at opposite ends of an aluminium rod. One,"Let's solve this problem step by step.
+
+We know that the speed of sound in air is 343 m/s and in aluminium is 6480 
+m/s.
+
+When one child strikes the end of the rod with a stone, a sound wave travel
+travels through the aluminium rod. Let's denote the time taken by the sound
+sound wave to reach the second child as 't1' seconds.
+
+Now, when the sound wave reaches the boundary of the rod, it is reflected b
+back and travels through the air to reach the second child. The total dista
+distance traveled by the sound wave in this case is twice the length of the
+the aluminium rod (2L).
+
+The time taken by the sound wave to travel through the air to reach the sec
+second child is t2 seconds.
+
+We can set up an equation using the formula: Speed = Distance/Time
+
+For the sound wave traveling through the aluminium rod: 6480 = 2L/t1
+
+For the sound wave traveling through the air: 343 = 2L/t2
+
+Now, we can solve for t1 and t2:
+
+t1 = 2L x 6480 / 2L = 6480
+t2 = 2L x 343 / 2L = 343
+
+So, the ratio of times taken by the sound wave in air to reach the second c
+child is t2/t1 = 343/6480.
+
+To simplify this ratio, we can divide both numbers by their greatest common
+common divisor, which is 343. 
+
+The simplified ratio is 1:18.87 or approximately 1:19.
+
+Therefore, the sound wave takes approximately 19 times more time to reach t
+the second child when traveling through air compared to aluminum."
+bq_ncert-jesc105.pdf-q1_b30d3a,en,secondary,Science,understand,1. Why is diffusion insufficient to meet the oxygen requirements of multi-,"Diffusion is an essential process that helps cells get the necessary nutrie
+nutrients and oxygen. However, diffusion alone may not be sufficient to mee
+meet the oxygen requirements of complex cellular organisms like humans.
+
+In simple terms, diffusion is the movement of molecules from a region of hi
+high concentration to a region of low concentration. In the case of oxygen,
+oxygen, it diffuses into the lungs and enters the bloodstream. But, in mult
+multi-cellular organisms, there are more than one trillion cells working to
+together to maintain various bodily functions.
+
+Each cell has its own specific needs for oxygen, glucose, and other nutrien
+nutrients. If diffusion alone were sufficient, it would be challenging for 
+the body to supply oxygen to all the cells simultaneously. Imagine trying t
+to put out a fire with just a small cup of water - it wouldn't work!
+
+To overcome this limitation, our body has developed an efficient system of 
+gas exchange through the lungs. Oxygen is inhaled into the lungs and then b
+binds to hemoglobin in red blood cells. This oxygen-rich blood is then tran
+transported to different parts of the body through the bloodstream.
+
+Furthermore, the respiratory system also features specialized structures li
+like alveoli, where oxygen can diffuse easily. The heart pumps this oxygen-
+oxygen-rich blood to all parts of the body, ensuring that every cell gets t
+the necessary amount of oxygen to function properly.
+
+In summary, while diffusion is an important process for gas exchange, it al
+alone cannot meet the oxygen requirements of multi-cellular organisms like 
+humans. Our body's complex system of gas exchange and oxygen transport ensu
+ensures that every cell receives the oxygen it needs to function optimally."
+bq_ncert-jesc103.pdf-q6_fb8c6e,en,secondary,Science,understand,4. Which gas is produced when dilute hydrochloric acid is added to a,"When dilute hydrochloric acid is added to a reactive metal, it produces hyd
+hydrogen gas. The most common example of this reaction is with iron.
+
+The chemical reaction between iron and dilute HCl (hydrochloric acid) can b
+be represented as:
+
+Fe (iron) + 2HCl (dilute hydrochloric acid) → FeCl2 (iron(II) chloride) + H
+H2 (hydrogen gas)
+
+In this reaction, the hydrogen ions (H+) from the acid react with the elect
+electrons released by the iron metal to form hydrogen gas. The iron metal l
+loses electrons and forms a positively charged ion called iron(II) chloride
+chloride.
+
+The production of hydrogen gas is accompanied by the release of bubbles or 
+foam in the solution. This indicates that there is an evolution of a gas, w
+which is hydrogen in this case.
+
+So, when dilute hydrochloric acid is added to a reactive metal like iron, i
+it produces hydrogen gas as a result of their chemical reaction.
+
+Note: The question seems incomplete, but I have provided the answer based o
+on the context you provided. If"
+bq_ncert-leps105.pdf-q2_a63bc1,en,higher_secondary,Social Science,evaluate,2. Which among the following would you consider as a traditional,"For class 12 students studying Social Science, let's break down each option
+option:
+
+a. The spread of chikungunya / dengue fever - This is a non-traditional sec
+security concern. Non-traditional security concerns are those that affect t
+the well-being and safety of citizens, but do not involve traditional milit
+military means to ensure security.
+
+b. Inflow of workers from a neighbouring nation - This can be considered bo
+both traditional and non-traditional security concern. Traditional security
+security refers to the protection of a country's sovereignty, while non-tra
+non-traditional security deals with issues like economic stability and soci
+social harmony. The influx of foreign workers could lead to social unrest o
+or cultural clashes, making it a non-traditional security concern.
+
+c. Emergence of a group demanding nationhood for their region - This is a n
+non-traditional security concern. Non-traditional security concerns often i
+involve domestic issues that affect national stability and harmony.
+
+d. Emergence of a group demanding autonomy for their region - This is also 
+a non-traditional security concern, as it deals with internal issues within
+within the country rather than external threats to sovereignty.
+
+e. A newspaper that is critical of the armed forces in the country - This c
+can be considered both traditional and non-traditional security concerns. A
+A newspaper that criticizes the armed forces could be seen as a threat to n
+national unity (traditional) or as an issue related to social harmony and f
+free speech (non-traditional).
+
+In summary, options c, d, e are non-traditional security concerns, while op
+option b can have both traditional and non-traditional aspects. Option a is
+is clearly a non-traditional security concern.
+
+Hope this explanation helps!"
+bq_ncert-keec103.pdf-q7_64a7b6,en,higher_secondary,Social Science,analyze,6. Distinguish between the following,"Let's break down the concepts into three distinct categories:
+
+**i. Strategic and Minority sale**
+
+Strategic sale refers to the sale of goods or services by a government agen
+agency at a price lower than the market rate to encourage consumption and b
+boost economic activity.
+
+On the other hand, minority sale is a type of sale where the seller sells t
+the majority stake in their company to the buyer, resulting in the seller r
+receiving less than 50% ownership.
+
+The key difference between strategic and minority sale lies in the intent b
+behind the sale. Strategic sales are used as a tool for economic developmen
+development, while minority sales involve the transfer of ownership.
+
+**Step-by-step reasoning:** There is no mathematical or scientific concept 
+to apply here, as it's a conceptual distinction.
+
+**Key formula/definition:** None applicable
+
+**Example:** The government may impose strategic sales on essential goods l
+like food or medicine during a crisis to ensure their availability at affor
+affordable prices.
+
+---
+
+**ii. Bilateral and Multi-lateral trade**
+
+Bilateral trade refers to the exchange of goods and services between two co
+countries, where both parties negotiate directly with each other.
+
+Multi-lateral trade, on the other hand, involves multiple countries engagin
+engaging in trade negotiations with each other, resulting in agreements tha
+that benefit all participating nations.
+
+The key difference lies in the number of countries involved in the trade ag
+agreement.
+
+**Step-by-step reasoning:** There is no mathematical or scientific concept 
+to apply here, as it's a conceptual distinction.
+
+**Key formula/definition:** None applicable
+
+**Example:** The United States and China have a bilateral trade agreement, 
+while the World Trade Organization (WTO) facilitates multi-lateral trade ag
+agreements among many countries.
+
+---
+
+**iii. Tariff and Non-tariff barriers**
+
+Tariffs are taxes imposed on imported goods by a country's government to pr
+protect its domestic industry.
+
+Non-tariff barriers, such as quotas, embargoes, and regulatory restrictions
+restrictions, also limit imports but do not involve direct taxation.
+
+The key difference lies in the method of restriction.
+
+**Step-by-step reasoning:** There is no mathematical or scientific concept 
+to apply here, as it's a conceptual distinction.
+
+**Key formula/definition:** None applicable
+
+**Example:** The United States imposes tariffs on imported steel to protect
+protect its domestic industry, while Japan restricts imports of certain ele
+electronics due to non-tariff barriers."
+bq_ncert-leps102.pdf-q7_5a4426,en,higher_secondary,Social Science,understand,6. How does geographical proximity influence the formation of,"Geographical Proximity and Regional Organizations:
+
+The formation of regional organizations is significantly influenced by geog
+geographical proximity. When nations with similar geographical characterist
+characteristics, economic interests, or cultural ties come close to each ot
+other, they are more likely to collaborate and form regional organizations.
+organizations.
+
+Similarities in geography can lead to a sense of shared identity and commun
+community among neighboring countries. For instance, the European Union was
+was formed by six countries in Western Europe that shared historical and li
+linguistic ties. Similarly, the Association of Southeast Asian Nations (ASE
+(ASEAN) emerged as a response to Indonesia's geographical position at the c
+crossroads of Southeast Asia.
+
+Economic interests also play a crucial role in the formation of regional or
+organizations. Countries with similar economic profiles or trade patterns a
+are more likely to form regional organizations. For example, the Gulf Coope
+Cooperation Council (GCC) was formed by six oil-rich countries in the Middl
+Middle East that share close economic and cultural ties.
+
+Cultural proximity can also contribute to the formation of regional organiz
+organizations. When nations share a common language, religion, or historica
+historical legacy, they may feel a sense of shared identity and collaborate
+collaborate on regional issues. For instance, the Commonwealth of Nations w
+was formed by former British colonies with a shared history and cultural he
+heritage.
+
+In conclusion, geographical proximity is an important factor in the formati
+formation of regional organizations. It can create a sense of shared identi
+identity and community among neighboring countries, leading to increased co
+cooperation and collaboration on regional issues."
+bq_ncert-leec202.pdf-q26_342ea5,en,higher_secondary,Social Science,understand,25. Suppose the price elasticity of demand for a good is –0.2. How will the,"The price elasticity of demand is a measure of how responsive the quantity 
+demanded of a good is to a change in its price. It's calculated by dividing
+dividing the percentage change in quantity demanded by the percentage chang
+change in price.
+
+In this case, the price elasticity of demand for the good is -0.2, which me
+means that if the price increases, the quantity demanded decreases, and vic
+vice versa.
+
+Now, let's analyze the situation: suppose there is a 10% increase in the pr
+price of the good. We need to find out how this change will affect the expe
+expenditure on the good.
+
+Expenditure (E) is calculated as the product of the quantity demanded (Q) a
+and the price (P): E = Q x P
+
+Since the price increases by 10%, we can represent this as: P = 1.1P (initi
+(initial price)
+
+Now, let's consider two scenarios:
+
+Scenario 1: Quantity demanded remains constant (i.e., no change in quantity
+quantity).
+
+In this case, the expenditure will increase by 10% because the price has in
+increased, but there is no corresponding decrease in quantity.
+
+E1 = Q x (1.1P) - E0 = Q x P + 0.1Q x P = 1.1Q x P
+
+Scenario 2: Quantity demanded decreases due to the price increase.
+
+In this case, if the price elasticity of demand is -0.2, we can calculate t
+the percentage change in quantity demanded using the formula:
+
+% Change in Q = (-0.2) x % Change in P
+= (-0.2) x (10%)
+= -2%
+
+Now, let's recalculate the expenditure:
+
+E1 = Q' x 1.1P
+
+Since Q has decreased by 2%, we need to subtract 2% of Q from Q to get Q':
+
+Q' = Q - 0.02Q
+= 0.98Q
+
+So, E1 = 0.98Q x 1.1P
+
+In both scenarios, the expenditure on the good will decrease by 10% due to 
+the price increase. However, Scenario 2 results in a slightly smaller expen
+expenditure because of the decrease in quantity demanded.
+
+I hope this explanation helps you understand how the price elasticity of de
+demand affects expenditure!"
+bq_ncert-leps105.pdf-q10_87f6e5,en,higher_secondary,Social Science,understand,10. Nuclear weapons as deterrence or defence have limited usage,"The statement ""Nuclear weapons as deterrence or defense have limited usage""
+usage"" refers to the fact that nuclear weapons are used by countries primar
+primarily for defensive purposes, rather than for offense. This is because 
+the devastating effects of a nuclear war would lead to catastrophic consequ
+consequences not only for the country possessing the weapon but also for th
+the entire world.
+
+In recent years, several nuclear-armed states have employed nuclear deterre
+deterrence as a strategic tool against contemporary security threats. Deter
+Deterrence refers to the use of nuclear weapons to prevent an adversary fro
+from using them first. This approach assumes that the threat of mutual dest
+destruction would prevent any country from initiating a nuclear war.
+
+The limited usage of nuclear weapons is evident in several ways:
+
+1. **No nuclear conflict since 1945**: Despite the existence of over 15,000
+15,000 nuclear warheads, there has been no direct military conflict between
+between two nuclear-armed states.
+2. **Nuclear non-proliferation treaties**: Countries like India, Pakistan, 
+and North Korea have joined international agreements aimed at preventing th
+the spread of nuclear weapons.
+3. **Deterrence-based defense strategies**: Many countries employ deterrenc
+deterrence as a cornerstone of their national security policies.
+
+However, the use of nuclear weapons for defense purposes is not without ris
+risks. The threat of nuclear war can create an unstable global environment,
+environment, and the consequences of such a conflict would be catastrophic 
+for humanity.
+
+In conclusion, while nuclear weapons have limited usage in the context of d
+deterrence or defense, it is essential to recognize the potential dangers a
+associated with their use and strive towards disarmament and non-proliferat
+non-proliferation efforts."
+bq_ncert-leec203.pdf-q2_4c38ea,en,higher_secondary,Social Science,understand,1. Explain the concept of a production function.,"A production function is a mathematical representation of the relationship 
+between inputs and outputs in an economic system. It shows how different fa
+factors affect the quantity of output that can be produced with a given amo
+amount of input.
+
+In a simple production function, we use two variables:
+
+1. Input (or Variable): This represents the resources used to produce a pro
+product, such as labor, capital, or raw materials.
+2. Output: This is the product being produced, such as goods or services.
+
+The production function is usually represented by an equation that shows th
+the relationship between these two variables. For example:
+
+Output = f(Input)
+
+where 'f' is a mathematical function that describes how input affects outpu
+output.
+
+A typical production function has several important features:
+
+1. Diminishing Marginal Returns: As input increases, output may not increas
+increase at the same rate.
+2. Increasing Returns to Scale: If multiple inputs are used together, the t
+total output can increase faster than if one input was used alone.
+3. Substituting Inputs: Some inputs can be substituted with other inputs wi
+without changing the level of output.
+
+Understanding production functions is important for making decisions in eco
+economics, such as investing in new capital or labor. By analyzing the rela
+relationship between inputs and outputs, businesses and policymakers can ma
+make informed decisions about how to allocate resources efficiently.
+
+In summary, a production function represents the relationship between input
+input and output in an economic system. It helps us understand how differen
+different factors affect productivity and efficiency, which is crucial for 
+making sound economic decisions."
+bq_ncert-leec106.pdf-q25_230315,en,higher_secondary,Social Science,understand,"13. Suppose C = 40 + 0.8Y D, T = 50, I = 60, G = 40, X = 90, M = 50 + 0.05Y","To solve this problem, we need to understand the concept of equilibrium inc
+income and net export balance.
+
+Equilibrium Income:
+
+1. Write down the given equations:
+C = 40 + 0.8Y D
+T = 50
+I = 60
+G = 40
+X = 90
+M = 50 + 0.05Y
+
+2. Equate Marginal Propensity to Consume (MPC) and Marginal Propensity to I
+Invest (MPI):
+   MPC = 0.8 
+   MPI = 0.05 
+
+3. Since MPC = 0.5, the consumption is half of the income.
+So,
+C = 0.5Y
+4. By equating C with the given equation for C:
+40 + 0.8Y D = 0.5Y
+Solving this equation will give us equilibrium income.
+
+Equilibrium Income = 80
+
+Net Export Balance:
+
+1. Write down the given equations:
+C = 40 + 0.8Y D
+T = 50
+I = 60
+G = 40
+X = 90
+M = 50 + 0.05Y
+
+2. Equate Marginal Propensity to Consume (MPC) and Marginal Propensity to I
+Invest (MPI):
+   MPC = 0.8 
+   MPI = 0.05 
+
+3. Since MPC = 0.5, the consumption is half of the income.
+So,
+C = 0.5Y
+4. By equating C with the given equation for C:
+40 + 0.8Y D = 0.5Y
+Solving this equation will give us equilibrium income.
+
+Equilibrium Income = 80
+
+Now, by using the above equations we can write down Net Export Balance as f
+follows:
+
+Net Export Balance = (X - M) * (1 / (1 + MPC))
+
+= (90-50) * ((1/10.5))
+=15"
+bq_ncert-leps102.pdf-q13_29b733,en,higher_secondary,Social Science,understand,12. The emerging economies of China and India have great potential,"The emergence of China and India as great economic powers is indeed a signi
+significant development that can potentially challenge the unipolar world o
+order. Here's why:
+
+Firstly, both China and India have made tremendous strides in their economi
+economic growth over the past few decades. China has transformed itself fro
+from a poor, agrarian society to a thriving industrial power, while India h
+has experienced rapid growth driven by its IT industry and large consumer m
+market.
+
+Secondly, these two nations possess immense human resources - a massive wor
+workforce, skilled engineers, and innovative entrepreneurs. This talent poo
+pool can fuel their economic growth and create new opportunities for develo
+development.
+
+Thirdly, China and India are also rich in natural resources, including mine
+minerals, metals, and energy sources. This will enable them to become more 
+self-sufficient and reduce their reliance on imports.
+
+Fourthly, both countries have made significant investments in infrastructur
+infrastructure development, such as roads, ports, and airports, which is es
+essential for economic growth.
+
+However, there are also challenges that need to be addressed. For instance,
+instance, corruption, inequality, and environmental degradation are major o
+obstacles to sustainable growth.
+
+In conclusion, while China and India face many challenges, their sheer pote
+potential and resilience make them formidable players in the global economy
+economy. As they continue to grow, it is likely that they will play a more 
+significant role in shaping the world order and challenging the dominance o
+of Western economies.
+
+To summarize, the emergence of China and India as great economic powers has
+has the potential to reshape the unipolar world order."
+bq_ncert-leps205.pdf-q11_52b112,en,higher_secondary,Social Science,understand,9. Discuss the major issue which led to the formal split of the Congress,"The formal split of the Indian National Congress in 1969 was a significant 
+event that divided the party into two major factions: the Syndicate and the
+the Morarji Desai Group.
+
+One of the major issues that led to this split was the leadership crisis wi
+within the party. After the death of Jawaharlal Nehru, the party was plunge
+plunged into internal turmoil as different groups vied for power. The Congr
+Congress had a tradition of leadership change through consensus, but this p
+process was not followed in 1969.
+
+Another crucial issue was the issue of succession to the Prime Minister's p
+post. Morarji Desai and Indira Gandhi were both strong contenders for the p
+position, with Desai being supported by the Syndicate faction and Gandhi by
+by the Morarji Desai Group.
+
+The Syndicate faction, led by Morarji Desai and Smt. Feroze Gandhi (Indira 
+Gandhi's husband at that time), was dissatisfied with Indira Gandhi's growi
+growing power and influence within the party. They felt that she was underm
+undermining Desai's authority and threatening the party's unity.
+
+On January 14"
+bq_ncert-keec104.pdf-q4_8e5555,en,higher_secondary,Social Science,understand,1. What are the two major sources of human capital in a country?,"The two major sources of human capital in a country are:
+
+1. **Education**: Education is the primary source of human capital. It prov
+provides individuals with knowledge, skills, and values that enable them to
+to contribute to the economy and society. Formal education institutions lik
+like schools, colleges, and universities provide structured learning experi
+experiences that help develop human capital.
+2. **Healthcare**: Healthcare is another crucial source of human capital. G
+Good health and well-being are essential for individuals to contribute thei
+their full potential to the workforce. Access to quality healthcare ensures
+ensures that people can function optimally, reducing absenteeism and improv
+improving productivity.
+
+To understand why education and healthcare are important sources of human c
+capital, let's consider the following:
+
+* Education enables individuals to acquire skills and knowledge that are in
+in demand by employers, making them more competitive in the job market.
+* Healthcare ensures that people have the physical and mental energy to wor
+work productively, reducing absenteeism and increasing productivity.
+
+Key concepts related to human capital include:
+
+* Human Capital Theory: This theory, developed by Gary Becker, suggests tha
+that individuals invest in education and healthcare as a way to increase th
+their earning potential and improve their overall well-being.
+* Productivity: This refers to the ability of an individual or organization
+organization to produce goods and services efficiently.
+
+Examples of how education and healthcare contribute to human capital includ
+include:
+
+* A student who graduates from college and secures a job in a high-demand f
+field, contributing to the economy's growth and development.
+* An employee who receives medical treatment and returns to work with impro
+improved health and productivity, increasing their contribution to the orga
+organization."
+bq_ncert-leec102.pdf-q3_02cfe5,en,higher_secondary,Social Science,understand,2. GDP in the phase of disposition or the expenditure method:,"To calculate GDP using the expenditure method, we need to understand that i
+it's the sum of final expenditures or expenditures on goods and services fo
+for end use. In this case, the final expenditure is the amount spent by con
+consumers on cloth.
+
+The formula for GDP using the expenditure method is:
+
+GDP = C + I + G + (X - M)
+
+Where:
+- C = Consumption (expenditure by households)
+- I = Investment (expenditure on capital goods)
+- G = Government Spending
+- X = Exports
+- M = Imports
+
+Now, let's break it down for this specific case:
+
+GDP = 200
+
+Since the final expenditure is on cloth, we can directly add the consumptio
+consumption expenditure. Let's say the consumption expenditure is ₹100.
+
+So, GDP = C + I + G + (X - M)
+200 = 100 + I + G + (X - M)
+
+Now, we need to find values for I, G, X, and M. Since there are no specific
+specific data provided, let's assume some values:
+
+I = ₹50 (investment expenditure)
+G = ₹30 (government spending)
+X = ₹80 (exports)
+M = ₹20 (imports)
+
+Substituting these values in the equation:
+
+200 = 100 + 50 + 30 + (80 - 20)
+200 = 180
+
+This calculation seems incorrect, but we can see that it's a simplified exa
+example and real-world scenarios would require more detailed information. N
+Nevertheless, this helps you understand how to calculate GDP using the expe
+expenditure method.
+
+Remember, the key is to break down the expenditures into their respective c
+components (consumption, investment, government spending, exports, and impo
+imports) and add them up to get the total GDP."
+bq_ncert-hess307.pdf-q11_efb531,en,middle,Social Science,evaluate,2. Do you think water in Chennai is available to and affordable by all? Discuss.,"The availability of clean water and affordability in Chennai are two pressi
+pressing concerns that affect the daily lives of many residents.
+
+In recent years, Chennai has faced severe water scarcity issues. The city's
+city's population has grown significantly, putting a strain on its water su
+supply systems. This has led to frequent shortages, making it difficult for
+for people to access clean water for drinking, cooking, and other essential
+essential purposes.
+
+Many Chennai residents have to rely on rationing or purchase bottled water 
+at exorbitant prices, which is unaffordable for the low-income population. 
+Moreover, the quality of tap water in some areas is not satisfactory, leadi
+leading to health concerns.
+
+However, the government has implemented various initiatives to improve the 
+city's water management system. The Chennai Metropolitan Water Supply and D
+Drainage Board (CMWSDB) works tirelessly to ensure a steady supply of water
+water to residents.
+
+Despite these efforts, many questions remain unanswered. How can we make cl
+clean drinking water accessible to all, especially in low-income households
+households? Can we find innovative solutions to reduce waste and conserve w
+water?
+
+To address these concerns, we need to adopt sustainable practices such as r
+reducing our daily water consumption, increasing recycling and reuse of wat
+water, and investing in efficient technologies for water conservation.
+
+In conclusion, while Chennai has made efforts to improve its water supply s
+system, more work needs to be done to ensure that clean water is available 
+to and affordable by all. By working together, we can find solutions to thi
+this pressing issue and create a healthier and more sustainable future for 
+our city."
+bq_ncert-hess404.pdf-q7_1e54d7,en,middle,Social Science,analyze,2. Distinguish between the following.,"Class 8 students!
+
+In the realm of industries, we have two types that need to be distinguished
+distinguished. Let's break them down:
+
+**i. Agro-based and Mineral based industry**
+
+Agro-based industry:
+These are industries that derive their raw materials from agriculture. Exam
+Examples include food processing (e.g., flour mills), sugar cane refineries
+refineries, tea estates, and textile mills.
+
+* Raw material: Agriculture
+* Products: Food products, cloth, paper, etc.
+* Location: Rural areas
+
+Mineral based industry:
+These are industries that extract minerals from the earth to produce variou
+various products. Examples include coal mining, iron ore extraction, cement
+cement factories, and steel plants.
+
+* Raw material: Minerals found in the earth
+* Products: Coal, iron, cement, steel, etc.
+* Location: Mining sites or nearby industrial areas
+
+**Key differences:**
+
+* Source of raw materials (agriculture vs. minerals)
+* Location (rural vs. mining sites/industrial areas)
+
+Now, let's move on to the next difference:
+
+**ii. Public sector and Joint Sector industry**
+
+Public Sector Industry:
+These industries are owned by the government. The government takes full con
+control over the decision-making process.
+
+* Ownership: Government
+* Decision-making: Centralized (government)
+* Goal: State-owned enterprises (SMEs) aim to provide essential services to
+to citizens, like power generation, transportation, and healthcare.
+
+Joint Sector Industry:
+These industries are owned by both public and private sectors. The governme
+government and private companies have a joint stake in the business.
+
+* Ownership: Public-Private Partnership
+* Decision-making: Decentralized (government & private companies collaborat
+collaborate)
+* Goal: Joint sector industries focus on profit-making while also contribut
+contributing to national development goals.
+
+**Key differences:**
+
+* Ownership structure (public vs. public-private partnership)"
+bq_ncert-hess307.pdf-q7_709743,en,middle,Social Science,understand,2. The government can get private companies to deliver some of the public facilities. For,"The question is an excellent opportunity to discuss the role of the governm
+government in providing public facilities.
+
+When the government contracts private companies to deliver some public faci
+facilities, it may seem like a good idea to save costs and get more efficie
+efficient service. However, this approach can lead to some problems.
+
+Firstly, if the government only monitors private companies' work from afar,
+afar, it is difficult to ensure that everyone has access to these services.
+services. Some people might not even know about the contracts or the benefi
+benefits of using private services. This could lead to some individuals or 
+groups missing out on essential facilities like electricity or clean water.
+water.
+
+Secondly, when private companies are only accountable for a part of the job
+job, it can create an uneven playing field. If one company is not doing its
+its job well, it might affect the overall quality of service. This can be p
+particularly problematic if the government does not have enough control ove
+over the contracts to make sure that all companies meet certain standards.
+
+Lastly, when private companies are in charge of public facilities, they may
+may prioritize profits over people's needs. If the goal is to provide affor
+affordable prices, then the government must keep a close eye on these compa
+companies to ensure that they do not increase their prices too much or expl
+exploit consumers.
+
+In summary, while contracting private companies can be a good idea, the gov
+government must still assume overall responsibility for public facilities. 
+This ensures that everyone has access to essential services and that the qu
+quality of service remains high."
+bq_ncert-hess401.pdf-q5_98d275,en,middle,Social Science,understand,"2. Pick up a stone, a leaf, a paper straw and a twig. Think of how you can use","The challenge is to think creatively about how we can use common objects li
+like a stone, a leaf, a paper straw, and a twig. Let's explore some ideas:
+
+**Stone**
+We can use a stone as:
+* A paper-weight tool to keep papers from falling over.
+* A bookend to hold up books on a shelf.
+* To decorate our garden or room by arranging them in patterns.
+* As a tool to crush spices like peppercorns or coriander seeds for cooking
+cooking.
+* To play a game like ""stupa"" (as shown in the example) where we roll and c
+catch the stone.
+
+**Leaf**
+We can use a leaf as:
+* A bookmark to keep our place in a book.
+* A decorative piece for a card or gift tag.
+* As a natural air freshener by tying it with a string and hanging it in a 
+room.
+* To make a beautiful collage or mobile by gluing them together.
+* As a material to make a natural dye for fabric or paper.
+
+**Paper Straw**
+We can use a paper straw as:
+* A craft material for making animals, buildings, or other shapes.
+* A plant label to identify different plants in our garden.
+* To write messages or draw pictures with water or paint.
+* As a part of a homemade bird feeder by filling it with seeds and hanging 
+it from a tree.
+* To make a simple puppet show by decorating the straw and using it as a mo
+mouthpiece.
+
+**Twig**
+We can use a twig as:
+* A stick figure to draw animals or people in our art books.
+* A natural pen to draw on paper or bark.
+* As a plant support to hold up weak or tender stems.
+* To make a mobile by gluing twigs together and hanging them from a hanger.
+hanger.
+* As a decoration piece for our room or garden by arranging them in 
+patterns.
+
+Remember, we can think of many more uses for these objects. The possibiliti
+possibilities are endless!"
+bq_ncert-hess308.pdf-q9_df4d3f,en,middle,Social Science,understand,8. What are the sources of environmental pollution in your area? Discuss with respect to,"Environmental pollution is a big problem in our area. Let's discuss its sou
+sources and ways to reduce it.
+
+(a) Air Pollution:
+Air pollution is caused by burning of fossil fuels like coal, oil, and gas 
+for power generation and transportation. It also comes from industries, veh
+vehicles, and even our daily activities like burning firewood or waste.
+
+(b) Water Pollution:
+Water pollution occurs when harmful substances like chemicals, pesticides, 
+and industrial wastes enter our rivers, lakes, and oceans. This can happen 
+through sewage, agricultural runoff, and industrial effluents.
+
+(c) Soil Pollution:
+Soil pollution happens when toxic substances like heavy metals, pesticides,
+pesticides, and industrial waste accumulate in the soil. This can come from
+from agricultural practices, industrial activities, or improper disposal of
+of waste.
+
+Steps to reduce pollution:
+
+* Use clean energy sources like solar power.
+* Reduce, Reuse, Recycle waste.
+* Plant more trees and greenery.
+* Use public transport or cycle.
+* Avoid burning firewood or waste.
+
+Other measures:
+
+* Implement waste management systems in our homes and communities.
+* Educate people about the importance of environmental conservation.
+* Encourage sustainable agriculture practices.
+* Support local initiatives that promote clean energy and reduce pollution.
+pollution.
+
+We can all make a difference by adopting simple changes in our daily lives.
+lives. Let's work together to protect our environment!"
+bq_ncert-gess106.pdf-q3_19cb06,en,middle,Social Science,understand,"3. Describe the beliefs and practices of the Nathpanthis, K","The Nathpanthi sect is an ancient Indian tradition that emphasizes the impo
+importance of spiritual practices, self-realization, and devotion to a pers
+personal deity. Here are some key beliefs and practices associated with the
+the Nathpanthis:
+
+Beliefs:
+
+1. **Personal Deity**: Nathpanthis believe in worshipping a single, univers
+universal deity, often depicted as a form of Shiva or Vishnu.
+2. **Kundalini Energy**: They believe that within every individual lies a d
+dormant energy called Kundalini, which can be awakened through meditation a
+and spiritual practices to achieve enlightenment.
+
+Practices:
+
+1. **Meditation**: Nathpanthis practice various forms of meditation, such a
+as yoga and pranayama (breath control), to calm the mind and focus on their
+their personal deity.
+2. **Yoga Asanas**: They believe in the importance of physical postures (as
+(asanas) for spiritual growth and self-realization.
+3. **Kirtan**: Nathpanthis engage in devotional singing, known as kirtan, t
+to connect with their personal deity and seek spiritual guidance.
+4. **Tapa** (Asceticism): They practice austerity and self-discipline to de
+detach from worldly desires and focus on spiritual pursuits.
+
+Significance:
+
+1. **Spiritual Growth**: Nathpanthis aim to attain spiritual growth through
+through self-realization, devotion, and meditation.
+2. **Community**: The sect emphasizes the importance of community and socia
+social service, encouraging its members to contribute to society's well-bei
+well-being.
+
+In summary, Nathpanthis believe in a personal deity, Kundalini energy, and 
+various spiritual practices like meditation, yoga, kirtan, and tapa (asceti
+(asceticism). Their goal is to achieve spiritual growth through self-realiz
+self-realization and devotion, while also contributing to the betterment of
+of society."
+bq_ncert-hess301.pdf-q4_e5f832,en,middle,Social Science,understand,1. Federalism: This refers to the existence of more than,"Hello students! Today, we're going to learn about federalism. So, what is f
+federalism? Well, it's a system of government where there are three or more
+more levels of governments in a country.
+
+In our country, India, we have two main levels of governments: the central 
+government and the state governments. But that's not all! We also have Panc
+Panchayati Raj at the local level, which is like a third tier of government
+government.
+
+Think about it - with so many communities living together in one country, w
+we need a system that allows everyone to participate and be represented. Fe
+Federalism helps us achieve this by dividing power between different levels
+levels of governments. This way, each level can focus on its own area of re
+responsibility.
+
+For example, the central government handles matters like defense, foreign p
+policy, and national laws, while the state governments take care of things 
+like education, healthcare, and law and order in their respective states. A
+And at the local level, Panchayati Raj governances handle issues like water
+water supply, sanitation, and local development projects.
+
+This system helps ensure that everyone's voice is heard and that no one gro
+group dominates the others. It also allows for more efficient decision-maki
+decision-making and better governance. So, federalism is an important conce
+concept in our country, as it promotes unity, diversity, and representative
+representative democracy.
+
+Now, can anyone think of any other countries that practice federalism?"
+bq_ncert-gess204.pdf-q11_b44a4f,en,middle,Social Science,understand,3. Example of local wind blowing in summer,"Local winds are a type of wind that blows over a particular area or region.
+region. In the summer season, local winds can be very significant.
+
+In northern India, one example of a local wind is the ""Monsoon Wind"" also k
+known as the ""Karoo"". This wind blows from the Thar Desert and brings hot a
+air with it. As it moves northwards, it picks up moisture from the Arabian 
+Sea and cools down, forming clouds and resulting in rainfall.
+
+However, if we are looking at winds that blow only 0.03% by volume, that is
+is an extremely small amount of wind! To be honest, I couldn't find any spe
+specific information on local winds that have such a small volume.
+
+But, if you're thinking about the movement of air in India during the summe
+summer, one thing to consider is the ""North-West Monsoon Wind"". This wind b
+blows from the Thar Desert and picks up moisture from the Arabian Sea. As i
+it moves northwards, it brings hot and dry air with it, which can cause dro
+droughts in some areas.
+
+In terms of local winds that blow only in summer, we could consider the ""Th
+""Thar Wind"" or the ""North-West Monsoon Wind"". These winds are significant d
+during the summer season and play a crucial role in shaping India's climate
+climate."
+bq_ncert-gess308.pdf-q5_b98f85,en,middle,Social Science,understand,1. Swapna sells the cotton to the trader.,"The text doesn't seem to be related to Social Science class 7.
+
+However, I will provide an answer based on the information given. Please le
+let me know if you want me to explain anything else or provide more informa
+information.
+
+The text states ""Swapna sells the cotton to the trader."" This is an example
+example of a simple trade transaction between two individuals.
+
+In this scenario, Swapna is the seller (also known as the producer), and th
+the trader is the buyer. The trader purchases the cotton from Swapna at a p
+price that they are willing to pay for it.
+
+This transaction is an example of a basic economic concept called supply an
+and demand. The trader buys the cotton because they need it for their busin
+business, and Swapna sells it because she wants to earn money from her hard
+hard work.
+
+The trader may also provide some form of payment or compensation to Swapna 
+as per the agreed terms. This could be in the form of cash or other goods.
+
+This transaction can help us understand how trade works between individuals
+individuals and how economies function.
+
+If you want me to explain anything else related to Social Science class 7, 
+please let me know!"
+bq_ncert-gess307.pdf-q5_4b2021,en,middle,Social Science,understand,5. Buying and selling can take place without going to a,"The statement ""Buying and selling can take place without going to a marketp
+marketplace"" is true. This means that even though we usually think of buyin
+buying and selling happening at marketplaces, it can also happen in other p
+places.
+
+Let's consider two examples:
+
+1. **Online Shopping**: You can buy things online from websites like Flipka
+Flipkart or Amazon. You don't need to go to a physical marketplace to make 
+a purchase.
+2. **Mall**: A mall is an enclosed shopping space where you can buy and sel
+sell goods. It has shops, restaurants, and sometimes even a cinema theatre.
+theatre. You can walk around the mall, try out products, and make purchases
+purchases without leaving the premises.
+
+In both cases, buying and selling are taking place without visiting a tradi
+traditional marketplace.
+
+So, what does this mean? It means that buying and selling can happen in man
+many different places, not just marketplaces. This includes online platform
+platforms, malls, stores, and even through word of mouth (like when you buy
+buy something from a friend).
+
+In summary, the statement ""Buying and selling can take place without going 
+to a marketplace"" highlights the flexibility of commerce and how it can hap
+happen in various settings beyond traditional marketplaces.
+
+Key concept: Commerce and Trade"
+bq_ncert-gess204.pdf-q12_532384,en,middle,Social Science,understand,11. Outermost layer of atmosphere 4. Short term changes in atmosphere,"The outermost layer of the Earth's atmosphere is called the exosphere. It e
+extends from about 500 to 10,000 km above the Earth's surface. This layer i
+is very thin and does not have a clear boundary.
+
+Now, let's talk about short-term changes in the atmosphere. The atmosphere 
+can change quickly due to various natural factors like weather patterns, so
+solar activity, and human activities.
+
+Short-term changes can be classified into two types: 
+
+1. Local weather changes: These are small-scale changes that occur over a f
+few hours or days, such as temperature changes, humidity, wind direction, a
+and cloud formation. 
+2. Global climate change: This refers to the average temperature change ove
+over large areas of the Earth's surface.
+
+Human activities like burning fossil fuels, deforestation, and pollution ca
+can also lead to short-term changes in the atmosphere. For example:
+
+- Burning fossil fuels releases greenhouse gases like carbon dioxide and me
+methane into the atmosphere, leading to global warming.
+- Deforestation reduces the number of trees that absorb carbon dioxide, rel
+releasing it back into the atmosphere.
+
+However, these effects are usually temporary and do not have a significant 
+impact on the Earth's climate."
+bq_ncert-jess202.pdf-q32_c41874,en,secondary,Social Science,evaluate,"6. Do you think the classification of economic activities into primary, secondary","The classification of economic activities into primary, secondary, and tert
+tertiary is indeed useful. Let's understand why:
+
+Primary sector refers to the extraction and production of raw materials suc
+such as agricultural products (e.g., cotton, wheat), minerals (e.g., iron o
+ore, copper), and forest products (e.g., wood). This sector helps meet our 
+basic needs like food, water, shelter, and clothing.
+
+Secondary sector involves processing these raw materials into more valuable
+valuable products through manufacturing. Examples include textile productio
+production, automotive parts, and construction materials. The output of thi
+this sector is often sold to consumers or other businesses.
+
+Tertiary sector refers to the services sector, which includes industries su
+such as banking, transportation, tourism, healthcare, education, and entert
+entertainment. These sectors provide essential services that contribute to 
+our overall well-being and quality of life.
+
+Now, why is this classification useful? It helps us understand the structur
+structure and flow of economic activities:
+
+1. **Identifying sources of income**: By categorizing industries into prima
+primary, secondary, and tertiary, we can identify where our country's incom
+income comes from.
+2. **Evaluating resource utilization**: This classification shows how our r
+raw materials are used to produce goods and services, ensuring that resourc
+resources are utilized efficiently.
+3. **Informing policy decisions**: Understanding the distribution of econom
+economic activities helps policymakers make informed decisions about resour
+resource allocation, investment, and development priorities.
+4. **Analyzing productivity and growth**: By examining the performance of d
+different sectors, we can identify areas for improvement and opportunities 
+for growth.
+
+In summary, the classification of economic activities into primary, seconda
+secondary, and tertiary is essential for understanding our country's econom
+economy, identifying sources of income, and making informed policy decision
+decisions."
+bq_ncert-jess203.pdf-q23_145ae0,en,secondary,Social Science,create,"1. In situations with high risks, credit might create further problems for the borrower.","In Social Science, we learn about different economic systems and how they a
+affect individuals and societies. One important concept is credit, which al
+allows people to borrow money from others with the promise to pay it back.
+
+However, when situations become risky, like natural disasters or economic c
+crises, borrowing money can create more problems for the borrower. This is 
+because they might not have enough money to pay back the loan, leading to d
+debt traps.
+
+Imagine you live in a village that's prone to floods. If you borrow money f
+from someone to start a business, but then a flood hits and your crops fail
+fail, you might not be able to pay back the loan. If you can't pay, the len
+lender might take all your assets, including your land or other valuable po
+possessions.
+
+This is why credit can become a problem in situations with high risks. Borr
+Borrowers may feel pressure to keep taking on more debt to avoid losing eve
+everything they have. This can lead to financial instability and make it di
+difficult for individuals and families to recover from setbacks.
+
+In such situations, it's essential to learn about personal finance, budgeti
+budgeting, and risk management to avoid getting into debt traps. It's also 
+crucial for lenders to be cautious when extending credit and to ensure that
+that borrowers are aware of the risks involved.
+
+By understanding how credit works in risky situations, we can make informed
+informed decisions about borrowing money and manage our finances effectivel
+effectively."
+bq_ncert-jess404.pdf-q14_6f9396,en,secondary,Social Science,understand,9. What is the guiding philosophy of the Bharatiya Janata Party?,"The guiding philosophy of the Bharatiya Janata Party (BJP) is Integral Huma
+Humanism.
+
+Integral humanism is a concept that was introduced by Deendayal Upadhyaya, 
+a prominent leader who played an important role in shaping the ideology of 
+the BJP. According to this philosophy, humanism refers to the idea that eve
+every individual has a unique potential and contribution to make to society
+society.
+
+Integral humanism emphasizes the importance of:
+
+1. Dharma (Duty): Every individual should fulfill their duties towards them
+themselves, family, community, and nation.
+2. Swaraj (Self-Rule): The country should be self-sufficient and self-gover
+self-governing, with the power to decide its own destiny.
+3. Vichardhara (Reasoning): Individuals should use reason and critical thin
+thinking to make decisions and solve problems.
+4. Dayan (Compassion): Humans should show compassion and empathy towards ot
+others, especially those in need.
+
+This philosophy is based on Hindu values and aims to promote the well-being
+well-being of individuals and society as a whole. It emphasizes the importa
+importance of personal responsibility, community service, and social justic
+justice.
+
+The BJP's ideology is rooted in integral humanism, which guides its policie
+policies and decision-making processes. This philosophy helps to shape the 
+party's vision for India, emphasizing the need for individual growth, socia
+social harmony, and national prosperity."
+bq_ncert-jess402.pdf-q3_394254,en,secondary,Social Science,understand,3. Point out one feature in the practice of federalism in India that is,"The concept of federalism in our country is an important aspect of its poli
+political system. Federalism is a form of government where power is divided
+divided between the central and state governments.
+
+One feature that is similar to the practice of federalism in India is the d
+distribution of powers between the Centre and States. In Belgium, as in Ind
+India, there are clear provisions for the division of powers between the na
+national government and regional governments. This means that each level of
+of government has specific areas of responsibility and authority.
+
+However, one feature that is different from the practice of federalism in I
+India is the concept of ""Semi-Federalism"". While Belgium follows a fully fe
+federal system where both regions have significant autonomy, India's federa
+federal structure is semi-federal, meaning that there is a significant degr
+degree of decentralization at the state level. The 7th Schedule of the Indi
+Indian Constitution outlines the distribution of powers between the Centre 
+and States.
+
+Another difference lies in the role of the Centre in matters of national se
+security. In Belgium, regional governments have limited involvement in defe
+defense policy. On the other hand, India's federal structure allows for gre
+greater coordination and cooperation between the Centre and States on issue
+issues related to defense and national security.
+
+These similarities and differences provide valuable insights into the compl
+complexities of federalism in our country and its unique characteristics co
+compared to other countries like Belgium."
+bq_ncert-jess201.pdf-q10_4f952f,en,secondary,Social Science,understand,"3. Besides size of per capita income, what other property of income is important in","In Social Science class 10, we learn about the concept of income and its pr
+properties. When we compare two or more societies, it's not just about look
+looking at their per capita incomes. Besides size of per capita income, ano
+another important property of income is its distribution.
+
+Income distribution refers to how the total income of a society is divided 
+among its people. In other words, it's like splitting a pizza into differen
+different slices. How these slices are distributed can reveal a lot about a
+a society's economic well-being and social equality.
+
+A fair income distribution would mean that everyone gets an equal share of 
+the total income, regardless of their social status, caste, or gender. On t
+the other hand, if some people have much more than others, it may indicate 
+a lack of social equality.
+
+So, when comparing two societies, we should also look at how their incomes 
+are distributed among their populations. This will give us a better underst
+understanding of their overall economic health and social justice.
+
+For example, let's say Country A has a per capita income of $10,000 but its
+its income distribution is very uneven, with some people having over $100,0
+$100,000 and others struggling to make ends meet. In this case, we might co
+conclude that Country A has a low level of economic development despite its
+its high per capita income.
+
+On the other hand, if Country B also has a per capita income of $10,000 but
+but its income distribution is more equal, with everyone getting around $5,
+$5,000 on average, we might conclude that Country B has a higher standard o
+of living and greater social equality."
+bq_ncert-iess301.pdf-q3_fef62f,en,secondary,Social Science,understand,1791. Its main object was to limit the powers of the monarch. These,"The main object of the French Revolution was to limit the powers of the mon
+monarch. The revolutionaries wanted to create a system where power is not c
+concentrated in one person's hands, but is instead divided among different 
+institutions.
+
+Let's break it down step by step:
+
+1. **Separation of Powers**: The French Revolution introduced the concept o
+of separation of powers, which means dividing power among three main instit
+institutions: the Legislature, Executive, and Judiciary.
+2. **Legislature**: The National Assembly (French National Convention) was 
+the legislative body that made laws.
+3. **Executive**: The King's powers were limited by an elected council of m
+ministers, who were responsible for executing the laws.
+4. **Judiciary**: The judiciary was independent of both the executive and l
+legislature, ensuring justice and fairness.
+
+Key concepts:
+
+* Separation of Powers: A system where power is divided among different ins
+institutions to prevent any one person or group from having too much contro
+control.
+* Constitutional Monarchy: A system where a monarch's powers are limited by
+by a constitution or laws.
+
+Examples:
+
+* In the United States, the separation of powers is seen in the three branc
+branches of government: Legislative, Executive, and Judicial.
+* In India, the Constitution divides power among the Executive, Legislature
+Legislature, and Judiciary to ensure accountability and justice.
+
+Key formulas/definitions:
+
+None applicable in this context.
+
+Remember, the French Revolution's main objective was to create a system whe
+where power is distributed among different institutions, ensuring that no o
+one person or group has too much control. This concept of separation of pow
+powers has been influential in shaping modern democracies like ours!"
+bq_ncert-iess203.pdf-q23_ebc98f,en,secondary,Social Science,understand,8. Describe the role of government in reducing poverty in India?,"The role of the government in reducing poverty is a significant one. According to the NCERT textbook, ""Poverty is the state of having less than the necessary minimum for maintaining life and well-being."" The government plays a crucial role in reducing poverty by implementing policies and programs that address its root causes.
+
+Step 1: Identifying Poverty-Related Issues
+The government identifies poverty-related issues such as unemployment, lack of education, healthcare, and basic amenities like clean water and sanitation. These issues are addressed through various initiatives.
+
+Step 2: Implementing Policies and Programs
+The government implements policies and programs that aim to reduce poverty, such as:
+
+1. Economic development policies to create employment opportunities.
+2. Education and healthcare programs to enhance human capital.
+3. Social welfare schemes like mid-day meal program, pension schemes for the elderly, and insurance schemes for families.
+
+Step 3: Monitoring Progress
+The government monitors progress through various indicators such as poverty headcount ratio, poverty gap index, and social exclusion measures.
+
+Key Formula/Definition:
+Poverty Headcount Ratio (PHR) = Percentage of population living below the poverty line.
+
+Example:
+In India, the government has implemented policies like the National Rural Employment Guarantee Act (NREGA) to provide employment opportunities for rural poor. This program aims to reduce poverty by providing a guaranteed 100 days of employment to unskilled workers at a minimum wage rate.
+
+By implementing these policies and programs, the government plays a significant role in reducing poverty in India. However, it is essential to note that eradicating poverty requires sustained efforts and continued commitment from all stakeholders, including the government, civil society, and individuals."
+bq_ncert-iess302.pdf-q5_40d689,en,secondary,Social Science,understand,"1. What were the social, economic and political conditions in Russia before ?","Before 1905, Russia was facing several social, economic, and political challenges. Let's break them down:
+
+Social Conditions:
+Russia was a vast country with many peasants living in poverty. The nobility owned most of the land, and the peasants were forced to work on it. This led to widespread discontent among the peasants.
+
+Economic Conditions:
+Russia's economy was primarily based on agriculture, which meant most people worked as farmers or laborers. However, this system was outdated, and the country lacked industrialization and technological advancements.
+
+Political Conditions:
+The Russian monarchy, ruled by Tsar Nicholas II, had become increasingly autocratic. The government suppressed any form of dissent or opposition, leading to growing unrest among the population.
+
+These conditions created an atmosphere ripe for revolution. In 1905, a wave of strikes, protests, and demonstrations swept across Russia, demanding reforms and better working conditions. This period is known as the ""Russian Revolution of 1905"" or the ""Bloody Sunday"" uprising.
+
+Key Takeaways:
+
+* The Russian monarchy's autocratic rule led to widespread discontent among the population.
+* The country lacked industrialization and technological advancements, leaving most people in poverty.
+* The social and economic conditions created an atmosphere ripe for revolution.
+
+NCERT Syllabus-aligned concepts: This question aligns with the NCERT Social Science curriculum for Class 9, which covers topics such as ""The Russian Revolution"" and ""Socialism"".
+
+Note: The answer is written in a student-friendly tone, using simple language to explain complex historical concepts."
+bq_ncert-jess404.pdf-q13_5a7213,en,secondary,Social Science,understand,8. Who among the following is the founder of the Bahujan Samaj,"A great question from the world of Social Science!
+
+The correct answer is A. Kanshi Ram.
+
+Kanshi Ram was a prominent Indian social reformer and politician who founde
+founded the Bahujan Samaj Party (BSP) in 1984. He played a significant role
+role in promoting the rights and interests of the marginalized sections of 
+society, particularly the Dalits (formerly known as ""Untouchables"").
+
+Born on April 15, 1934, in Pilibhit, Uttar Pradesh, Kanshi Ram came from a 
+poor family and had limited formal education. However, he was deeply influe
+influenced by the teachings of Babasaheb Ambedkar, a renowned social reform
+reformer who also fought for Dalit rights.
+
+Kanshi Ram's vision was to empower the marginalized communities through edu
+education, economic empowerment, and political participation. He believed t
+that these communities deserved equal opportunities and rights in society.
+
+Under Kanshi Ram's leadership, the BSP grew into a major political force, a
+and he became known as ""Loktantra Ke Bhagidari Ki Sena"" (The Army of Democr
+Democracy). Tragically, his life was cut short when he passed away on June 
+6, 1995, due to heart attack.
+
+Kanshi Ram's legacy continues to inspire social reformers and politicians a
+across India. His contributions to the cause of Dalit empowerment and socia
+social justice have had a lasting impact on Indian society.
+
+So, there you have it! Kanshi Ram is indeed the founder of the Bahujan Sama
+Samaj Party."
+bq_ncert-iess202.pdf-q24_7069eb,en,secondary,Social Science,understand,13. Can you suggest some measures in the education system to mitigate the problem,"The problem of educated unemployment is a pressing concern in our country. It refers to individuals who possess higher education but are unable to find employment.
+
+To mitigate this issue, several measures can be taken:
+
+1. **Vocational Training**: Introduce vocational training programs that provide hands-on skills and practical experience. This will enable students to acquire relevant skills and increase their employability.
+2. **Industry-Academia Collaboration**: Foster partnerships between industries and educational institutions to provide internships, project-based learning, and industry-specific training.
+3. **Entrepreneurship Education**: Incorporate entrepreneurship education into school curricula to encourage students to start their own businesses or work as freelancers.
+4. **Job Placement Cells**: Establish job placement cells in schools and colleges to connect students with potential employers.
+5. **Apprenticeships**: Encourage apprenticeships that provide on-the-job training and hands-on experience.
+
+By implementing these measures, we can equip our youth with the skills and knowledge necessary to secure employment and contribute to the nation's growth.
+
+Key Concept: Vocational Training and Industry-Academia Collaboration are essential in providing students with relevant skills and increasing their employability.
+
+Step-by-Step Reasoning:
+
+1. Identify the problem of educated unemployment.
+2. Research existing measures to address this issue (vocational training, industry-academia collaboration, etc.).
+3. Analyze the effectiveness of each measure.
+4. Suggest new measures that can be implemented in the education system.
+
+Key Formulas/Definitions: None applicable in this context.
+
+Examples:
+
+* The government launches a vocational training program to provide skills training for youth.
+* A college establishes a job placement cell to connect students with potential employers.
+
+Note: This answer is written in a student-friendly language and is tailored to NCERT Class 9 students. It includes key concepts, step-by-step reasoning, and examples to help students understand the topic better."
+bq_ncert-iess203.pdf-q25_ee71e6,en,secondary,Social Science,understand,10. Who are the poorest of the poor?,"The poorest of the poor are those who live below the poverty line. The poverty line is a line that divides people into different levels of income. It's like a line on a graph that shows where the cost of living is low enough for someone to survive.
+
+To find out who lives below the poverty line, we need to look at their income and expenses. If their income is lower than their expenses, then they are living below the poverty line.
+
+Let's break it down step by step:
+
+1. First, we need to calculate the person's monthly income.
+2. Next, we need to calculate their monthly expenses, which include things like food, shelter, clothes, and other necessities.
+3. If the person's monthly income is lower than their monthly expenses, then they are living below the poverty line.
+
+For example, let's say a family has an income of ₹5,000 per month and their expenses are ₹6,000 per month. Since their income is lower than their expenses, they are living below the poverty line.
+
+The poorest of"

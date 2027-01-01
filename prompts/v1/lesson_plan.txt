@@ -1,0 +1,17 @@
+Create a detailed lesson plan on the topic "{chapter}" in {subject} for grade {grade}.
+
+Requirements:
+- Total duration: exactly {minutes} minutes
+- Class size: {size} students
+- Available resources: {resources}
+
+Structure the lesson with clearly timed segments (e.g. introduction, main instruction, activity, review/wrap-up). The segment durations MUST add up to exactly {minutes} minutes.
+
+For each segment provide:
+  - Segment name
+  - Duration (minutes)
+  - Teacher activities
+  - Student activities
+  - Quick assessment or check-for-understanding
+
+Cite at least two context passages. Output the plan in a clear, structured format a teacher can follow in class.

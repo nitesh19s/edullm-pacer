@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["type", "question", "marks", "source_ids"],
+    "properties": {
+      "type": {
+        "type": "string",
+        "enum": ["MCQ", "SAQ", "LAQ"]
+      },
+      "question": {
+        "type": "string",
+        "minLength": 10
+      },
+      "options": {
+        "type": "array",
+        "items": {"type": "string"},
+        "minItems": 4,
+        "maxItems": 4
+      },
+      "answer_key": {
+        "type": "string",
+        "enum": ["A", "B", "C", "D"]
+      },
+      "model_answer": {
+        "type": "string"
+      },
+      "marks": {
+        "type": "number",
+        "minimum": 0
+      },
+      "difficulty": {
+        "type": "string"
+      },
+      "bloom_level": {
+        "type": "string"
+      },
+      "source_ids": {
+        "type": "array",
+        "items": {"type": "string"},
+        "minItems": 1
+      }
+    },
+    "if": {
+      "properties": {"type": {"const": "MCQ"}}
+    },
+    "then": {
+      "required": ["options", "answer_key"]
+    }
+  }
+}

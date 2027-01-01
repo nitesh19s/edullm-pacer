@@ -1,66 +1,139 @@
 {
-  "cohen_kappa_h1_h2": null,
+  "cohen_kappa_pairwise": {
+    "H1 (Ajay) vs H2 (Kritika)": {
+      "grade_match": 0.526,
+      "prereq_coverage": 0.546,
+      "bloom_fit": 0.582,
+      "overall_mean": 0.551
+    },
+    "H1 (Ajay) vs H3 (AI Faculty 4)": {
+      "grade_match": 0.457,
+      "prereq_coverage": 0.538,
+      "bloom_fit": 0.662,
+      "overall_mean": 0.552
+    },
+    "H1 (Ajay) vs H4 (STEM Teacher)": {
+      "grade_match": 0.032,
+      "prereq_coverage": 0.311,
+      "bloom_fit": 0.024,
+      "overall_mean": 0.122
+    },
+    "H2 (Kritika) vs H3 (AI Faculty 4)": {
+      "grade_match": 0.562,
+      "prereq_coverage": 0.643,
+      "bloom_fit": 0.599,
+      "overall_mean": 0.601
+    },
+    "H2 (Kritika) vs H4 (STEM Teacher)": {
+      "grade_match": 0.035,
+      "prereq_coverage": 0.305,
+      "bloom_fit": -0.002,
+      "overall_mean": 0.113
+    },
+    "H3 (AI Faculty 4) vs H4 (STEM Teacher)": {
+      "grade_match": 0.019,
+      "prereq_coverage": 0.296,
+      "bloom_fit": 0.008,
+      "overall_mean": 0.108
+    }
+  },
+  "cohen_kappa_h1_h2": {
+    "grade_match": 0.526,
+    "prereq_coverage": 0.546,
+    "bloom_fit": 0.582,
+    "overall_mean": 0.551
+  },
+  "fleiss_kappa_human": {
+    "grade_match": 0.162,
+    "prereq_coverage": 0.428,
+    "bloom_fit": 0.179,
+    "overall_mean": 0.256
+  },
+  "icc_teacher_pool": {
+    "grade_match": -0.004,
+    "prereq_coverage": -0.005,
+    "bloom_fit": -0.004,
+    "overall_mean": -0.004
+  },
+  "pearson_teacher_vs_expert": {
+    "H1 (Ajay)": {
+      "r": 0.138,
+      "p": 0.0035,
+      "n": 150
+    },
+    "H2 (Kritika)": {
+      "r": 0.095,
+      "p": 0.0466,
+      "n": 146
+    },
+    "H3 (AI Faculty 4)": {
+      "r": 0.137,
+      "p": 0.0035,
+      "n": 150
+    },
+    "H4 (STEM Teacher)": {
+      "r": -0.152,
+      "p": 0.0012,
+      "n": 150
+    }
+  },
+  "pearson_teacher_vs_llm": {
+    "gemma4:12b (Ollama)": {
+      "r": -0.103,
+      "p": 0.035
+    }
+  },
   "pearson_human_vs_llm": {
     "H1": {
-      "Groq Llama-3.3-70B": {
+      "gemma4:12b (Ollama)": {
         "grade_match": {
-          "r": 0.118,
-          "p": 0.1495
+          "r": 0.674,
+          "p": 0.0
         },
         "prereq_coverage": {
-          "r": 0.503,
+          "r": 0.832,
           "p": 0.0
         },
         "bloom_fit": {
-          "r": 0.169,
-          "p": 0.0402
+          "r": 0.863,
+          "p": 0.0
         },
         "overall": {
-          "r": 0.228,
+          "r": 0.722,
           "p": 0.0
         }
-      },
-      "Groq Llama-3.1-8B": {
+      }
+    },
+    "H2": {
+      "gemma4:12b (Ollama)": {
         "grade_match": {
-          "r": 0.125,
-          "p": 0.1261
+          "r": 0.666,
+          "p": 0.0
         },
         "prereq_coverage": {
-          "r": 0.495,
+          "r": 0.829,
           "p": 0.0
         },
         "bloom_fit": {
-          "r": 0.175,
-          "p": 0.0324
-        },
-        "overall": {
-          "r": 0.232,
-          "p": 0.0
-        }
-      },
-      "Gemini 2.5 Flash": {
-        "grade_match": {
-          "r": 0.17,
-          "p": 0.0376
-        },
-        "prereq_coverage": {
-          "r": 0.41,
+          "r": 0.815,
           "p": 0.0
         },
-        "bloom_fit": {
-          "r": 0.108,
-          "p": 0.1883
-        },
         "overall": {
-          "r": 0.129,
-          "p": 0.0061
+          "r": 0.722,
+          "p": 0.0
         }
       }
     }
   },
+  "pearson_avg_human_vs_llm": {
+    "gemma4:12b (Ollama)": {
+      "r": 0.745,
+      "p": 0.0
+    }
+  },
   "suggested_weights": {
-    "grade_match": 0.15,
-    "prereq_coverage": 0.64,
-    "bloom_fit": 0.21
+    "grade_match": 0.32,
+    "prereq_coverage": 0.33,
+    "bloom_fit": 0.35
   }
 }
