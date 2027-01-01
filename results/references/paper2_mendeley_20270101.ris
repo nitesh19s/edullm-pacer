@@ -1,0 +1,5504 @@
+TY  - JOUR
+AU  - Swacha, Jakub
+AU  - Gracel, Micha≈Ç
+TI  - Retrieval-Augmented Generation (RAG) Chatbots for Education: A Survey of Applications
+JO  - Applied Sciences
+PY  - 2025
+VL  - 15
+IS  - 8
+SP  - 4234
+PB  - MDPI AG
+DO  - 10.3390/app15084234
+UR  - http://dx.doi.org/10.3390/app15084234
+ER  - 
+
+TY  - GEN
+AU  - Es, Shahul
+AU  - James, Jithin
+AU  - Espinosa-Anke, Luis
+AU  - Schockaert, Steven
+TI  - Ragas: Automated Evaluation of Retrieval Augmented Generation
+PY  - 2023
+PB  - arXiv
+DO  - 10.48550/ARXIV.2309.15217
+UR  - https://arxiv.org/abs/2309.15217
+ER  - 
+
+TY  - JOUR
+AU  - Siriwardhana, Shamane
+AU  - Weerasekera, Rivindu
+AU  - Wen, Elliott
+AU  - Kaluarachchi, Tharindu
+AU  - Rana, Rajib
+AU  - Nanayakkara, Suranga
+TI  - Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering
+JO  - Transactions of the Association for Computational Linguistics
+PY  - 2023
+VL  - 11
+SP  - 1â€“17
+PB  - MIT Press
+DO  - 10.1162/tacl_a_00530
+UR  - http://dx.doi.org/10.1162/tacl_a_00530
+ER  - 
+
+TY  - CONF
+AU  - Huang, Hui
+AU  - Bu, Xingyuan
+AU  - Zhou, Hongli
+AU  - Qu, Yingqi
+AU  - Liu, Jing
+AU  - Yang, Muyun
+AU  - Xu, Bing
+AU  - Zhao, Tiejun
+TI  - An Empirical Study of LLM-as-a-Judge for LLM Evaluation: Fine-tuned Judge Model is not a General Substitute for GPT-4
+JO  - Findings of the Association for Computational Linguistics: ACL 2025
+PY  - 2025
+SP  - 5880â€“5895
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-acl.306
+UR  - http://dx.doi.org/10.18653/v1/2025.findings-acl.306
+ER  - 
+
+TY  - CONF
+AU  - Manakul, Potsawee
+AU  - Liusie, Adian
+AU  - Gales, Mark
+TI  - SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models
+JO  - Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing
+PY  - 2023
+SP  - 9004â€“9017
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2023.emnlp-main.557
+UR  - http://dx.doi.org/10.18653/v1/2023.emnlp-main.557
+ER  - 
+
+TY  - CONF
+AU  - Hu, Yushi
+AU  - Liu, Benlin
+AU  - Kasai, Jungo
+AU  - Wang, Yizhong
+AU  - Ostendorf, Mari
+AU  - Krishna, Ranjay
+AU  - Smith, Noah A.
+TI  - TIFA: Accurate and Interpretable Text-to-Image Faithfulness Evaluation with Question Answering
+JO  - 2023 IEEE/CVF International Conference on Computer Vision (ICCV)
+PY  - 2023
+SP  - 20349â€“20360
+PB  - IEEE
+DO  - 10.1109/iccv51070.2023.01866
+UR  - http://dx.doi.org/10.1109/iccv51070.2023.01866
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Wan
+AU  - Zhang, Jing
+TI  - Hallucination Mitigation for Retrieval-Augmented Large Language Models: A Review
+JO  - Mathematics
+PY  - 2025
+VL  - 13
+IS  - 5
+SP  - 856
+PB  - MDPI AG
+DO  - 10.3390/math13050856
+UR  - http://dx.doi.org/10.3390/math13050856
+ER  - 
+
+TY  - JOUR
+AU  - Kim, Deoksoon
+TI  - Learning Language, Learning Culture: Teaching Language to the Whole Student
+JO  - ECNU Review of Education
+PY  - 2020
+VL  - 3
+IS  - 3
+SP  - 519â€“541
+PB  - SAGE Publications
+DO  - 10.1177/2096531120936693
+UR  - http://dx.doi.org/10.1177/2096531120936693
+ER  - 
+
+TY  - CONF
+AU  - Durmus, Esin
+AU  - He, He
+AU  - Diab, Mona
+TI  - FEQA: A Question Answering Evaluation Framework for Faithfulness Assessment in Abstractive Summarization
+JO  - Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics
+PY  - 2020
+SP  - 5055â€“5070
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2020.acl-main.454
+UR  - http://dx.doi.org/10.18653/v1/2020.acl-main.454
+ER  - 
+
+TY  - JOUR
+AU  - Rackauckas, Zackary
+TI  - Rag-Fusion: A New Take on Retrieval Augmented Generation
+JO  - International Journal on Natural Language Computing
+PY  - 2024
+VL  - 13
+IS  - 1
+SP  - 37â€“47
+PB  - Academy and Industry Research Collaboration Center (AIRCC)
+DO  - 10.5121/ijnlc.2024.13103
+UR  - http://dx.doi.org/10.5121/ijnlc.2024.13103
+ER  - 
+
+TY  - JOUR
+AU  - Dalgıç, Ali
+AU  - Yaşar, Emre
+AU  - Demir, Mahmut
+TI  - ChatGPT and learning outcomes in tourism education: The role of digital literacy and individualized learning
+JO  - Journal of Hospitality, Leisure, Sport &amp; Tourism Education
+PY  - 2024
+VL  - 34
+SP  - 100481
+PB  - Elsevier BV
+DO  - 10.1016/j.jhlste.2024.100481
+UR  - http://dx.doi.org/10.1016/j.jhlste.2024.100481
+ER  - 
+
+TY  - JOUR
+AU  - Özcivelek, Tuğgen
+AU  - Özcan, Berna
+TI  - Comparative evaluation of responses from DeepSeek-R1, ChatGPT-o1, ChatGPT-4, and dental GPT chatbots to patient inquiries about dental and maxillofacial prostheses
+JO  - BMC Oral Health
+PY  - 2025
+VL  - 25
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1186/s12903-025-06267-w
+UR  - http://dx.doi.org/10.1186/s12903-025-06267-w
+ER  - 
+
+TY  - JOUR
+AU  - Linders, Jasper
+AU  - Tomczak, Jakub M.
+TI  - Knowledge graph-extended retrieval augmented generation for question answering
+JO  - Applied Intelligence
+PY  - 2025
+VL  - 55
+IS  - 17
+PB  - Springer Science and Business Media LLC
+DO  - 10.1007/s10489-025-06885-5
+UR  - http://dx.doi.org/10.1007/s10489-025-06885-5
+ER  - 
+
+TY  - GEN
+AU  - Loison, António
+AU  - Macé, Quentin
+AU  - Edy, Antoine
+AU  - Xing, Victor
+AU  - Balough, Tom
+AU  - Moreira, Gabriel
+AU  - Liu, Bo
+AU  - Faysse, Manuel
+AU  - Hudelot, Céline
+AU  - Viaud, Gautier
+TI  - ViDoRe V3: A Comprehensive Evaluation of Retrieval Augmented Generation in Complex Real-World Scenarios
+PY  - 2026
+PB  - arXiv
+DO  - 10.48550/ARXIV.2601.08620
+UR  - https://arxiv.org/abs/2601.08620
+ER  - 
+
+TY  - JOUR
+AU  - Li, Yunxiang
+AU  - Li, Zihan
+AU  - Zhang, Kai
+AU  - Dan, Ruilong
+AU  - Jiang, Steve
+AU  - Zhang, You
+TI  - ChatDoctor: A Medical Chat Model Fine-Tuned on a Large Language Model Meta-AI (LLaMA) Using Medical Domain Knowledge
+JO  - Cureus
+PY  - 2023
+PB  - Springer Science and Business Media LLC
+DO  - 10.7759/cureus.40895
+UR  - http://dx.doi.org/10.7759/cureus.40895
+ER  - 
+
+TY  - JOUR
+AU  - Kalyan, Katikapalli Subramanyam
+TI  - A survey of GPT-3 family large language models including ChatGPT and GPT-4
+JO  - Natural Language Processing Journal
+PY  - 2024
+VL  - 6
+SP  - 100048
+PB  - Elsevier BV
+DO  - 10.1016/j.nlp.2023.100048
+UR  - http://dx.doi.org/10.1016/j.nlp.2023.100048
+ER  - 
+
+TY  - JOUR
+AU  - Zhan, Yang
+AU  - Xiong, Zhitong
+AU  - Yuan, Yuan
+TI  - SkyEyeGPT: Unifying remote sensing vision-language tasks via instruction tuning with large language model
+JO  - ISPRS Journal of Photogrammetry and Remote Sensing
+PY  - 2025
+VL  - 221
+SP  - 64â€“77
+PB  - Elsevier BV
+DO  - 10.1016/j.isprsjprs.2025.01.020
+UR  - http://dx.doi.org/10.1016/j.isprsjprs.2025.01.020
+ER  - 
+
+TY  - JOUR
+AU  - Henderson, Michael
+AU  - Bearman, Margaret
+AU  - Chung, Jennifer
+AU  - Fawns, Tim
+AU  - Buckingham Shum, Simon
+AU  - Matthews, Kelly E.
+AU  - de Mello Heredia, Jimena
+TI  - Comparing Generative AI and teacher feedback: student perceptions of usefulness and trustworthiness
+JO  - Assessment &amp; Evaluation in Higher Education
+PY  - 2025
+VL  - 51
+IS  - 5
+SP  - 863â€“878
+PB  - Informa UK Limited
+DO  - 10.1080/02602938.2025.2502582
+UR  - http://dx.doi.org/10.1080/02602938.2025.2502582
+ER  - 
+
+TY  - JOUR
+AU  - Zhan, Ying
+AU  - Yan, Zi
+TI  - Students’ engagement with ChatGPT feedback: implications for student feedback literacy in the context of generative artificial intelligence
+JO  - Assessment &amp; Evaluation in Higher Education
+PY  - 2025
+VL  - 51
+IS  - 5
+SP  - 821–834
+PB  - Informa UK Limited
+DO  - 10.1080/02602938.2025.2471821
+UR  - http://dx.doi.org/10.1080/02602938.2025.2471821
+ER  - 
+
+TY  - JOUR
+AU  - Lu, Wei
+AU  - Luu, Rachel K.
+AU  - Buehler, Markus J.
+TI  - Fine-tuning large language models for domain adaptation: exploration of training strategies, scaling, model merging and synergistic capabilities
+JO  - npj Computational Materials
+PY  - 2025
+VL  - 11
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1038/s41524-025-01564-y
+UR  - http://dx.doi.org/10.1038/s41524-025-01564-y
+ER  - 
+
+TY  - CONF
+AU  - Zhang, Zhen-Ru
+AU  - Tan, Chuanqi
+AU  - Xu, Haiyang
+AU  - Wang, Chengyu
+AU  - Huang, Jun
+AU  - Huang, Songfang
+TI  - Towards Adaptive Prefix Tuning for Parameter-Efficient Language Model Fine-tuning
+JO  - Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)
+PY  - 2023
+SP  - 1239â€“1248
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2023.acl-short.107
+UR  - http://dx.doi.org/10.18653/v1/2023.acl-short.107
+ER  - 
+
+TY  - JOUR
+AU  - de Kleijn, Renske A. M.
+TI  - Supporting student and teacher feedback literacy: an instructional model for student feedback processes
+JO  - Assessment &amp; Evaluation in Higher Education
+PY  - 2021
+VL  - 48
+IS  - 2
+SP  - 186â€“200
+PB  - Informa UK Limited
+DO  - 10.1080/02602938.2021.1967283
+UR  - http://dx.doi.org/10.1080/02602938.2021.1967283
+ER  - 
+
+TY  - CONF
+AU  - Sheese, Brad
+AU  - Liffiton, Mark
+AU  - Savelka, Jaromir
+AU  - Denny, Paul
+TI  - Patterns of Student Help-Seeking When Using a Large Language Model-Powered Programming Assistant
+JO  - Proceedings of the 26th Australasian Computing Education Conference
+PY  - 2024
+SP  - 49â€“57
+PB  - ACM
+DO  - 10.1145/3636243.3636249
+UR  - http://dx.doi.org/10.1145/3636243.3636249
+ER  - 
+
+TY  - JOUR
+AU  - Günay, Serkan
+AU  - Öztürk, Ahmet
+AU  - Yiğit, Yavuz
+TI  - The accuracy of Gemini, GPT-4, and GPT-4o in ECG analysis: A comparison with cardiologists and emergency medicine specialists
+JO  - The American Journal of Emergency Medicine
+PY  - 2024
+VL  - 84
+SP  - 68–73
+PB  - Elsevier BV
+DO  - 10.1016/j.ajem.2024.07.043
+UR  - http://dx.doi.org/10.1016/j.ajem.2024.07.043
+ER  - 
+
+TY  - JOUR
+AU  - Susnjak, Teo
+AU  - Hwang, Peter
+AU  - Reyes, Napoleon
+AU  - Barczak, Andre L. C.
+AU  - McIntosh, Timothy
+AU  - Ranathunga, Surangika
+TI  - Automating Research Synthesis with Domain-Specific Large Language Model Fine-Tuning
+JO  - ACM Transactions on Knowledge Discovery from Data
+PY  - 2025
+VL  - 19
+IS  - 3
+SP  - 1â€“39
+PB  - Association for Computing Machinery (ACM)
+DO  - 10.1145/3715964
+UR  - http://dx.doi.org/10.1145/3715964
+ER  - 
+
+TY  - JOUR
+AU  - Adlakha, Vaibhav
+AU  - BehnamGhader, Parishad
+AU  - Lu, Xing Han
+AU  - Meade, Nicholas
+AU  - Reddy, Siva
+TI  - Evaluating Correctness and Faithfulness of Instruction-Following Models for Question Answering
+JO  - Transactions of the Association for Computational Linguistics
+PY  - 2024
+VL  - 12
+SP  - 681â€“699
+PB  - MIT Press
+DO  - 10.1162/tacl_a_00667
+UR  - http://dx.doi.org/10.1162/tacl_a_00667
+ER  - 
+
+TY  - JOUR
+AU  - Luo, Zheheng
+AU  - Xie, Qianqian
+AU  - Ananiadou, Sophia
+TI  - Factual consistency evaluation of summarization in the Era of large language models
+JO  - Expert Systems with Applications
+PY  - 2024
+VL  - 254
+SP  - 124456
+PB  - Elsevier BV
+DO  - 10.1016/j.eswa.2024.124456
+UR  - http://dx.doi.org/10.1016/j.eswa.2024.124456
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Jian
+AU  - Zhang, Chaobo
+AU  - Lu, Jie
+AU  - Zhao, Yang
+TI  - Domain-specific large language models for fault diagnosis of heating, ventilation, and air conditioning systems by labeled-data-supervised fine-tuning
+JO  - Applied Energy
+PY  - 2025
+VL  - 377
+SP  - 124378
+PB  - Elsevier BV
+DO  - 10.1016/j.apenergy.2024.124378
+UR  - http://dx.doi.org/10.1016/j.apenergy.2024.124378
+ER  - 
+
+TY  - JOUR
+AU  - Rizzo, Michael G.
+AU  - Cai, Nathan
+AU  - Constantinescu, David
+TI  - The performance of ChatGPT on orthopaedic in-service training exams: A comparative study of the GPT-3.5 turbo and GPT-4 models in orthopaedic education
+JO  - Journal of Orthopaedics
+PY  - 2024
+VL  - 50
+SP  - 70â€“75
+PB  - Scientific Scholar
+DO  - 10.1016/j.jor.2023.11.056
+UR  - http://dx.doi.org/10.1016/j.jor.2023.11.056
+ER  - 
+
+TY  - JOUR
+AU  - Tobler, Samuel
+TI  - Smart grading: A generative AI-based tool for knowledge-grounded answer evaluation in educational assessments
+JO  - MethodsX
+PY  - 2024
+VL  - 12
+SP  - 102531
+PB  - Elsevier BV
+DO  - 10.1016/j.mex.2023.102531
+UR  - http://dx.doi.org/10.1016/j.mex.2023.102531
+ER  - 
+
+TY  - JOUR
+AU  - Goswami, Joyeeta
+AU  - Prajapati, Kaushal Kumar
+AU  - Saha, Ashim
+AU  - Saha, Apu Kumar
+TI  - Parameter-efficient fine-tuning large language model approach for hospital discharge paper summarization
+JO  - Applied Soft Computing
+PY  - 2024
+VL  - 157
+SP  - 111531
+PB  - Elsevier BV
+DO  - 10.1016/j.asoc.2024.111531
+UR  - http://dx.doi.org/10.1016/j.asoc.2024.111531
+ER  - 
+
+TY  - CONF
+AU  - Song, Juntong
+AU  - Wang, Xingguang
+AU  - Zhu, Juno
+AU  - Wu, Yuanhao
+AU  - Cheng, Xuxin
+AU  - Zhong, Randy
+AU  - Niu, Cheng
+TI  - RAG-HAT: A Hallucination-Aware Tuning Pipeline for LLM in Retrieval-Augmented Generation
+JO  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track
+PY  - 2024
+SP  - 1548â€“1558
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2024.emnlp-industry.113
+UR  - http://dx.doi.org/10.18653/v1/2024.emnlp-industry.113
+ER  - 
+
+TY  - CONF
+AU  - Liu, Yi
+TI  - Integrating Conversational Large Language Models into Student Learning: A Case Study of ChatGPT in Software Engineering Education
+JO  - 2024 IEEE Frontiers in Education Conference (FIE)
+PY  - 2024
+SP  - 1â€“8
+PB  - IEEE
+DO  - 10.1109/fie61694.2024.10893046
+UR  - http://dx.doi.org/10.1109/fie61694.2024.10893046
+ER  - 
+
+TY  - CONF
+AU  - Khan, Md. Shoaib Abdullah
+AU  - Khan, Md. Saif Ahammod
+TI  - B-RAG: A Retrieval Augmented Generation Based AI System for Educational Question Answering from Bangla Textbook in Bangla
+JO  - 2025 IEEE International Conference on Signal Processing, Information, Communication and Systems (SPICSCON)
+PY  - 2025
+SP  - 523â€“526
+PB  - IEEE
+DO  - 10.1109/spicscon69221.2025.11504011
+UR  - http://dx.doi.org/10.1109/spicscon69221.2025.11504011
+ER  - 
+
+TY  - JOUR
+AU  - Qasim, Ayesha
+AU  - Escobar, Jesus Jaime Moreno
+AU  - Maldonado-Sifuentes, Christian E.
+AU  - Akhtar, Zia-ud-din
+AU  - Qasim, Shazia
+AU  - Calvo, Hiram
+TI  - Evidence-based clinical question answering using retrieval-augmented generation (RAG) and open-source large language models
+JO  - Scientific Reports
+PY  - 2026
+PB  - Springer Science and Business Media LLC
+DO  - 10.1038/s41598-026-74252-6
+UR  - http://dx.doi.org/10.1038/s41598-026-74252-6
+ER  - 
+
+TY  - JOUR
+AU  - Gudeta, Becky Firomssa
+AU  - Singh, Saurabh
+TI  - Beyond Answer Accuracy: An Audit-First Framework for Claim-Level Faithfulness Evaluation of Multimodal Retrieval-Augmented Generation in Chest X-Ray Question Answering
+JO  - Applied Sciences
+PY  - 2026
+VL  - 16
+IS  - 21
+SP  - 10461
+PB  - MDPI AG
+DO  - 10.3390/app162110461
+UR  - http://dx.doi.org/10.3390/app162110461
+ER  - 
+
+TY  - CONF
+AU  - R, Anita
+AU  - Nainwal, Himanshu
+AU  - Shaileshbhai, Koshti Vanshika
+AU  - Kaneriya, Gruhit
+TI  - Enhancing Hindi Question Answering in RAG Systems via Fine-Tuned Retrieval and Generation Models
+JO  - 2025 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS)
+PY  - 2025
+SP  - 555â€“560
+PB  - IEEE
+DO  - 10.1109/icscds65426.2025.11166994
+UR  - http://dx.doi.org/10.1109/icscds65426.2025.11166994
+ER  - 
+
+TY  - CONF
+AU  - Xu, Ran
+AU  - Shi, Wenqi
+AU  - Zhuang, Yuchen
+AU  - Yu, Yue
+AU  - Ho, Joyce
+AU  - Wang, Haoyu
+AU  - Yang, Carl
+TI  - Collab-RAG: Boosting Retrieval-Augmented Generation for Complex Question Answering via White-Box and Black-Box LLM Collaboration
+JO  - Second Annual Conference on Language Modeling (COLM 2025)
+PY  - 2025
+SP  - 8569â€“8586
+PB  - COLM (Conference on Language Modeling)
+DO  - 10.52202/087201-0325
+UR  - http://dx.doi.org/10.52202/087201-0325
+ER  - 
+
+TY  - JOUR
+AU  - Gomez-Cabello, Cesar Abraham
+AU  - Prabha, Srinivasagam
+AU  - Haider, Syed Ali
+AU  - Genovese, Ariana
+AU  - Collaco, Bernardo G.
+AU  - Wood, Nadia G.
+AU  - Bagaria, Sanjay
+AU  - Forte, Antonio Jorge
+TI  - Comparative Evaluation of Advanced Chunking for Retrieval-Augmented Generation in Large Language Models for Clinical Decision Support
+JO  - Bioengineering
+PY  - 2025
+VL  - 12
+IS  - 11
+SP  - 1194
+PB  - MDPI AG
+DO  - 10.3390/bioengineering12111194
+UR  - http://dx.doi.org/10.3390/bioengineering12111194
+ER  - 
+
+TY  - CONF
+AU  - Gekhman, Zorik
+AU  - Herzig, Jonathan
+AU  - Aharoni, Roee
+AU  - Elkind, Chen
+AU  - Szpektor, Idan
+TI  - TrueTeacher: Learning Factual Consistency Evaluation with Large Language Models
+JO  - Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing
+PY  - 2023
+SP  - 2053â€“2070
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2023.emnlp-main.127
+UR  - http://dx.doi.org/10.18653/v1/2023.emnlp-main.127
+ER  - 
+
+TY  - JOUR
+AU  - Doumanas, Dimitrios
+AU  - Soularidis, Andreas
+AU  - Spiliotopoulos, Dimitris
+AU  - Vassilakis, Costas
+AU  - Kotis, Konstantinos
+TI  - Fine-Tuning Large Language Models for Ontology Engineering: A Comparative Analysis of GPT-4 and Mistral
+JO  - Applied Sciences
+PY  - 2025
+VL  - 15
+IS  - 4
+SP  - 2146
+PB  - MDPI AG
+DO  - 10.3390/app15042146
+UR  - http://dx.doi.org/10.3390/app15042146
+ER  - 
+
+TY  - CONF
+AU  - Wu, Wenlong
+AU  - Wang, Haofen
+AU  - Li, Bohan
+AU  - Huang, Peixuan
+AU  - Zhao, Xinzhe
+AU  - Liang, Lei
+TI  - MultiRAG: A Knowledge-Guided Framework for Mitigating Hallucination in Multi-Source Retrieval Augmented Generation
+JO  - 2025 IEEE 41st International Conference on Data Engineering (ICDE)
+PY  - 2025
+SP  - 3070â€“3083
+PB  - IEEE
+DO  - 10.1109/icde65448.2025.00230
+UR  - http://dx.doi.org/10.1109/icde65448.2025.00230
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Yukang
+AU  - Li, Hua
+AU  - Ouyang, Jianfeng
+AU  - Xue, Zhaowen
+AU  - Wang, Min
+AU  - He, Hebei
+AU  - Song, Bin
+AU  - Zheng, Xiaofei
+AU  - Gan, Wenyi
+TI  - Evaluating Large Language Models for Preoperative Patient Education in Superior Capsular Reconstruction: Comparative Study of Claude, GPT, and Gemini
+JO  - JMIR Perioperative Medicine
+PY  - 2025
+VL  - 8
+SP  - e70047â€“e70047
+PB  - JMIR Publications Inc.
+DO  - 10.2196/70047
+UR  - http://dx.doi.org/10.2196/70047
+ER  - 
+
+TY  - CONF
+AU  - Yu, Xiaodong
+AU  - Cheng, Hao
+AU  - Liu, Xiaodong
+AU  - Roth, Dan
+AU  - Gao, Jianfeng
+TI  - ReEval: Automatic Hallucination Evaluation for Retrieval-Augmented Large Language Models via Transferable Adversarial Attacks
+JO  - Findings of the Association for Computational Linguistics: NAACL 2024
+PY  - 2024
+SP  - 1333â€“1351
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2024.findings-naacl.85
+UR  - http://dx.doi.org/10.18653/v1/2024.findings-naacl.85
+ER  - 
+
+TY  - JOUR
+AU  - Ennion, Megan
+AU  - {McLellan, Ros
+TI  - Large Language Model Chatbots in education: Exploring literature insights on their impact and influence on learning behaviours
+JO  - Studies in Technology Enhanced Learning
+PY  - 2025
+VL  - 4
+PB  - Studies in Technology Enhanced Learning
+DO  - 10.82168/3PAKPN51
+UR  - https://ojs.library.lancs.ac.uk/stel/article/view/04-01-ennion-mclellan
+ER  - 
+
+TY  - JOUR
+AU  - Gupta, Sagar
+TI  - Retrieval-Augmented Generation and Hallucination in Large Language Models: A Scholarly Overview
+JO  - Scholars Journal of Engineering and Technology
+PY  - 2025
+VL  - 13
+IS  - 05
+SP  - 328â€“330
+PB  - SASPR Edu International Pvt. Ltd
+DO  - 10.36347/sjet.2025.v13i05.003
+UR  - http://dx.doi.org/10.36347/sjet.2025.v13i05.003
+ER  - 
+
+TY  - JOUR
+AU  - Aljohani, Bushra
+AU  - Alsanoosy, Tawfeeq
+TI  - Enhancing Medical Question Answering with LLMs via a Hybrid Retrieval-Augmented Generation Framework
+JO  - Information
+PY  - 2026
+VL  - 17
+IS  - 2
+SP  - 133
+PB  - MDPI AG
+DO  - 10.3390/info17020133
+UR  - http://dx.doi.org/10.3390/info17020133
+ER  - 
+
+TY  - CONF
+AU  - Hewedy, Dalia Walid
+AU  - Abdelhady, Aya Salama
+TI  - PETRA: A Personalized Educational Tutoring Tool for Recursive Assistance Leveraging Multi-model LLMs for Dynamic Programming Learning
+JO  - 2025 15th International Conference on Electrical Engineering (ICEENG)
+PY  - 2025
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/iceeng64546.2025.11031311
+UR  - http://dx.doi.org/10.1109/iceeng64546.2025.11031311
+ER  - 
+
+TY  - JOUR
+AU  - Karaagac, Mustafa
+AU  - Carkit, Sedat
+TI  - Evaluation of AI-Based Chatbots in Liver Cancer Information Dissemination: A Comparative Analysis of GPT, DeepSeek, Copilot, and Gemini
+JO  - Oncology
+PY  - 2025
+VL  - 104
+IS  - 3
+SP  - 283â€“292
+PB  - S. Karger AG
+DO  - 10.1159/000546726
+UR  - http://dx.doi.org/10.1159/000546726
+ER  - 
+
+TY  - CONF
+AU  - Lobo, Jamilla
+AU  - Anthony, Lenon
+AU  - Falcão, Andreza
+AU  - Xavier, Cleon
+AU  - Torrezão, Newarney
+AU  - Isotani, Seiji
+AU  - Ibert, Ig
+AU  - Rodrigues, Luiz
+AU  - Mello, Rafael
+TI  - Automatic Scoring of Elementary School Essays in Brazilian Portuguese with LLMs: Comparing Gemini, GPT-4o, Claude, and Mistral
+JO  - Anais do XXXVI Simpósio Brasileiro de Informática na Educação (SBIE 2025)
+PY  - 2025
+SP  - 168–181
+PB  - Sociedade Brasileira de Computação - SBC
+DO  - 10.5753/sbie.2025.12161
+UR  - http://dx.doi.org/10.5753/sbie.2025.12161
+ER  - 
+
+TY  - CONF
+AU  - Ding, Shiyi
+AU  - Chen, Ying
+TI  - RAG-VR: Leveraging Retrieval-Augmented Generation for 3D Question Answering in VR Environments
+JO  - 2025 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)
+PY  - 2025
+SP  - 131â€“136
+PB  - IEEE
+DO  - 10.1109/vrw66409.2025.00034
+UR  - http://dx.doi.org/10.1109/vrw66409.2025.00034
+ER  - 
+
+TY  - CONF
+AU  - Nguyen, Thomas
+AU  - Sayadi, Hossein
+TI  - ChatGPT vs. Gemini: Comparative Evaluation in Cybersecurity Education with Prompt Engineering Impact
+JO  - 2024 IEEE Frontiers in Education Conference (FIE)
+PY  - 2024
+SP  - 1â€“9
+PB  - IEEE
+DO  - 10.1109/fie61694.2024.10893499
+UR  - http://dx.doi.org/10.1109/fie61694.2024.10893499
+ER  - 
+
+TY  - CONF
+AU  - Xu, Yunqi
+AU  - Cai, Tianchi
+AU  - Jiang, Jiyan
+AU  - Song, Xierui
+TI  - Face4Rag: Factual Consistency Evaluation for Retrieval Augmented Generation in Chinese
+JO  - Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+PY  - 2024
+SP  - 6083–6094
+PB  - ACM
+DO  - 10.1145/3637528.3671656
+UR  - http://dx.doi.org/10.1145/3637528.3671656
+ER  - 
+
+TY  - CONF
+AU  - Ko÷, Robin
+AU  - Gürkan, Mustafa Kağan
+AU  - Yarman Vural, Fatoş T.
+TI  - ReRag: A New Architecture for Reducing the Hallucination by Retrieval- Augmented Generation
+JO  - 2024 9th International Conference on Computer Science and Engineering (UBMK)
+PY  - 2024
+SP  - 961–965
+PB  - IEEE
+DO  - 10.1109/ubmk63289.2024.10773428
+UR  - http://dx.doi.org/10.1109/ubmk63289.2024.10773428
+ER  - 
+
+TY  - JOUR
+AU  - Masur, Lukas
+AU  - Driller, Matthew
+AU  - Suppiah, Haresh
+AU  - Matzka, Manuel
+AU  - Sperlich, Billy
+AU  - Düking, Peter
+TI  - Assessment of Recommendations Provided to Athletes Regarding Sleep Education by GPT-4o and Google Gemini: Comparative Evaluation Study
+JO  - JMIR Formative Research
+PY  - 2025
+VL  - 9
+SP  - e71358–e71358
+PB  - JMIR Publications Inc.
+DO  - 10.2196/71358
+UR  - http://dx.doi.org/10.2196/71358
+ER  - 
+
+TY  - CONF
+AU  - Govindharajan, Hariharan
+AU  - Vijayakumar, Senthilkumar
+TI  - A Framework for automated selective Fine-Tuning of Domain-Specific Large Language Models Using Graph-Based Retrieval Augmented Generation
+JO  - 2024 IEEE 15th Annual Ubiquitous Computing, Electronics &amp;amp; Mobile Communication Conference (UEMCON)
+PY  - 2024
+SP  - 431â€“439
+PB  - IEEE
+DO  - 10.1109/uemcon62879.2024.10754778
+UR  - http://dx.doi.org/10.1109/uemcon62879.2024.10754778
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Weina
+AU  - Huang, Junsheng
+AU  - Bi, Zhongqin
+AU  - Wang, Baonan
+TI  - Flow-RAG: Retrieval-augmented generation for knowledge graph question answering via gated flow propagation
+JO  - Knowledge-Based Systems
+PY  - 2026
+VL  - 348
+SP  - 116400
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2026.116400
+UR  - http://dx.doi.org/10.1016/j.knosys.2026.116400
+ER  - 
+
+TY  - CONF
+AU  - Brehme, Lorenz
+AU  - Dornauer, Benedikt
+AU  - Böttcher, Jan-Henrik
+AU  - Schmid, Klaus
+AU  - Racasan, Mircea-Cristian
+AU  - Breu, Ruth
+TI  - RAG-DIVE: A Dynamic Approach for Multi-Turn Dialogue Evaluation in Retrieval-Augmented Generation
+JO  - Proceedings of the IEEE/ACM 5th International Conference on AI Engineering - Software Engineering for AI
+PY  - 2026
+SP  - 74–84
+PB  - ACM
+DO  - 10.1145/3793653.3793766
+UR  - http://dx.doi.org/10.1145/3793653.3793766
+ER  - 
+
+TY  - CONF
+AU  - Sivakumar, Aswini
+AU  - Sugumaran, Vijayan
+AU  - Qiang, Yao
+TI  - RAG-X: Systematic Diagnosis of Retrieval-Augmented Generation for Medical Question Answering
+JO  - Proceedings of the 35th ACM International Conference on Information and Knowledge Management
+PY  - 2026
+SP  - 7820â€“7825
+PB  - ACM
+DO  - 10.1145/3799682.3839903
+UR  - http://dx.doi.org/10.1145/3799682.3839903
+ER  - 
+
+TY  - JOUR
+AU  - -, Syed Arham Akheel
+TI  - Fine-Tuning Pre-Trained Language Models for Improved Retrieval in RAG Systems for Domain-Specific Use
+JO  - International Journal For Multidisciplinary Research
+PY  - 2024
+VL  - 6
+IS  - 5
+PB  - International Journal for Multidisciplinary Research (IJFMR)
+DO  - 10.36948/ijfmr.2024.v06i05.22581
+UR  - http://dx.doi.org/10.36948/ijfmr.2024.v06i05.22581
+ER  - 
+
+TY  - JOUR
+AU  - Basdemirci, Muserref
+AU  - Tassoker, Melek
+TI  - Benchmarking the performance of large language models on medical genetics questions: a comparative evaluation of GPT-5.1, Gemini Pro 3, and Claude Opus 4.5
+JO  - Frontiers in Medicine
+PY  - 2026
+VL  - 13
+PB  - Frontiers Media SA
+DO  - 10.3389/fmed.2026.1946188
+UR  - http://dx.doi.org/10.3389/fmed.2026.1946188
+ER  - 
+
+TY  - JOUR
+AU  - Atthallah
+AU  - Olivia Safana
+TI  - Islamic Religious Education Program Evaluation in High Schools: Assessing Student Engagement and Curriculum Effectiveness
+JO  - International Journal of Curriculum Development, Teaching and Learning Innovation
+PY  - 2024
+VL  - 2
+IS  - 2
+SP  - 86â€“94
+PB  - Institute of Computer Science
+DO  - 10.35335/curriculum.v2i2.166
+UR  - http://dx.doi.org/10.35335/curriculum.v2i2.166
+ER  - 
+
+TY  - JOUR
+AU  - Wu, Ge
+AU  - Ai, Chong
+AU  - Wu, Weiqi
+TI  - HalluciGuard-eye: knowledge graph-enhanced retrieval-augmented generation for hallucination detection and mitigation in ophthalmic multimodal large language models
+JO  - Frontiers in Endocrinology
+PY  - 2026
+VL  - 17
+PB  - Frontiers Media SA
+DO  - 10.3389/fendo.2026.1976190
+UR  - http://dx.doi.org/10.3389/fendo.2026.1976190
+ER  - 
+
+TY  - CONF
+AU  - Wei, Zehang
+AU  - Dai, JiaXin
+AU  - Yan, Jiamin
+AU  - Xiang, Xiang
+TI  - MODE-RAG: Manifold Outlier Diagnosis and Energy-based Retrieval-Augmented Generation Evaluation
+JO  - Proceedings of the 2nd Workshop on Multimodal Augmented Generation via Multimodal Retrieval (MAGMaR 2026)
+PY  - 2026
+SP  - 11â€“26
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2026.magmar-main.6
+UR  - http://dx.doi.org/10.18653/v1/2026.magmar-main.6
+ER  - 
+
+TY  - CONF
+AU  - Yuan, Xiaosong
+AU  - Zhang, Xiaofeng
+AU  - Zhao, Di
+AU  - Zhang, Yijia
+AU  - Wang, Ying
+TI  - SeaRAG: Reducing Hallucination in Retrieval-Augmented Generation via Statement-Entity Adaptive Ranking
+JO  - Proceedings of the ACM Web Conference 2026
+PY  - 2026
+SP  - 2339â€“2348
+PB  - ACM
+DO  - 10.1145/3774904.3792598
+UR  - http://dx.doi.org/10.1145/3774904.3792598
+ER  - 
+
+TY  - CONF
+AU  - Nag, Arpana
+AU  - A M, Anusha Bamini
+AU  - Brindha.D
+TI  - A Multi-Stage Hallucination Reduction Framework for Large Language Models using Retrieval-Augmented Generation and NLI-based Verification
+JO  - 2026 6th International Conference on Expert Clouds and Applications (ICOECA)
+PY  - 2026
+SP  - 1268â€“1274
+PB  - IEEE
+DO  - 10.1109/icoeca68095.2026.11485254
+UR  - http://dx.doi.org/10.1109/icoeca68095.2026.11485254
+ER  - 
+
+TY  - CONF
+AU  - Dey, Deep
+AU  - Singh, Rohit
+TI  - Enhanced Language Generation Capabilities of Mistral 7B Using Quantized Parameter Efficient Fine-Tuning with Lora and Rag
+JO  - 2025 International Conference on Computing Technologies &amp;amp; Data Communication (ICCTDC)
+PY  - 2025
+SP  - 1â€“7
+PB  - IEEE
+DO  - 10.1109/icctdc64446.2025.11158789
+UR  - http://dx.doi.org/10.1109/icctdc64446.2025.11158789
+ER  - 
+
+TY  - CONF
+AU  - Singh, Arshdeep
+AU  - Shrivastava, Puja
+AU  - Misra, Rajani
+TI  - Chatbots for Religious Punjabi Texts Using Retrieval-Augmented Generation (RAG) for Factual Accuracy: A Review
+JO  - 2025 IEEE 4th International Conference on Technology, Engineering, Management for Societal impact using Marketing, Entrepreneurship and Talent (TEMSMET)
+PY  - 2025
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/temsmet65536.2025.11467347
+UR  - http://dx.doi.org/10.1109/temsmet65536.2025.11467347
+ER  - 
+
+TY  - JOUR
+AU  - Venkat Chintha
+TI  - LLM-POWERED RAN AUTOMATION USING RETRIEVAL-AUGMENTED GENERATION (RAG)
+JO  - International Journal of Applied Mathematics
+PY  - 2025
+VL  - 38
+IS  - 12s
+SP  - 2314â€“2324
+PB  - Academic Publications
+DO  - 10.12732/ijam.v38i12s.1551
+UR  - http://dx.doi.org/10.12732/ijam.v38i12s.1551
+ER  - 
+
+TY  - JOUR
+AU  - Lubis, Anggun Tri Utami BR.
+AU  - Harahap, Nazruddin Safaat
+AU  - Agustian, Surya
+AU  - Irsyad, Muhammad
+AU  - Afrianty, Iis
+TI  - Question Answering System pada Chatbot Telegram Menggunakan Large Language Models (LLM) dan Langchain (Studi Kasus UU Kesehatan): Question Answering System on Telegram Chatbot Using Large Language Models (LLM) and Langchain (Case Study: Health Law)
+JO  - MALCOM: Indonesian Journal of Machine Learning and Computer Science
+PY  - 2024
+VL  - 4
+IS  - 3
+SP  - 955â€“964
+PB  - Institut Riset dan Publikasi Indonesia
+DO  - 10.57152/malcom.v4i3.1378
+UR  - http://dx.doi.org/10.57152/malcom.v4i3.1378
+ER  - 
+
+TY  - CONF
+AU  - Guo, Yonghe
+AU  - Yan, Longchuan
+AU  - Niu, Jianing
+AU  - Gao, Dequan
+AU  - Yuan, Xiaoyu
+TI  - Integrating Retrieval-Augmented Generation (RAG) and Knowledge Augmented Generation (KAG) Frameworks to Build Accurate Enterprise Question Answering Systems
+JO  - 2025 IEEE 8th Advanced Information Technology, Electronic and Automation Control Conference (IAEAC)
+PY  - 2025
+SP  - 651â€“657
+PB  - IEEE
+DO  - 10.1109/iaeac65194.2025.11166604
+UR  - http://dx.doi.org/10.1109/iaeac65194.2025.11166604
+ER  - 
+
+TY  - JOUR
+AU  - Lima de Oliveira, Márcio L.
+AU  - de Jesus Fiais Cerqueira, Jés
+TI  - Resource-Constrained Evaluation of Quantized Local LLMs for Retrieval-Augmented Generation on a Reduced-Corpus Setting
+JO  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 70402–70422
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/access.2026.3691267
+UR  - http://dx.doi.org/10.1109/ACCESS.2026.3691267
+ER  - 
+
+TY  - JOUR
+AU  - Alfrey, Laura
+TI  - An expansive learning approach to transforming traditional fitness testing in health and physical education: student voice, feelings and hopes
+JO  - Curriculum Studies in Health and Physical Education
+PY  - 2023
+VL  - 15
+IS  - 1
+SP  - 24â€“39
+PB  - Informa UK Limited
+DO  - 10.1080/25742981.2023.2183477
+UR  - http://dx.doi.org/10.1080/25742981.2023.2183477
+ER  - 
+
+TY  - JOUR
+AU  - Jeong, Cheonsu
+TI  - Domain-specialized LLM: Financial fine-tuning and utilization method using Mistral 7B
+JO  - Journal of Intelligence and Information Systems
+PY  - 2024
+VL  - 30
+IS  - 1
+SP  - 93â€“120
+PB  - Korea Intelligent Information System Society
+DO  - 10.13088/jiis.2024.30.1.093
+UR  - http://dx.doi.org/10.13088/jiis.2024.30.1.093
+ER  - 
+
+TY  - JOUR
+AU  - Salim, Md. Shahidul
+AU  - Hossain, Sk Imran
+AU  - Jalal, Tanim
+AU  - Bose, Dhiman Kumer
+AU  - Basher, Mohammad Jahid Ibna
+TI  - LLM based QA chatbot builder: A generative AI-based chatbot builder for question answering
+JO  - SoftwareX
+PY  - 2025
+VL  - 29
+SP  - 102029
+PB  - Elsevier BV
+DO  - 10.1016/j.softx.2024.102029
+UR  - http://dx.doi.org/10.1016/j.softx.2024.102029
+ER  - 
+
+TY  - JOUR
+AU  - Deep, Promethi Das
+AU  - Martirosyan, Nara
+AU  - Ghosh, Nitu
+AU  - Rahaman, Md. Shiblur
+TI  - ChatGPT in ESL Higher Education: Enhancing Writing, Engagement, and Learning Outcomes
+JO  - Information
+PY  - 2025
+VL  - 16
+IS  - 4
+SP  - 316
+PB  - MDPI AG
+DO  - 10.3390/info16040316
+UR  - http://dx.doi.org/10.3390/info16040316
+ER  - 
+
+TY  - CONF
+AU  - Wu, Chao-Chung
+AU  - Tam, Zhi Rui
+AU  - Lin, Chieh-Yen
+AU  - Chen, Yun-Nung (Vivian)
+AU  - Sun, Shao-Hua
+AU  - Lee, Hung-yi
+TI  - Mitigating Forgetting in LLM Fine-Tuning via Low-Perplexity Token Learning
+JO  - Advances in Neural Information Processing Systems 38
+PY  - 2025
+SP  - 1985â€“2021
+PB  - Neural Information Processing Systems Foundation, Inc. (NeurIPS)
+DO  - 10.52202/085713-0064
+UR  - http://dx.doi.org/10.52202/085713-0064
+ER  - 
+
+TY  - JOUR
+AU  - Hou, Yihao
+AU  - Bert, Christoph
+AU  - Gomaa, Ahmed
+AU  - Lahmer, Godehard
+AU  - HÃ¶fler, Daniel
+AU  - Weissmann, Thomas
+AU  - Voigt, Raphaela
+AU  - Schubert, Philipp
+AU  - Schmitter, Charlotte
+AU  - Depardon, Alina
+AU  - Semrau, Sabine
+AU  - Maier, Andreas
+AU  - Fietkau, Rainer
+AU  - Huang, Yixing
+AU  - Putz, Florian
+TI  - Fine-tuning a local LLaMA-3 large language model for automated privacy-preserving physician letter generation in radiation oncology
+JO  - Frontiers in Artificial Intelligence
+PY  - 2025
+VL  - 7
+PB  - Frontiers Media SA
+DO  - 10.3389/frai.2024.1493716
+UR  - http://dx.doi.org/10.3389/frai.2024.1493716
+ER  - 
+
+TY  - JOUR
+AU  - Xu, Tianhan
+AU  - Chen, Ling
+AU  - Hu, Zhe
+AU  - Li, Bin
+TI  - STAF-LLM: A scalable and task-adaptive fine-tuning framework for large language models in medical domain
+JO  - Expert Systems with Applications
+PY  - 2025
+VL  - 281
+SP  - 127582
+PB  - Elsevier BV
+DO  - 10.1016/j.eswa.2025.127582
+UR  - http://dx.doi.org/10.1016/j.eswa.2025.127582
+ER  - 
+
+TY  - CONF
+AU  - Na, Hongbin
+TI  - CBT-LLM: A Chinese Large Language Model for Cognitive Behavioral Therapy-based Mental Health Question Answering
+JO  - Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)
+PY  - 2024
+SP  - 2930â€“2940
+PB  - European Language Resources Association (ELRA) and ICCL
+DO  - 10.63317/3bgf5o6ze4k6
+UR  - http://dx.doi.org/10.63317/3bgf5o6ze4k6
+ER  - 
+
+TY  - JOUR
+AU  - Wo≈Çk, Krzysztof
+TI  - Evaluating Retrieval-Augmented Generation Variants for Clinical Decision Support: Hallucination Mitigation and Secure On-Premises Deployment
+JO  - Electronics
+PY  - 2025
+VL  - 14
+IS  - 21
+SP  - 4227
+PB  - MDPI AG
+DO  - 10.3390/electronics14214227
+UR  - http://dx.doi.org/10.3390/electronics14214227
+ER  - 
+
+TY  - JOUR
+AU  - Yilmaz, Mutluhan
+AU  - Temur, Hilmi Bahadir
+AU  - Emmungil, Levent
+AU  - Ã‡elik, Embiya
+AU  - Gauthier, Andrea
+AU  - Cukurova, Mutlu
+TI  - Supporting self-regulated learning through generative AI feedback in online higher education: the importance of student perceptions of the source of feedback
+JO  - International Journal of Educational Technology in Higher Education
+PY  - 2026
+VL  - 23
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1186/s41239-026-00592-y
+UR  - http://dx.doi.org/10.1186/s41239-026-00592-y
+ER  - 
+
+TY  - JOUR
+AU  - Baysan, Mehmet Selman
+AU  - Uysal, Serkan
+AU  - İşlek, İrem
+AU  - Çığ Karaman, Çağla
+AU  - Güngör, Tunga
+TI  - LLM-as-a-Judge: automated evaluation of search query parsing using large language models
+JO  - Frontiers in Big Data
+PY  - 2025
+VL  - 8
+PB  - Frontiers Media SA
+DO  - 10.3389/fdata.2025.1611389
+UR  - http://dx.doi.org/10.3389/fdata.2025.1611389
+ER  - 
+
+TY  - CONF
+AU  - Sun, Tianxiang
+AU  - He, Junliang
+AU  - Qiu, Xipeng
+AU  - Huang, Xuanjing
+TI  - BERTScore is Unfair: On Social Bias in Language Model-Based Metrics for Text Generation
+JO  - Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing
+PY  - 2022
+SP  - 3726â€“3739
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2022.emnlp-main.245
+UR  - http://dx.doi.org/10.18653/v1/2022.emnlp-main.245
+ER  - 
+
+TY  - CONF
+AU  - Guan, Changhao
+AU  - Huang, Chao
+AU  - Li, Hongliang
+AU  - Li, You
+AU  - Cheng, Ning
+AU  - Liu, Zihe
+AU  - Chen, Yufeng
+AU  - Xu, Jinan
+AU  - Liu, Jian
+TI  - Multi-Stage LLM Fine-Tuning with a Continual Learning Setting
+JO  - Findings of the Association for Computational Linguistics: NAACL 2025
+PY  - 2025
+SP  - 5484â€“5498
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-naacl.303
+UR  - http://dx.doi.org/10.18653/v1/2025.findings-naacl.303
+ER  - 
+
+TY  - CONF
+AU  - Zdravkova, Katerina
+AU  - Dalipi, Fisnik
+AU  - Ahlgren, Fredrik
+AU  - Ilijoski, Bojan
+AU  - Olsson, Tobias
+TI  - Unveiling the Impact of Large Language Models on Student Learning: A Comprehensive Case Study
+JO  - 2024 IEEE Global Engineering Education Conference (EDUCON)
+PY  - 2024
+SP  - 1â€“8
+PB  - IEEE
+DO  - 10.1109/educon60312.2024.10578855
+UR  - http://dx.doi.org/10.1109/educon60312.2024.10578855
+ER  - 
+
+TY  - CONF
+AU  - Guo, Yuhang
+AU  - Wan, Zhiyu
+TI  - Performance Evaluation of Multimodal Large Language Models (LLaVA and GPT-4-based ChatGPT) in Medical Image Classification Tasks
+JO  - 2024 IEEE 12th International Conference on Healthcare Informatics (ICHI)
+PY  - 2024
+SP  - 541â€“543
+PB  - IEEE
+DO  - 10.1109/ichi61247.2024.00080
+UR  - http://dx.doi.org/10.1109/ichi61247.2024.00080
+ER  - 
+
+TY  - CONF
+AU  - Nath, Sagnik
+AU  - Yoon, So Yoon
+TI  - WIP: Beyond Code: Evaluating ChatGPT, Gemini, Claude, and Meta AI as AI Tutors in Computer Science and Engineering Education
+JO  - 2024 IEEE Frontiers in Education Conference (FIE)
+PY  - 2024
+SP  - 1â€“5
+PB  - IEEE
+DO  - 10.1109/fie61694.2024.10893528
+UR  - http://dx.doi.org/10.1109/fie61694.2024.10893528
+ER  - 
+
+TY  - JOUR
+AU  - Alruqi, Tahani N.
+AU  - Alzahrani, Salha M.
+TI  - Evaluation of an Arabic Chatbot Based on Extractive Question-Answering Transfer Learning and Language Transformers
+JO  - AI
+PY  - 2023
+VL  - 4
+IS  - 3
+SP  - 667â€“691
+PB  - MDPI AG
+DO  - 10.3390/ai4030035
+UR  - http://dx.doi.org/10.3390/ai4030035
+ER  - 
+
+TY  - JOUR
+AU  - MoÃ«ll, Birger
+AU  - Farestam, Fabian
+AU  - Beskow, Jonas
+TI  - Swedish Medical LLM Benchmark: development and evaluation of a framework for assessing large language models in the Swedish medical domain
+JO  - Frontiers in Artificial Intelligence
+PY  - 2025
+VL  - 8
+PB  - Frontiers Media SA
+DO  - 10.3389/frai.2025.1557920
+UR  - http://dx.doi.org/10.3389/frai.2025.1557920
+ER  - 
+
+TY  - JOUR
+AU  - Syed, Zeeshan Haque
+AU  - Trabelsi, Asma
+AU  - Helbert, Emmanuel
+AU  - Bailleau, Vincent
+AU  - Muths, Christian
+TI  - Question Answering Chatbot for Troubleshooting Queries based on Transfer Learning
+JO  - Procedia Computer Science
+PY  - 2021
+VL  - 192
+SP  - 941â€“950
+PB  - Elsevier BV
+DO  - 10.1016/j.procs.2021.08.097
+UR  - http://dx.doi.org/10.1016/j.procs.2021.08.097
+ER  - 
+
+TY  - CONF
+AU  - Molfese, Francesco Maria
+AU  - Moroni, Luca
+AU  - Gioffré, Luca
+AU  - Scirè, Alessandro
+AU  - Conia, Simone
+AU  - Navigli, Roberto
+TI  - Right Answer, Wrong Score: Uncovering the Inconsistencies of LLM Evaluation in Multiple-Choice Question Answering
+JO  - Findings of the Association for Computational Linguistics: ACL 2025
+PY  - 2025
+SP  - 18477–18494
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-acl.950
+UR  - http://dx.doi.org/10.18653/v1/2025.findings-acl.950
+ER  - 
+
+TY  - CONF
+AU  - Singh, Devanshi
+AU  - Suraksha, K.Rebecca
+AU  - Nirmala, S.Jaya
+TI  - Question Answering Chatbot using Deep Learning with NLP
+JO  - 2021 IEEE International Conference on Electronics, Computing and Communication Technologies (CONECCT)
+PY  - 2021
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/conecct52877.2021.9622709
+UR  - http://dx.doi.org/10.1109/conecct52877.2021.9622709
+ER  - 
+
+TY  - JOUR
+AU  - Elkiran, Harun
+AU  - Rasheed, Jawad
+TI  - An Empirical Evaluation of Retrieval, Reranking, and Similarity for a Q&amp;A-Based Retrieval Augmented Generation System
+JO  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 26053â€“26066
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/access.2026.3664852
+UR  - http://dx.doi.org/10.1109/access.2026.3664852
+ER  - 
+
+TY  - JOUR
+AU  - Huang, Yue
+AU  - Palermo, Corey
+AU  - Liu, Ruitao
+AU  - He, Yong
+TI  - An Early Review of Generative Language Models in Automated Writing Evaluation: Advancements, Challenges, and Future Directions for Automated Essay Scoring and Feedback Generation
+JO  - Chinese/English Journal of Educational Measurement and Evaluation
+PY  - 2025
+PB  - National Council on Measurement in Education (NCME)
+DO  - 10.59863/famj7696
+UR  - http://dx.doi.org/10.59863/famj7696
+ER  - 
+
+TY  - CONF
+AU  - Zhang, Ran
+AU  - Zhao, Wei
+AU  - Macken, Lieve
+AU  - Eger, Steffen
+TI  - LiTransProQA: An LLM-based Literary Translation Evaluation Metric with Professional Question Answering
+JO  - Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing
+PY  - 2025
+SP  - 29087â€“29109
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.emnlp-main.1482
+UR  - http://dx.doi.org/10.18653/v1/2025.emnlp-main.1482
+ER  - 
+
+TY  - JOUR
+AU  - Sarvari, Peter
+AU  - Al-fagih, Zaid
+TI  - Rapidly Benchmarking Large Language Models for Diagnosing Comorbid Patients: Comparative Study Leveraging the LLM-as-a-Judge Method
+JO  - JMIRx Med
+PY  - 2025
+VL  - 6
+SP  - e67661â€“e67661
+PB  - JMIR Publications Inc.
+DO  - 10.2196/67661
+UR  - http://dx.doi.org/10.2196/67661
+ER  - 
+
+TY  - CONF
+AU  - Liu, Hanyue
+AU  - García, Marina Bueno
+AU  - Korkakakis, Nikolaos
+TI  - Exploring Multi-Label Data Augmentation for LLM Fine-Tuning and Inference in Requirements Engineering: A Study with Domain Expert Evaluation
+JO  - 2024 International Conference on Machine Learning and Applications (ICMLA)
+PY  - 2024
+SP  - 432–439
+PB  - IEEE
+DO  - 10.1109/icmla61862.2024.00064
+UR  - http://dx.doi.org/10.1109/ICMLA61862.2024.00064
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Shuyi
+AU  - Shang, Yu-Ming
+AU  - Zhang, Xi
+TI  - TruthfulRAG: Resolving Factual-level Conflicts in Retrieval-Augmented Generation with Knowledge Graphs
+JO  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2026
+VL  - 40
+IS  - 38
+SP  - 32168â€“32176
+PB  - Association for the Advancement of Artificial Intelligence (AAAI)
+DO  - 10.1609/aaai.v40i38.40489
+UR  - http://dx.doi.org/10.1609/aaai.v40i38.40489
+ER  - 
+
+TY  - JOUR
+AU  - Maree, Mohammed
+AU  - Shehada, Wala’a
+TI  - Optimizing Curriculum Vitae Concordance: A Comparative Examination of Classical Machine Learning Algorithms and Large Language Model Architectures
+JO  - AI
+PY  - 2024
+VL  - 5
+IS  - 3
+SP  - 1377–1390
+PB  - MDPI AG
+DO  - 10.3390/ai5030066
+UR  - http://dx.doi.org/10.3390/ai5030066
+ER  - 
+
+TY  - CONF
+AU  - Piscitelli, Alfonso
+AU  - De Rosa, Mattia
+AU  - Fuccella, Vittorio
+AU  - Costagliola, Gennaro
+TI  - Large Language Models for Student Code Evaluation: Insights and Accuracy
+JO  - Proceedings of the 17th International Conference on Computer Supported Education
+PY  - 2025
+SP  - 534â€“544
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0013287500003932
+UR  - http://dx.doi.org/10.5220/0013287500003932
+ER  - 
+
+TY  - JOUR
+AU  - Huot, Sovanna
+AU  - Loch, Sovanna
+TI  - From rote to reflective:  Integrating ChatGPT to transform learning outcomes in Cambodian education
+JO  - International Journal of Language and Literary Studies
+PY  - 2025
+VL  - 7
+IS  - 4
+SP  - 1â€“15
+PB  - Tawasul International Centre for Publishing, Research and Dialogue
+DO  - 10.36892/ijlls.v7i4.2188
+UR  - http://dx.doi.org/10.36892/ijlls.v7i4.2188
+ER  - 
+
+TY  - JOUR
+AU  - Yoon, Yeochan
+AU  - Kim, Sookyun
+TI  - Trends and Prospects of Retrieval-Augmented Generation (RAG) for Generative AI
+JO  - The Journal of Korean Association of Computer Education
+PY  - 2025
+VL  - 28
+IS  - 2
+SP  - 69â€“80
+PB  - The Korean Association Of Computer Education
+DO  - 10.32431/kace.2025.28.2.007
+UR  - http://dx.doi.org/10.32431/kace.2025.28.2.007
+ER  - 
+
+TY  - CONF
+AU  - Chen, Li En
+AU  - Cheng, Shein Yung
+AU  - Heh, Jia-Sheng
+TI  - Chatbot : A Question Answering System for Student
+JO  - 2021 International Conference on Advanced Learning Technologies (ICALT)
+PY  - 2021
+SP  - 345â€“346
+PB  - IEEE
+DO  - 10.1109/icalt52272.2021.00110
+UR  - http://dx.doi.org/10.1109/icalt52272.2021.00110
+ER  - 
+
+TY  - JOUR
+AU  - Ngartera, Lebede
+AU  - Nadarajah, Saralees
+AU  - Koina, Rodoumta
+TI  - Bayesian RAG: uncertainty-aware retrieval for reliable financial question answering
+JO  - Frontiers in Artificial Intelligence
+PY  - 2026
+VL  - 8
+PB  - Frontiers Media SA
+DO  - 10.3389/frai.2025.1668172
+UR  - http://dx.doi.org/10.3389/frai.2025.1668172
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Yan
+AU  - Sun, Shuai
+AU  - Hu, Xiaochun
+TI  - DRKG: Faithful and Interpretable Multi-Hop Knowledge Graph Question Answering via LLM-Guided Reasoning Plans
+JO  - Applied Sciences
+PY  - 2025
+VL  - 15
+IS  - 12
+SP  - 6722
+PB  - MDPI AG
+DO  - 10.3390/app15126722
+UR  - http://dx.doi.org/10.3390/app15126722
+ER  - 
+
+TY  - JOUR
+AU  - Omopekunola, Moses Oluoke
+AU  - Kardanova, Elena Yu
+TI  - Automatic generation of physics items with Large Language Models (LLMs)
+JO  - REID (Research and Evaluation in Education)
+PY  - 2024
+VL  - 10
+IS  - 2
+SP  - 168â€“185
+PB  - Universitas Negeri Yogyakarta
+DO  - 10.21831/reid.v10i2.76864
+UR  - http://dx.doi.org/10.21831/reid.v10i2.76864
+ER  - 
+
+TY  - CONF
+AU  - Sticha, Abigail
+AU  - Braunschweiler, Norbert
+AU  - Doddipatla, Rama Sanand
+AU  - Knill, Kate M
+TI  - Advancing Faithfulness of Large Language Models in Goal-Oriented Dialogue Question Answering
+JO  - ACM Conversational User Interfaces 2024
+PY  - 2024
+SP  - 1–7
+PB  - ACM
+DO  - 10.1145/3640794.3665573
+UR  - http://dx.doi.org/10.1145/3640794.3665573
+ER  - 
+
+TY  - JOUR
+AU  - Knollmeyer, Simon
+AU  - Caymazer, Oğuz
+AU  - Koval, Leonid
+AU  - Akmal, Muhammad Uzair
+AU  - Asif, Saara
+AU  - Mathias, Selvine G.
+AU  - Großmann, Daniel
+TI  - Evaluating Retrieval Augmented Generation: A Comprehensive Review of Evaluation Dimensions, Question Types, and Application
+JO  - SN Computer Science
+PY  - 2026
+VL  - 7
+IS  - 5
+PB  - Springer Science and Business Media LLC
+DO  - 10.1007/s42979-026-05134-x
+UR  - http://dx.doi.org/10.1007/s42979-026-05134-x
+ER  - 
+
+TY  - CONF
+AU  - Park, Jin-Hyun
+AU  - Cheong, Chinock
+AU  - Kang, Sanghee
+AU  - Lee, Inpyo
+AU  - Lee, Sungjin
+AU  - Yoon, Kisang
+AU  - Lee, Hwamin
+TI  - Evaluating Advanced Large Language Models for Pulmonary Disease Diagnosis Using Portable Spirometer Data: A Comparative Analysis of Gemini 1.5 Pro, GPT 4o, and Claude 3.5 Sonnet
+JO  - 2024 IEEE EMBS International Conference on Biomedical and Health Informatics (BHI)
+PY  - 2024
+SP  - 1â€“8
+PB  - IEEE
+DO  - 10.1109/bhi62660.2024.10913702
+UR  - http://dx.doi.org/10.1109/bhi62660.2024.10913702
+ER  - 
+
+TY  - CONF
+AU  - Cipriano, Bruno
+AU  - Alves, Pedro
+TI  - “ChatGPT Is Here to Help, not to Replace Anybody”: An Evaluation of Students’ Opinions on Integrating ChatGPT in CS Courses
+JO  - Proceedings of the 17th International Conference on Computer Supported Education
+PY  - 2025
+SP  - 236–245
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0013212000003932
+UR  - http://dx.doi.org/10.5220/0013212000003932
+ER  - 
+
+TY  - JOUR
+AU  - Tarolli, Christopher G.
+AU  - JÃ³zefowicz, Ralph F.
+TI  - Curriculum Innovations: Enhancing Medical Student Neuroscience Training With a Team-Based Learning Curriculum
+JO  - Neurology Education
+PY  - 2023
+VL  - 2
+IS  - 1
+PB  - Ovid Technologies (Wolters Kluwer Health)
+DO  - 10.1212/ne9.0000000000200037
+UR  - http://dx.doi.org/10.1212/ne9.0000000000200037
+ER  - 
+
+TY  - JOUR
+AU  - Bedwa, Mukul
+AU  - Hooda, Nishtha
+AU  - Kumar, Vikram
+TI  - Optimizing RAG-based LLMs for healthcare question answering tasks
+JO  - Knowledge and Information Systems
+PY  - 2025
+VL  - 68
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1007/s10115-025-02638-5
+UR  - http://dx.doi.org/10.1007/s10115-025-02638-5
+ER  - 
+
+TY  - JOUR
+AU  - Pal Singh Shobhit, Jatin
+TI  - Automating Threat Intelligence Analysis with Retrieval Augmented Generation (RAG) for Enhanced Cybersecurity Posture
+JO  - International Journal of Science and Research (IJSR)
+PY  - 2024
+VL  - 13
+IS  - 5
+SP  - 251â€“255
+PB  - International Journal of Science and Research
+DO  - 10.21275/sr24502103758
+UR  - http://dx.doi.org/10.21275/sr24502103758
+ER  - 
+
+TY  - CONF
+AU  - Hamzic, Dzenan
+AU  - Wurzenberger, Markus
+AU  - Skopik, Florian
+AU  - Landauer, Max
+AU  - Rauber, Andreas
+TI  - Evaluation and Comparison of Open-Source LLMs Using Natural Language Generation Quality Metrics
+JO  - 2024 IEEE International Conference on Big Data (BigData)
+PY  - 2024
+SP  - 5342â€“5351
+PB  - IEEE
+DO  - 10.1109/bigdata62323.2024.10825576
+UR  - http://dx.doi.org/10.1109/bigdata62323.2024.10825576
+ER  - 
+
+TY  - JOUR
+AU  - Akpan, Mfon
+TI  - Have we reached artificial general intelligence? Comparison of ChatGPT, Claude, and Gemini to human literacy and education benchmarks
+JO  - Corporate Ownership and Control
+PY  - 2025
+VL  - 22
+IS  - 1
+SP  - 103
+PB  - Virtus Interpress
+DO  - 10.22495/cocv22i1art8
+UR  - http://dx.doi.org/10.22495/cocv22i1art8
+ER  - 
+
+TY  - JOUR
+AU  - and Bernal, Arnel II S.
+AU  - Palma, Dr. Reita and
+TI  - Effective Teaching, Student Engagement, Classroom Learning Environment: A Structural Model of Motivation in Learning the Filipino Language
+JO  - International Journal of Innovative Research in Multidisciplinary Education
+PY  - 2025
+VL  - 4
+IS  - 01
+PB  - IJSSHMR Publication
+DO  - 10.58806/ijirme.2025.v4i2n03
+UR  - http://dx.doi.org/10.58806/ijirme.2025.v4i2n03
+ER  - 
+
+TY  - CONF
+AU  - Chinaksorn, Naphatta
+AU  - Wanvarie, Dittaya
+TI  - LLM-RAG for Financial Question Answering: A Case Study from SET50
+JO  - 2025 International Conference on Artificial Intelligence in Information and Communication (ICAIIC)
+PY  - 2025
+SP  - 0952â€“0957
+PB  - IEEE
+DO  - 10.1109/icaiic64266.2025.10920730
+UR  - http://dx.doi.org/10.1109/icaiic64266.2025.10920730
+ER  - 
+
+TY  - CONF
+AU  - Zhai, Wenjia
+TI  - SAM-RAG: An Self-adaptive Framework for Multimodal Retrieval-Augmented Generation
+JO  - 2025 International Joint Conference on Neural Networks (IJCNN)
+PY  - 2025
+SP  - 1â€“8
+PB  - IEEE
+DO  - 10.1109/ijcnn64981.2025.11227819
+UR  - http://dx.doi.org/10.1109/ijcnn64981.2025.11227819
+ER  - 
+
+TY  - JOUR
+AU  - Mahyoub, Mohammed
+AU  - Wang, Yong
+AU  - Khasawneh, Mohammad T.
+TI  - GPT-4o in radiology: In-context learning based automatic generation of radiology impressions
+JO  - Natural Language Processing Journal
+PY  - 2025
+VL  - 11
+SP  - 100145
+PB  - Elsevier BV
+DO  - 10.1016/j.nlp.2025.100145
+UR  - http://dx.doi.org/10.1016/j.nlp.2025.100145
+ER  - 
+
+TY  - JOUR
+AU  - Chaturvedi, Akshay
+AU  - Bhar, Swarnadeep
+AU  - Saha, Soumadeep
+AU  - Garain, Utpal
+AU  - Asher, Nicholas
+TI  - Analyzing Semantic Faithfulness of Language Models via Input Intervention on Question Answering
+JO  - Computational Linguistics
+PY  - 2024
+VL  - 50
+IS  - 1
+SP  - 119â€“155
+PB  - MIT Press
+DO  - 10.1162/coli_a_00493
+UR  - http://dx.doi.org/10.1162/coli_a_00493
+ER  - 
+
+TY  - JOUR
+AU  - Zhu, Jia
+AU  - Guo, Hanghui
+AU  - Shi, Weijie
+AU  - Chen, Zhangze
+AU  - De Meo, Pasquale
+TI  - RaDIO: Real-Time Hallucination Detection with Contextual Index Optimized Query Formulation for Dynamic Retrieval Augmented Generation
+JO  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2025
+VL  - 39
+IS  - 24
+SP  - 26129â€“26137
+PB  - Association for the Advancement of Artificial Intelligence (AAAI)
+DO  - 10.1609/aaai.v39i24.34809
+UR  - http://dx.doi.org/10.1609/aaai.v39i24.34809
+ER  - 
+
+TY  - JOUR
+AU  - Anthony, Janet
+AU  - Fisch-Ferguson, Jennifer
+TI  - Generative AI: Student Perception on ChatGPT Prompt Feedback in Post-Secondary Online Education
+JO  - Proceedings of the World Conference on Social Sciences and Humanities
+PY  - 2024
+VL  - 1
+IS  - 1
+SP  - 1â€“15
+PB  - Mokslines leidybos deimantas, MB
+DO  - 10.33422/shconf.v1i1.495
+UR  - http://dx.doi.org/10.33422/shconf.v1i1.495
+ER  - 
+
+TY  - CONF
+AU  - Filice, Simone
+AU  - Haramaty, Elad
+AU  - Horowitz, Guy
+AU  - Karnin, Zohar
+AU  - Lewin-Eytan, Liane
+AU  - Shtoff, Alex
+TI  - Generate but Verify: Answering with Faithfulness in RAG-based Question Answering
+JO  - Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics
+PY  - 2025
+SP  - 1017â€“1037
+PB  - The Asian Federation of Natural Language Processing and The Association for Computational Linguistics
+DO  - 10.18653/v1/2025.ijcnlp-long.56
+UR  - http://dx.doi.org/10.18653/v1/2025.ijcnlp-long.56
+ER  - 
+
+TY  - CONF
+AU  - Jia, Runsong
+AU  - Fang, Zhen
+AU  - Wu, Mengjia
+AU  - Lu, Jie
+AU  - Zhang, Yi
+TI  - Evidence-Aligned Entity Verification for Hallucination Detection in Retrieval-Augmented Generation
+JO  - Findings of the Association for Computational Linguistics: ACL 2026
+PY  - 2026
+SP  - 29538â€“29554
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2026.findings-acl.1477
+UR  - http://dx.doi.org/10.18653/v1/2026.findings-acl.1477
+ER  - 
+
+TY  - JOUR
+AU  - Mishra, Ankit
+AU  - Gupta, Aniket
+TI  - Retrieval Augmented Generation (RAG) Model
+JO  - International Journal of Research Publication and Reviews
+PY  - 2025
+VL  - 6
+IS  - 6
+SP  - 4690â€“4693
+PB  - Genesis Global Publication
+DO  - 10.55248/gengpi.6.0125.0635
+UR  - http://dx.doi.org/10.55248/gengpi.6.0125.0635
+ER  - 
+
+TY  - CONF
+AU  - Tang, Yixuan
+AU  - Yang, Yi
+TI  - MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries
+JO  - First Annual Conference on Language Modeling (COLM 2024)
+PY  - 2024
+SP  - 4169â€“4184
+PB  - COLM (Conference on Language Modeling)
+DO  - 10.52202/087200-0171
+UR  - http://dx.doi.org/10.52202/087200-0171
+ER  - 
+
+TY  - CONF
+AU  - Zimmerman, Ilana
+AU  - Tredup, Jadin
+AU  - Selfridge, Ethan
+AU  - Bradley, Joseph
+TI  - Two-tiered Encoder-based Hallucination Detection for Retrieval-Augmented Generation in the Wild
+JO  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track
+PY  - 2024
+SP  - 8â€“22
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2024.emnlp-industry.2
+UR  - http://dx.doi.org/10.18653/v1/2024.emnlp-industry.2
+ER  - 
+
+TY  - JOUR
+AU  - Eker, Hasan
+AU  - Bayraktar, Cihan
+TI  - Automated Safety Precaution Generation in High-Risk Industries: A Parameter-Efficient Fine-Tuning Approach with Mistral-7B
+JO  - Applied Sciences
+PY  - 2026
+VL  - 16
+IS  - 12
+SP  - 5784
+PB  - MDPI AG
+DO  - 10.3390/app16125784
+UR  - http://dx.doi.org/10.3390/app16125784
+ER  - 
+
+TY  - CONF
+AU  - Blanco-Arroyo, Omar
+AU  - Calatayud, Carolina
+AU  - Crespo, Joan
+AU  - Melguizo, Celia
+TI  - Evaluation of Learning in Applied Economics: An Approach Based on the Use of ChatGPT
+JO  - 11th International Conference on Higher Education Advances (HEAd’25)
+PY  - 2025
+PB  - Editorial Universitat Politècnica de València (edUPV)
+DO  - 10.4995/head25.2025.19996
+UR  - http://dx.doi.org/10.4995/head25.2025.19996
+ER  - 
+
+TY  - JOUR
+AU  - Yang, Nuoya
+TI  - The Impact of GPT Models on Education: Enhancing Learning Outcomes and Addressing Challenges
+JO  - ITM Web of Conferences
+PY  - 2025
+VL  - 70
+SP  - 04007
+PB  - EDP Sciences
+DO  - 10.1051/itmconf/20257004007
+UR  - http://dx.doi.org/10.1051/itmconf/20257004007
+ER  - 
+
+TY  - CONF
+AU  - Hsiao, Chiao-Hsi
+AU  - Chiu, Chia-Hao
+TI  - A Comprehensive Analysis of ChatGPT-Assisted Learning: A Systematic Exploration from Learning Outcomes to Student Behavior Patterns
+JO  - 2025 5th International Conference on Artificial Intelligence and Education (ICAIE)
+PY  - 2025
+SP  - 423â€“428
+PB  - IEEE
+DO  - 10.1109/icaie64856.2025.11158580
+UR  - http://dx.doi.org/10.1109/icaie64856.2025.11158580
+ER  - 
+
+TY  - CONF
+AU  - Chaudhary, Srishti
+TI  - Now Streaming Sentiments: A Comparative Analysis of GPT and Gemini in Evaluation of OTT Streaming Show Reviews
+JO  - 2024 Conference on AI, Science, Engineering, and Technology (AIxSET)
+PY  - 2024
+SP  - 61â€“68
+PB  - IEEE
+DO  - 10.1109/aixset62544.2024.00014
+UR  - http://dx.doi.org/10.1109/aixset62544.2024.00014
+ER  - 
+
+TY  - CONF
+AU  - Mori, Junki
+AU  - Kakizaki, Kazuya
+AU  - Miyagawa, Taiki
+AU  - Sakuma, Jun
+TI  - Differentially Private Synthetic Text Generation for Retrieval-Augmented Generation (RAG)
+JO  - Findings of the Association for Computational Linguistics: ACL 2026
+PY  - 2026
+SP  - 1216â€“1235
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2026.findings-acl.62
+UR  - http://dx.doi.org/10.18653/v1/2026.findings-acl.62
+ER  - 
+
+TY  - JOUR
+AU  - Zhao, Wenda
+TI  - Ceramic art design generation and aesthetic quality evaluation based on multimodal large language models and diffusion probabilistic framework
+JO  - Scientific Reports
+PY  - 2026
+VL  - 16
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1038/s41598-026-55502-z
+UR  - http://dx.doi.org/10.1038/s41598-026-55502-z
+ER  - 
+
+TY  - JOUR
+AU  - Zhao, Qianli
+AU  - Zhang, Mei
+TI  - Elimination-based reasoning with LLM for multiple-choice educational question answering
+JO  - Journal of King Saud University Computer and Information Sciences
+PY  - 2025
+VL  - 37
+IS  - 7
+PB  - Springer Science and Business Media LLC
+DO  - 10.1007/s44443-025-00122-2
+UR  - http://dx.doi.org/10.1007/s44443-025-00122-2
+ER  - 
+
+TY  - CONF
+AU  - Zhang, Hongxiang
+AU  - Chen, Hao
+AU  - Chen, Muhao
+AU  - Zhang, Tianyi
+TI  - Active Layer-Contrastive Decoding Reduces Hallucination in Large Language Model Generation
+JO  - Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing
+PY  - 2025
+SP  - 3028â€“3046
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.emnlp-main.150
+UR  - http://dx.doi.org/10.18653/v1/2025.emnlp-main.150
+ER  - 
+
+TY  - CONF
+AU  - Lee, Jiae
+AU  - Yoon, Seunghyun
+AU  - Lim, Hyuk
+TI  - MP-RAG: Multi-Paraphrasing Enhanced Retrieval-Augmented Generation
+JO  - 2025 IEEE International Conference on Big Data (BigData)
+PY  - 2025
+SP  - 8272â€“8274
+PB  - IEEE
+DO  - 10.1109/bigdata66926.2025.11401424
+UR  - http://dx.doi.org/10.1109/bigdata66926.2025.11401424
+ER  - 
+
+TY  - CONF
+AU  - Buddiga, Pranitha
+TI  - Scaling Intelligent Systems with Multi- Channel Retrieval Augmented Generation (RAG): A robust Framework for Context Aware Knowledge Retrieval and Text Generation
+JO  - 2024 Global Conference on Communications and Information Technologies (GCCIT)
+PY  - 2024
+SP  - 1â€“10
+PB  - IEEE
+DO  - 10.1109/gccit63234.2024.10862867
+UR  - http://dx.doi.org/10.1109/gccit63234.2024.10862867
+ER  - 
+
+TY  - JOUR
+AU  - Li, Haiyun
+AU  - Zhang, Jixin
+AU  - Shen, Hua
+AU  - Cheng, Ke
+AU  - Huang, Xiaofeng
+TI  - KEFT: Knowledge-Enhanced Fine-Tuning for Large Language Models in Domain-Specific Question Answering
+JO  - Transactions of the Association for Computational Linguistics
+PY  - 2025
+VL  - 13
+SP  - 1056â€“1067
+PB  - MIT Press
+DO  - 10.1162/tacl.a.31
+UR  - http://dx.doi.org/10.1162/tacl.a.31
+ER  - 
+
+TY  - JOUR
+AU  - Ibrahim, Abbdulmumini
+AU  - Auwal, Abdullahi
+AU  - Abba, Jidda
+TI  - Comparative Evaluation of GPT-4o, Gemini, Llama, And Grok On Remote Sensing Imagery
+JO  - International Journal For Multidisciplinary Research
+PY  - 2025
+VL  - 7
+IS  - 6
+PB  - International Journal for Multidisciplinary Research (IJFMR)
+DO  - 10.36948/ijfmr.2025.v07i06.65292
+UR  - http://dx.doi.org/10.36948/ijfmr.2025.v07i06.65292
+ER  - 
+
+TY  - CONF
+AU  - Saha, Pronob
+AU  - Bhattacharjee, Souhardyo
+AU  - Nath, Anamika Rani
+TI  - HALT-RAG: Hallucination-Tolerant Retrieval-Augmented QA for Scientific Literature
+JO  - 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/peccii70991.2026.11661908
+UR  - http://dx.doi.org/10.1109/peccii70991.2026.11661908
+ER  - 
+
+TY  - JOUR
+AU  - Elizabeth Mitchell
+AU  - Xiuying Wang
+TI  - Scalable Retrieval-Augmented Generation for Technical Documents with Hallucination Risk Control
+JO  - International Journal of Computational and Biological Sciences
+PY  - 2025
+VL  - 2
+IS  - 02
+SP  - 241â€“251
+PB  - Lyndon & Francis Publishing Group
+DO  - 10.66238/ijcbs29
+UR  - http://dx.doi.org/10.66238/ijcbs29
+ER  - 
+
+TY  - CONF
+AU  - Creutz, Mathias
+TI  - Correcting Challenging Finnish Learner Texts With Claude, GPT-3.5 and GPT-4 Large Language Models
+JO  - Proceedings of the Ninth Workshop on Noisy and User-generated Text (W-NUT 2024)
+PY  - 2024
+SP  - 1â€“10
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2024.wnut-1.1
+UR  - http://dx.doi.org/10.18653/v1/2024.wnut-1.1
+ER  - 
+
+TY  - CONF
+AU  - Park, Eugene
+AU  - Wendel, Daniel
+AU  - Lin, Grace C.
+AU  - Alghowinem, Sharifa
+AU  - Breazeal, Cynthia
+TI  - Can Large Language Models Be Effective Tutors? Evaluating Pedagogical Behaviors and Student Learning Outcomes
+JO  - 2026 IEEE Frontiers in Education Conference (FIE)
+PY  - 2026
+SP  - 1â€“9
+PB  - IEEE
+DO  - 10.1109/fie68827.2026.11807323
+UR  - http://dx.doi.org/10.1109/fie68827.2026.11807323
+ER  - 
+
+TY  - JOUR
+AU  - Garcia-Ramirez, Yasmany
+TI  - CAN CHATGPT-GENERATED EXAMS USING BLOOM’S TAXONOMY EFFECTIVELY ASSESS COGNITIVE LEARNING 						OUTCOMES IN ROAD ENGINEERING EDUCATION?
+JO  - Proceedings on Engineering Sciences
+PY  - 2026
+VL  - 8
+IS  - 1
+SP  - 591–596
+PB  - Faculty of Engineering, University of Kragujevac
+DO  - 10.24874/pes08.01b.024
+UR  - http://dx.doi.org/10.24874/pes08.01b.024
+ER  - 
+
+TY  - CONF
+AU  - Ashinze, E. C.
+TI  - Naija-Petro AI: Adapting Large Language Models (LLMs) for Oil and Gas Applications Through Domain-Specific Fine-Tuning
+JO  - SPE Nigeria Annual International Conference and Exhibition
+PY  - 2026
+PB  - SPE
+DO  - 10.2118/234918-ms
+UR  - http://dx.doi.org/10.2118/234918-ms
+ER  - 
+
+TY  - CONF
+AU  - Khajavi, Khashayar
+AU  - Sadeghi, Shaghayegh
+AU  - Adhikari, Rise
+AU  - Tessier, Alexander
+TI  - CITECHECK: Retrieval-Grounded Detection of LLM Citation Hallucinations in Scientific Text
+JO  - Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026)
+PY  - 2026
+SP  - 779â€“795
+PB  - Association for Computational Linguistics
+DO  - 10.18653/2026.groundlm-1.58
+UR  - http://dx.doi.org/10.18653/2026.groundlm-1.58
+ER  - 
+
+TY  - CONF
+AU  - Syahputra, Dennis Rizky
+AU  - Lhaksmana, Kemas Muslim
+TI  - Student Acceptance of Large Language Models for Algorithm Learning: A Technology Acceptance Model Approach
+JO  - 2025 5th International Conference on Intelligent Cybernetics Technology &amp;amp; Applications (ICICyTA)
+PY  - 2025
+SP  - 828â€“833
+PB  - IEEE
+DO  - 10.1109/icicyta68677.2025.11362389
+UR  - http://dx.doi.org/10.1109/icicyta68677.2025.11362389
+ER  - 
+
+TY  - CONF
+AU  - Hasrul, Hasrul
+AU  - Malau, Hasbullah
+AU  - Rusdi, Rusdi
+AU  - Dewi, Mery
+TI  - Academic Ethics for Using the ChatGPT AI Platform in Learning in Higher Education
+JO  - Proceedings of the 4th International Conference on Humanities Education, Law, and Social Science
+PY  - 2024
+SP  - 506â€“514
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0013413700004654
+UR  - http://dx.doi.org/10.5220/0013413700004654
+ER  - 
+
+TY  - CONF
+AU  - Bagaria, Anshul
+AU  - Sundaram, Sowmya S
+AU  - Krishnan, Gokul S
+AU  - Ravindran, Balaraman
+TI  - Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based Automated Text Generation Evaluation
+JO  - Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing
+PY  - 2026
+SP  - 59341â€“59352
+PB  - Association for Computational Linguistics
+DO  - 10.18653/2026.emnlp-main.2612
+UR  - http://dx.doi.org/10.18653/2026.emnlp-main.2612
+ER  - 
+
+TY  - CONF
+AU  - Shen, Jianru
+TI  - Evidence Graph Consistency in Retrieval-Augmented Generation: A Model-Dependent Analysis of Hallucination Detection
+JO  - 2026 2nd International Conference on Advanced Machine Learning and Data Science (AMLDS)
+PY  - 2026
+SP  - 1â€“9
+PB  - IEEE
+DO  - 10.1109/amlds69611.2026.11723414
+UR  - http://dx.doi.org/10.1109/amlds69611.2026.11723414
+ER  - 
+
+TY  - JOUR
+AU  - Deng, Zehang
+AU  - Sun, Ruoxi
+AU  - Xue, Minhui
+AU  - Ma, Wanlun
+AU  - Wen, Sheng
+AU  - Nepal, Surya
+AU  - Xiang, Yang
+TI  - Hardening LLM Fine-Tuning: From Differentially Private Data Selection to Trustworthy Model Quantization
+JO  - IEEE Transactions on Information Forensics and Security
+PY  - 2025
+VL  - 20
+SP  - 7211â€“7226
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/tifs.2025.3581103
+UR  - http://dx.doi.org/10.1109/TIFS.2025.3581103
+ER  - 
+
+TY  - CONF
+AU  - Thakkar, Hiren
+AU  - Manimaran, A
+TI  - Comprehensive Examination of Instruction-Based Language Models: A Comparative Analysis of Mistral-7B and Llama-2-7B
+JO  - 2023 International Conference on Emerging Research in Computational Science (ICERCS)
+PY  - 2023
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icercs57948.2023.10434081
+UR  - http://dx.doi.org/10.1109/icercs57948.2023.10434081
+ER  - 
+
+TY  - CONF
+AU  - Cheng, Zhiyuan
+AU  - Lai, Longying
+AU  - Liu, Yue
+AU  - Cheng, Kai
+AU  - Qi, Xiaoxi
+TI  - Enhancing Financial Report Question-Answering: A Retrieval-Augmented Generation System with Reranking Analysis
+JO  - 2026 6th International Conference on Electrical, Computer and Energy Technologies (ICECET)
+PY  - 2026
+SP  - 1â€“7
+PB  - IEEE
+DO  - 10.1109/icecet65726.2026.11632928
+UR  - http://dx.doi.org/10.1109/ICECET65726.2026.11632928
+ER  - 
+
+TY  - JOUR
+AU  - Upadhyay, Rishabh
+AU  - Viviani, Marco
+TI  - Enhancing Health Information Retrieval with RAG by prioritizing topical relevance and factual accuracy
+JO  - Discover Computing
+PY  - 2025
+VL  - 28
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1007/s10791-025-09505-5
+UR  - http://dx.doi.org/10.1007/s10791-025-09505-5
+ER  - 
+
+TY  - JOUR
+AU  - Pratap, Samar
+AU  - Aranha, Alston Richard
+AU  - Kumar, Divyanshu
+AU  - Malhotra, Gautam
+AU  - Iyer, Anantharaman Palacode Narayana
+AU  - S.S., Shylaja
+TI  - The fine art of fine-tuning: A structured review of advanced LLM fine-tuning techniques
+JO  - Natural Language Processing Journal
+PY  - 2025
+VL  - 11
+SP  - 100144
+PB  - Elsevier BV
+DO  - 10.1016/j.nlp.2025.100144
+UR  - http://dx.doi.org/10.1016/j.nlp.2025.100144
+ER  - 
+
+TY  - CONF
+AU  - Li, Ming
+AU  - Zhong, Jike
+AU  - Li, Chenxin
+AU  - Li, Liuzhuozheng
+AU  - Lin, Nie
+AU  - Sugiyama, Masashi
+TI  - Vision-Language Model Fine-Tuning via Simple Parameter-Efficient Modification
+JO  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing
+PY  - 2024
+SP  - 14394â€“14410
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2024.emnlp-main.797
+UR  - http://dx.doi.org/10.18653/v1/2024.emnlp-main.797
+ER  - 
+
+TY  - CONF
+AU  - Nguyen, Thanh Thi
+AU  - Wilson, Campbell
+AU  - Dalins, Janis
+TI  - Fine-Tuning Llama 2 Large Language Models for Detecting Online Sexual Predatory Chats and Abusive Texts
+JO  - ESANN 2024 proceesdings
+PY  - 2024
+SP  - 613â€“618
+PB  - Ciaco - i6doc.com
+DO  - 10.14428/esann/2024.es2024-222
+UR  - http://dx.doi.org/10.14428/esann/2024.es2024-222
+ER  - 
+
+TY  - JOUR
+AU  - Chan, Sumie
+AU  - Lo, Noble
+AU  - Wong, Alan
+TI  - RETRACTED ARTICLE: Leveraging generative AI for enhancing university-level English writing: comparative insights on automated feedback and student engagement
+JO  - Cogent Education
+PY  - 2024
+VL  - 12
+IS  - 1
+PB  - Informa UK Limited
+DO  - 10.1080/2331186x.2024.2440182
+UR  - http://dx.doi.org/10.1080/2331186x.2024.2440182
+ER  - 
+
+TY  - JOUR
+AU  - Silva, Levy
+AU  - Barbosa, Luciano
+TI  - Improving dense retrieval models with LLM augmented data for dataset search
+JO  - Knowledge-Based Systems
+PY  - 2024
+VL  - 294
+SP  - 111740
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2024.111740
+UR  - http://dx.doi.org/10.1016/j.knosys.2024.111740
+ER  - 
+
+TY  - JOUR
+AU  - Sadick, Abdul-Manan
+AU  - Chinazzo, Giorgia
+TI  - What did the occupant say? Fine-tuning and evaluating a large language model for efficient analysis of multi-domain indoor environmental quality feedback
+JO  - Building and Environment
+PY  - 2025
+VL  - 274
+SP  - 112735
+PB  - Elsevier BV
+DO  - 10.1016/j.buildenv.2025.112735
+UR  - http://dx.doi.org/10.1016/j.buildenv.2025.112735
+ER  - 
+
+TY  - CONF
+AU  - Jiang, Zhengbao
+AU  - Anastasopoulos, Antonios
+AU  - Araki, Jun
+AU  - Ding, Haibo
+AU  - Neubig, Graham
+TI  - X-FACTR: Multilingual Factual Knowledge Retrieval from Pretrained Language Models
+JO  - Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)
+PY  - 2020
+SP  - 5943â€“5959
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2020.emnlp-main.479
+UR  - http://dx.doi.org/10.18653/v1/2020.emnlp-main.479
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Ke
+AU  - Deris, Farhana Diana
+TI  - AI feedback literacy in higher education: understanding, measuring, and predicting student feedback uptake
+JO  - Assessment &amp; Evaluation in Higher Education
+PY  - 2025
+VL  - 51
+IS  - 7
+SP  - 1262â€“1276
+PB  - Informa UK Limited
+DO  - 10.1080/02602938.2025.2587924
+UR  - http://dx.doi.org/10.1080/02602938.2025.2587924
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Jue
+TI  - Hallucination Reduction and Optimization for Large Language Model-Based Autonomous Driving
+JO  - Symmetry
+PY  - 2024
+VL  - 16
+IS  - 9
+SP  - 1196
+PB  - MDPI AG
+DO  - 10.3390/sym16091196
+UR  - http://dx.doi.org/10.3390/sym16091196
+ER  - 
+
+TY  - JOUR
+AU  - Rahaman, Md. Afzalur
+AU  - Mahmud, Hasan
+TI  - Automated Evaluation of Handwritten Answer Script Using Deep Learning Approach
+JO  - Transactions on Machine Learning and Artificial Intelligence
+PY  - 2022
+VL  - 10
+IS  - 4
+PB  - Scholar Publishing
+DO  - 10.14738/tmlai.104.12831
+UR  - http://dx.doi.org/10.14738/tmlai.104.12831
+ER  - 
+
+TY  - CONF
+AU  - Wang, Xiaohua
+AU  - Yan, Yuliang
+AU  - Huang, Longtao
+AU  - Zheng, Xiaoqing
+AU  - Huang, Xuanjing
+TI  - Hallucination Detection for Generative Large Language Models by Bayesian Sequential Estimation
+JO  - Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing
+PY  - 2023
+SP  - 15361â€“15371
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2023.emnlp-main.949
+UR  - http://dx.doi.org/10.18653/v1/2023.emnlp-main.949
+ER  - 
+
+TY  - GEN
+AU  - Miao, Ziyang
+AU  - Sun, Qiyu
+AU  - Wang, Jingyuan
+AU  - Gong, Yuchen
+AU  - Zheng, Yaowei
+AU  - Li, Shiqi
+AU  - Zhang, Richong
+TI  - Easy Dataset: A Unified and Extensible Framework for Synthesizing LLM Fine-Tuning Data from Unstructured Documents
+PY  - 2025
+PB  - arXiv
+DO  - 10.48550/ARXIV.2507.04009
+UR  - https://arxiv.org/abs/2507.04009
+ER  - 
+
+TY  - CONF
+AU  - Hammar, Kim
+AU  - Alpcan, Tansu
+AU  - Lupu, Emil
+AU  - Hammar, Kim
+TI  - Incident Response Planning Using a Lightweight Large Language Model with Reduced Hallucination
+JO  - Proceedings 2026 Network and Distributed System Security Symposium
+PY  - 2026
+PB  - Internet Society
+DO  - 10.14722/ndss.2026.240358
+UR  - http://dx.doi.org/10.14722/ndss.2026.240358
+ER  - 
+
+TY  - JOUR
+AU  - Abdelghafour, Mohamed Ali Mohamed
+AU  - Mabrouk, Mohammed
+AU  - Taha, Zaki
+TI  - Hallucination Mitigation Techniques in Large Language Models
+JO  - International Journal of Intelligent Computing and Information Sciences
+PY  - 2024
+VL  - 24
+IS  - 4
+SP  - 73â€“81
+PB  - Egyptian Knowledge Bank
+DO  - 10.21608/ijicis.2024.336135.1365
+UR  - http://dx.doi.org/10.21608/ijicis.2024.336135.1365
+ER  - 
+
+TY  - JOUR
+AU  - Tikhonova, Elena
+AU  - Raitskaya, Lilia
+TI  - ChatGPT: Where Is a Silver Lining? Exploring the realm of GPT and large language models
+JO  - Journal of Language and Education
+PY  - 2023
+VL  - 9
+IS  - 3
+SP  - 5â€“11
+PB  - National Research University, Higher School of Economics (HSE)
+DO  - 10.17323/jle.2023.18119
+UR  - http://dx.doi.org/10.17323/jle.2023.18119
+ER  - 
+
+TY  - JOUR
+AU  - Alan, Ahmet Yusuf
+AU  - Karaarslan, Enis
+AU  - Aydın, Ömer
+TI  - Improving LLM Reliability with RAG in Religious Question-Answering: MufassirQAS
+JO  - Turkish Journal of Engineering
+PY  - 2025
+VL  - 9
+IS  - 3
+SP  - 544–559
+PB  - Turkish Journal of Engineering
+DO  - 10.31127/tuje.1624773
+UR  - http://dx.doi.org/10.31127/tuje.1624773
+ER  - 
+
+TY  - JOUR
+AU  - Wongvorachan, Tarid
+AU  - Bulut, Okan
+AU  - Liu, Joyce Xinle
+AU  - Mazzullo, Elisabetta
+TI  - A Comparison of Bias Mitigation Techniques for Educational Classification Tasks Using Supervised Machine Learning
+JO  - Information
+PY  - 2024
+VL  - 15
+IS  - 6
+SP  - 326
+PB  - MDPI AG
+DO  - 10.3390/info15060326
+UR  - http://dx.doi.org/10.3390/info15060326
+ER  - 
+
+TY  - JOUR
+AU  - Potgieter, Isak
+TI  - Privacy concerns in educational data mining and learning analytics
+JO  - The International Review of Information Ethics
+PY  - 2020
+VL  - 28
+PB  - University of Alberta Libraries
+DO  - 10.29173/irie384
+UR  - http://dx.doi.org/10.29173/irie384
+ER  - 
+
+TY  - JOUR
+AU  - Gorgun, Guher
+AU  - Bulut, Okan
+TI  - Instruction‐Tuned Large‐Language Models for Quality Control in Automatic Item Generation: A Feasibility Study
+JO  - Educational Measurement: Issues and Practice
+PY  - 2024
+VL  - 44
+IS  - 1
+SP  - 96–107
+PB  - Wiley
+DO  - 10.1111/emip.12663
+UR  - http://dx.doi.org/10.1111/emip.12663
+ER  - 
+
+TY  - JOUR
+AU  - Summers, Anthony
+AU  - Lee, Joanne
+TI  - Generative AI and nursing education: Exploring faculty views on student assessment
+JO  - Journal of Professional Nursing
+PY  - 2025
+VL  - 60
+SP  - 168â€“172
+PB  - Elsevier BV
+DO  - 10.1016/j.profnurs.2025.08.003
+UR  - http://dx.doi.org/10.1016/j.profnurs.2025.08.003
+ER  - 
+
+TY  - CONF
+AU  - Ding, Junhua
+AU  - Nguyen, Huyen
+AU  - Chen, Haihua
+TI  - Evaluation of Question-Answering Based Text Summarization using LLM Invited Paper
+JO  - 2024 IEEE International Conference on Artificial Intelligence Testing (AITest)
+PY  - 2024
+SP  - 142â€“149
+PB  - IEEE
+DO  - 10.1109/aitest62860.2024.00025
+UR  - http://dx.doi.org/10.1109/aitest62860.2024.00025
+ER  - 
+
+TY  - JOUR
+AU  - Svarstad, Lone K.
+AU  - Risager, Karen
+TI  - A cycle model of intercultural learning: educating the global citizen
+JO  - Language, Culture and Curriculum
+PY  - 2023
+VL  - 37
+IS  - 2
+SP  - 155â€“170
+PB  - Informa UK Limited
+DO  - 10.1080/07908318.2023.2267611
+UR  - http://dx.doi.org/10.1080/07908318.2023.2267611
+ER  - 
+
+TY  - JOUR
+AU  - Yarlagadda, Krishna Chaitanya
+TI  - AI in Education: Personalized Learning and Intelligent Tutoring Systems
+JO  - European Journal of Computer Science and Information Technology
+PY  - 2025
+VL  - 13
+IS  - 32
+SP  - 15â€“27
+PB  - European Centre for Research Training and Development
+DO  - 10.37745/ejcsit.2013/vol13n321527
+UR  - http://dx.doi.org/10.37745/ejcsit.2013/vol13n321527
+ER  - 
+
+TY  - JOUR
+AU  - Pan, Yu
+TI  - Leveraging generative AI powered rubric-indexed feedback as a formative assessment strategy for enhancing medical English education
+JO  - Discover Computing
+PY  - 2025
+VL  - 28
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1007/s10791-025-09830-9
+UR  - http://dx.doi.org/10.1007/s10791-025-09830-9
+ER  - 
+
+TY  - JOUR
+AU  - Nakajima, Nozomu
+AU  - Fujimori, Takahito
+AU  - Furuya, Masayuki
+AU  - Kanie, Yuya
+AU  - Imai, Hirotatsu
+AU  - Kita, Kosuke
+AU  - Uemura, Keisuke
+AU  - Okada, Seiji
+TI  - A Comparison Between GPT-3.5, GPT-4, and GPT-4V: Can the Large Language Model (ChatGPT) Pass the Japanese Board of Orthopaedic Surgery Examination?
+JO  - Cureus
+PY  - 2024
+PB  - Springer Science and Business Media LLC
+DO  - 10.7759/cureus.56402
+UR  - http://dx.doi.org/10.7759/cureus.56402
+ER  - 
+
+TY  - CONF
+AU  - Healey, Elizabeth
+AU  - Kohane, Isaac
+TI  - LLM-CGM: A Benchmark for Large Language Model-Enabled Querying of Continuous Glucose Monitoring Data for Conversational Diabetes Management
+JO  - Biocomputing 2025
+PY  - 2024
+SP  - 82â€“93
+PB  - WORLD SCIENTIFIC
+DO  - 10.1142/9789819807024_0007
+UR  - http://dx.doi.org/10.1142/9789819807024_0007
+ER  - 
+
+TY  - JOUR
+AU  - Gu, Zhaodong
+AU  - He, Kejing
+TI  - Affective Prompt-Tuning-Based Language Model for Semantic-Based Emotional Text Generation
+JO  - International Journal on Semantic Web and Information Systems
+PY  - 2024
+VL  - 20
+IS  - 1
+SP  - 1â€“19
+PB  - IGI Global Scientific Publishing
+DO  - 10.4018/ijswis.339187
+UR  - http://dx.doi.org/10.4018/ijswis.339187
+ER  - 
+
+TY  - JOUR
+AU  - Mansurova, Aigerim
+AU  - Nugumanova, Aliya
+AU  - Makhambetova, Zhansaya
+TI  - DEVELOPMENT OF A QUESTION ANSWERING CHATBOT FOR BLOCKCHAIN DOMAIN
+JO  - Scientific Journal of Astana IT University
+PY  - 2023
+SP  - 27â€“40
+PB  - Astana IT University
+DO  - 10.37943/15xndz6667
+UR  - http://dx.doi.org/10.37943/15xndz6667
+ER  - 
+
+TY  - CONF
+AU  - Fu, Yuhan
+AU  - Xie, Ruobing
+AU  - Sun, Xingwu
+AU  - Kang, Zhanhui
+AU  - Li, Xirong
+TI  - Mitigating Hallucination in Multimodal Large Language Model via Hallucination-targeted Direct Preference Optimization
+JO  - Findings of the Association for Computational Linguistics: ACL 2025
+PY  - 2025
+SP  - 16563â€“16577
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-acl.850
+UR  - http://dx.doi.org/10.18653/v1/2025.findings-acl.850
+ER  - 
+
+TY  - CONF
+AU  - Kim, Minsoo
+AU  - Lee, Sihwa
+AU  - Sung, Wonyong
+AU  - Choi, Jungwook
+TI  - RA-LoRA: Rank-Adaptive Parameter-Efficient Fine-Tuning for Accurate 2-bit Quantized Large Language Models
+JO  - Findings of the Association for Computational Linguistics ACL 2024
+PY  - 2024
+SP  - 15773â€“15786
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2024.findings-acl.933
+UR  - http://dx.doi.org/10.18653/v1/2024.findings-acl.933
+ER  - 
+
+TY  - JOUR
+AU  - and Shah, Jyoti Kunal
+TI  - Ethical Considerations of LLM-Driven Quantum Code Generation for Optimization Tasks
+JO  - The American Journal of Engineering and Technology
+PY  - 2023
+VL  - 05
+IS  - 12
+SP  - 52â€“59
+PB  - The USA Journals
+DO  - 10.37547/tajet/volume05issue12-13
+UR  - http://dx.doi.org/10.37547/tajet/volume05issue12-13
+ER  - 
+
+TY  - CONF
+AU  - Gao, Chao
+AU  - Zhang, Sai Qian
+TI  - DLoRA: Distributed Parameter-Efficient Fine-Tuning Solution for Large Language Model
+JO  - Findings of the Association for Computational Linguistics: EMNLP 2024
+PY  - 2024
+SP  - 13703â€“13714
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2024.findings-emnlp.802
+UR  - http://dx.doi.org/10.18653/v1/2024.findings-emnlp.802
+ER  - 
+
+TY  - JOUR
+AU  - Mzwri, Kovan
+AU  - Turcsányi-Szabo, Márta
+TI  - Internet Wizard for Enhancing Open-Domain Question-Answering Chatbot Knowledge Base in Education
+JO  - Applied Sciences
+PY  - 2023
+VL  - 13
+IS  - 14
+SP  - 8114
+PB  - MDPI AG
+DO  - 10.3390/app13148114
+UR  - http://dx.doi.org/10.3390/app13148114
+ER  - 
+
+TY  - JOUR
+AU  - Pellas, Nikolaos
+TI  - Effects of Generative AI Feedback and Interactive Video Assessment on Student Learning Achievement in Philological Content Creation Courses
+JO  - Journal of Educational Computing Research
+PY  - 2025
+VL  - 64
+IS  - 1
+SP  - 16â€“58
+PB  - SAGE Publications
+DO  - 10.1177/07356331251372800
+UR  - http://dx.doi.org/10.1177/07356331251372800
+ER  - 
+
+TY  - CONF
+AU  - Fujitake, Masato
+TI  - LayoutLLM: Large Language Model Instruction Tuning for Visually Rich Document Understanding
+JO  - Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)
+PY  - 2024
+SP  - 10219â€“10224
+PB  - European Language Resources Association (ELRA) and ICCL
+DO  - 10.63317/428wjtmc3xvh
+UR  - http://dx.doi.org/10.63317/428wjtmc3xvh
+ER  - 
+
+TY  - JOUR
+AU  - Lindkvist, Annica
+AU  - Curbo, Sophie
+AU  - Hultgren, Catharina
+TI  - Choosing not to use generative AI in higher education: a mixed methods study of student reasoning, assessment design, and AI literacy
+JO  - Frontiers in Education
+PY  - 2026
+VL  - 11
+PB  - Frontiers Media SA
+DO  - 10.3389/feduc.2026.1813306
+UR  - http://dx.doi.org/10.3389/feduc.2026.1813306
+ER  - 
+
+TY  - JOUR
+AU  - Naayini, Prudhvi
+TI  - AI and the Future of Education: Advancing Personalized Learning and Intelligent Tutoring Systems
+JO  - Frontiers in Educational Innovation and Research
+PY  - 2025
+VL  - 1
+IS  - 1
+SP  - 29â€“39
+PB  - Institute of Central Computation and Knowledge Inc.
+DO  - 10.62762/feir.2025.332098
+UR  - http://dx.doi.org/10.62762/feir.2025.332098
+ER  - 
+
+TY  - CONF
+AU  - Wu, Yichao
+AU  - Xiang, Yafei
+AU  - Huo, Shuning
+AU  - Gong, Yulu
+AU  - Liang, Penghao
+TI  - LoRA-SP: streamlined partial parameter adaptation for resource efficient fine-tuning of large language models
+JO  - Third International Conference on Algorithms, Microchips, and Network Applications (AMNA 2024)
+PY  - 2024
+SP  - 55
+PB  - SPIE
+DO  - 10.1117/12.3032013
+UR  - http://dx.doi.org/10.1117/12.3032013
+ER  - 
+
+TY  - JOUR
+AU  - Johri, Era
+AU  - Dedhia, Nidhi
+AU  - Bohra, Kunal
+AU  - Chandak, Prem
+AU  - Adhikari, Hunain
+TI  - ASSESS - Automated Subjective Answer Evaluation Using Semantic Learning
+JO  - SSRN Electronic Journal
+PY  - 2021
+PB  - Elsevier BV
+DO  - 10.2139/ssrn.3861851
+UR  - http://dx.doi.org/10.2139/ssrn.3861851
+ER  - 
+
+TY  - JOUR
+AU  - -, Rajeshkumar Rajubhai Golani
+TI  - LLM Fine-Tuning vs Prompt Engineering for Consumer Products
+JO  - International Journal on Science and Technology
+PY  - 2025
+VL  - 16
+IS  - 2
+PB  - International Research Publication and Journals
+DO  - 10.71097/ijsat.v16.i2.3098
+UR  - http://dx.doi.org/10.71097/ijsat.v16.i2.3098
+ER  - 
+
+TY  - GEN
+AU  - Yue, Yuanhao
+AU  - Wang, Chengyu
+AU  - Huang, Jun
+AU  - Wang, Peng
+TI  - Building a Family of Data Augmentation Models for Low-cost LLM Fine-tuning on the Cloud
+PY  - 2024
+PB  - arXiv
+DO  - 10.48550/ARXIV.2412.04871
+UR  - https://arxiv.org/abs/2412.04871
+ER  - 
+
+TY  - JOUR
+AU  - Slijepcevic, Nedim
+AU  - Yaylali, Ali
+TI  - Leveraging “Khanmigo” Generative AI-Powered Tool for Personalized Tutoring to Learn Scientific Concepts
+JO  - Journal of Teaching and Learning
+PY  - 2025
+VL  - 19
+IS  - 4
+PB  - University of Windsor Leddy Library
+DO  - 10.22329/jtl.v19i4.10052
+UR  - http://dx.doi.org/10.22329/jtl.v19i4.10052
+ER  - 
+
+TY  - CONF
+AU  - Martinez-Romo, Juan
+AU  - Araujo, Lourdes
+AU  - Plaza, Laura
+AU  - López-Ostenero, Fernando
+TI  - Generative AI for Education: A Retrieval-Augmented System for Effective Feedback in Self-Assessment
+JO  - 2025 IEEE Global Engineering Education Conference (EDUCON)
+PY  - 2025
+SP  - 1–9
+PB  - IEEE
+DO  - 10.1109/educon62633.2025.11016446
+UR  - http://dx.doi.org/10.1109/educon62633.2025.11016446
+ER  - 
+
+TY  - JOUR
+AU  - Kim, Ae Ran
+AU  - Park, Hyeoun-Ae
+TI  - A Question Answering Chatbot for Gastric Cancer Patients After Curative Gastrectomy: Development and Evaluation of User Experience and Performance
+JO  - CIN: Computers, Informatics, Nursing
+PY  - 2024
+VL  - 42
+IS  - 11
+SP  - 829â€“839
+PB  - Ovid Technologies (Wolters Kluwer Health)
+DO  - 10.1097/cin.0000000000001153
+UR  - http://dx.doi.org/10.1097/cin.0000000000001153
+ER  - 
+
+TY  - JOUR
+AU  - Pouramini, Ahmad
+AU  - Faili, Hesham
+TI  - Matching tasks to objectives: Fine-tuning and prompt-tuning strategies for encoder-decoder pre-trained language models
+JO  - Applied Intelligence
+PY  - 2024
+VL  - 54
+IS  - 20
+SP  - 9783â€“9810
+PB  - Springer Science and Business Media LLC
+DO  - 10.1007/s10489-024-05660-2
+UR  - http://dx.doi.org/10.1007/s10489-024-05660-2
+ER  - 
+
+TY  - CONF
+AU  - Cosme, Diogo
+AU  - Galvão, António
+AU  - Brito E Abreu, Fernando
+TI  - A Systematic Literature Review on LLM-Based Information Retrieval: The Issue of Contents Classification
+JO  - Proceedings of the 16th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management
+PY  - 2024
+SP  - 135–146
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0013062300003838
+UR  - http://dx.doi.org/10.5220/0013062300003838
+ER  - 
+
+TY  - JOUR
+AU  - Kachare, Atul
+AU  - Kalla, Mukesh
+AU  - Gupta, Ashutosh
+TI  - Visual Question Generation Answering (VQG-VQA) using Machine Learning Models
+JO  - WSEAS TRANSACTIONS ON SYSTEMS
+PY  - 2023
+VL  - 22
+SP  - 663â€“670
+PB  - World Scientific and Engineering Academy and Society (WSEAS)
+DO  - 10.37394/23202.2023.22.67
+UR  - http://dx.doi.org/10.37394/23202.2023.22.67
+ER  - 
+
+TY  - CONF
+AU  - Choi, Wan Chong
+AU  - Choi, Iek Chong
+AU  - Chang, Chi In
+AU  - Lam, Lai Chu
+TI  - Comparison of Claude (Sonnet and Opus) and ChatGPT (GPT-4, GPT-4o, GPT-o1) in Analyzing Educational Image-Based Questions from Block-Based Programming Assessments
+JO  - 2025 13th International Conference on Information and Education Technology (ICIET)
+PY  - 2025
+SP  - 55â€“60
+PB  - IEEE
+DO  - 10.1109/iciet66371.2025.11046263
+UR  - http://dx.doi.org/10.1109/iciet66371.2025.11046263
+ER  - 
+
+TY  - JOUR
+AU  - Ritz, Catherine
+AU  - Sherf, Nicole
+TI  - Curriculum, instruction, and assessment: A snapshot of world language education in Massachusetts
+JO  - Foreign Language Annals
+PY  - 2023
+VL  - 56
+IS  - 1
+SP  - 29â€“52
+PB  - Wiley
+DO  - 10.1111/flan.12675
+UR  - http://dx.doi.org/10.1111/flan.12675
+ER  - 
+
+TY  - JOUR
+AU  - Hajar, Anas
+TI  - Navigating undergraduate students’ (dis)investments, language learning strategies, and future vision for learning Chinese in Kazakhstan
+JO  - Language, Culture and Curriculum
+PY  - 2025
+VL  - 39
+IS  - 1
+SP  - 61–80
+PB  - Informa UK Limited
+DO  - 10.1080/07908318.2025.2550692
+UR  - http://dx.doi.org/10.1080/07908318.2025.2550692
+ER  - 
+
+TY  - CONF
+AU  - Abedu, Samuel
+AU  - Menneron, Laurine
+AU  - Khatoonabadi, SayedHassan
+AU  - Shihab, Emad
+TI  - RepoChat: An LLM-Powered Chatbot for GitHub Repository Question-Answering
+JO  - 2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)
+PY  - 2025
+SP  - 255â€“259
+PB  - IEEE
+DO  - 10.1109/msr66628.2025.00045
+UR  - http://dx.doi.org/10.1109/msr66628.2025.00045
+ER  - 
+
+TY  - CONF
+AU  - Enguehard, Joseph
+AU  - Van Ermengem, Morgane
+AU  - Atkinson, Kate
+AU  - Cha, Sujeong
+AU  - Chowdhury, Arijit Ghosh
+AU  - Ramaswamy, Prashanth Kallur
+AU  - Roghair, Jeremy
+AU  - Marlowe, Hannah R
+AU  - Negreanu, Carina Suzana
+AU  - Boxall, Kitty
+AU  - Mincu, Diana
+TI  - LeMAJ (Legal LLM-as-a-Judge): Bridging Legal Reasoning and LLM Evaluation
+JO  - Proceedings of the Natural Legal Language Processing Workshop 2025
+PY  - 2025
+SP  - 318â€“337
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.nllp-1.23
+UR  - http://dx.doi.org/10.18653/v1/2025.nllp-1.23
+ER  - 
+
+TY  - JOUR
+AU  - Cassola-Bacallao, José
+AU  - Morales-Donaire, José
+AU  - Hernández-Montoya, Paula
+AU  - Keith-Norambuena, Brian
+TI  - Benchmarking LLM-as-a-Judge Models for 5W1H Extraction Evaluation
+JO  - Electronics
+PY  - 2026
+VL  - 15
+IS  - 3
+SP  - 659
+PB  - MDPI AG
+DO  - 10.3390/electronics15030659
+UR  - http://dx.doi.org/10.3390/electronics15030659
+ER  - 
+
+TY  - JOUR
+AU  - Tikka, Petri
+AU  - Karjalainen, Jaakko
+AU  - Alesani, Andrea
+AU  - Goriachev, Vladimir
+TI  - Large Language Model Hallucination Mitigation in Three Industrial Use Cases
+JO  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 25564â€“25576
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/access.2026.3659997
+UR  - http://dx.doi.org/10.1109/access.2026.3659997
+ER  - 
+
+TY  - JOUR
+AU  - Edwards, Christopher J.
+AU  - Cornelison, Bernadette
+AU  - Erstad, Brian L.
+TI  - Comparison of a generative large language model to pharmacy student performance on therapeutics examinations
+JO  - Currents in Pharmacy Teaching and Learning
+PY  - 2025
+VL  - 17
+IS  - 9
+SP  - 102394
+PB  - Elsevier BV
+DO  - 10.1016/j.cptl.2025.102394
+UR  - http://dx.doi.org/10.1016/j.cptl.2025.102394
+ER  - 
+
+TY  - CONF
+AU  - Taş, Selva
+AU  - El Huseyni, Mahmut
+AU  - Ezerceli, Özay
+AU  - Bayraktar, Reyhan
+AU  - Terzioğlu, Fatma Betül
+TI  - Turk-LettuceDetect: A Hallucination Detection Model for Turkish RAG Applications
+JO  - 2025 3rd International Conference on Foundation and Large Language Models (FLLM)
+PY  - 2025
+SP  - 677–684
+PB  - IEEE
+DO  - 10.1109/fllm67465.2025.11390913
+UR  - http://dx.doi.org/10.1109/fllm67465.2025.11390913
+ER  - 
+
+TY  - CONF
+AU  - Dabhi, Saumya
+AU  - Martinez, Joseph
+AU  - Poursardar, Faryaneh
+TI  - Evaluating the Effectiveness of Fine-Tuning Large Language Model for Domain-Specific Task
+JO  - 2024 IEEE International Conference on Information Reuse and Integration for Data Science (IRI)
+PY  - 2024
+SP  - 176â€“177
+PB  - IEEE
+DO  - 10.1109/iri62200.2024.00045
+UR  - http://dx.doi.org/10.1109/iri62200.2024.00045
+ER  - 
+
+TY  - JOUR
+AU  - Hu Tianxiang
+AU  - Zhang Pei
+AU  - Yang Baosong
+AU  - Xie Jun et al.
+TI  - Large Language Model for Multi-Domain Translation: Benchmarking and Domain CoT Fine-tuning
+JO  - Findings of the Association for Computational Linguistics: EMNLP 2024
+PY  - 2024
+DO  - 10.18653/v1/2024.findings-emnlp.328
+UR  - https://doi.org/10.18653/v1/2024.findings-emnlp.328
+ER  - 
+
+TY  - JOUR
+AU  - Kianinezhad, Neda
+TI  - The Significance of Teacher Empathy in Fostering Students’ Engagement in English Language Classes
+JO  - Journal of Research in Curriculum Instruction and Educational Technology
+PY  - 2023
+VL  - 9
+IS  - 2
+SP  - 77–106
+PB  - Egypts Presidential Specialized Council for Education and Scientific Research
+DO  - 10.21608/jrciet.2023.311221
+UR  - http://dx.doi.org/10.21608/jrciet.2023.311221
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Haixin
+TI  - Applicability of ChatGPT in Online Collaborative Learning: Evidence Based on Learning Outcomes
+JO  - Proceedings of the International Academic Conference on Education
+PY  - 2024
+VL  - 1
+IS  - 1
+SP  - 33â€“43
+PB  - Mokslines leidybos deimantas, MB
+DO  - 10.33422/iaceducation.v1i1.656
+UR  - http://dx.doi.org/10.33422/iaceducation.v1i1.656
+ER  - 
+
+TY  - JOUR
+AU  - S, Chandana
+AU  - K, Nayana
+TI  - Hallucination Detection and Mitigation in Large Language Models Using Lightweight Inference-Time Models
+JO  - International Journal of Research Publication and Reviews
+PY  - 2026
+VL  - 7
+IS  - 4
+SP  - 7933â€“7940
+PB  - Genesis Global Publication
+DO  - 10.55248/gengpi.07.0426.c1028
+UR  - http://dx.doi.org/10.55248/gengpi.07.0426.c1028
+ER  - 
+
+TY  - CONF
+AU  - Goel, Aman
+AU  - Schwartz, Daniel
+AU  - Qi, Yanjun
+TI  - Zero-knowledge LLM hallucination detection and mitigation through fine-grained cross-model consistency
+JO  - Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: Industry Track
+PY  - 2025
+SP  - 1982â€“1999
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.emnlp-industry.139
+UR  - http://dx.doi.org/10.18653/v1/2025.emnlp-industry.139
+ER  - 
+
+TY  - CONF
+AU  - Petrukha, Ivan
+AU  - Kurliak, Yana
+AU  - Stulova, Nataliia
+TI  - SwiftEval: Developing a Language-Specific Benchmark for LLM-generated Code Evaluation
+JO  - 2025 IEEE/ACM Second International Conference on AI Foundation Models and Software Engineering (Forge)
+PY  - 2025
+SP  - 73â€“77
+PB  - IEEE
+DO  - 10.1109/forge66646.2025.00015
+UR  - http://dx.doi.org/10.1109/forge66646.2025.00015
+ER  - 
+
+TY  - CONF
+AU  - Meisenbacher, Stephen
+AU  - Klymenko, Alexandra
+AU  - Matthes, Florian
+TI  - LLM-as-a-Judge for Privacy Evaluation? Exploring the Alignment of Human and LLM Perceptions of Privacy in Textual Data
+JO  - Proceedings of the 2025 Workshop on Human-Centered AI Privacy and Security
+PY  - 2025
+SP  - 126–138
+PB  - ACM
+DO  - 10.1145/3733816.3760760
+UR  - http://dx.doi.org/10.1145/3733816.3760760
+ER  - 
+
+TY  - CONF
+AU  - Zhu, He
+AU  - Zhao, Zheqi
+AU  - Lv, Jiayan
+TI  - Research on the Impact of ChatGPT and Other NLP Technologies Based on GPT Models on the Construction and Development of Intelligent Libraries in Higher Education
+JO  - Proceeding of the 2024 International Conference on Artificial Intelligence and Future Education
+PY  - 2024
+SP  - 119â€“125
+PB  - ACM
+DO  - 10.1145/3708394.3708416
+UR  - http://dx.doi.org/10.1145/3708394.3708416
+ER  - 
+
+TY  - CONF
+AU  - Nandi, Subhadip
+AU  - Agrawal, Neeraj
+TI  - Improving Few-Shot Cross-Domain Named Entity Recognition by Instruction Tuning a Word-Embedding based Retrieval Augmented Large Language Model
+JO  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track
+PY  - 2024
+SP  - 686â€“696
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2024.emnlp-industry.51
+UR  - http://dx.doi.org/10.18653/v1/2024.emnlp-industry.51
+ER  - 
+
+TY  - CONF
+AU  - Xu, Benfeng
+AU  - Zhao, Chunxu
+AU  - Jiang, Wenbin
+AU  - Zhu, PengFei
+AU  - Dai, Songtai
+AU  - Pang, Chao
+AU  - Sun, Zhuo
+AU  - Wang, Shuohuan
+AU  - Sun, Yu
+TI  - Retrieval-Augmented Domain Adaptation of Language Models
+JO  - Proceedings of the 8th Workshop on Representation Learning for NLP (RepL4NLP 2023)
+PY  - 2023
+SP  - 54â€“64
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2023.repl4nlp-1.5
+UR  - http://dx.doi.org/10.18653/v1/2023.repl4nlp-1.5
+ER  - 
+
+TY  - JOUR
+AU  - Vangalapat, Tharakesvulu
+AU  - Shaikh, Samreen Iftekhar
+TI  - Trustworthy Agentic AI: A Survey and Taxonomy of Secure Coordination and Hallucination Mitigation in Multi-Agent Large Language Model Systems
+JO  - International Journal of Innovative Science and Research Technology
+PY  - 2026
+SP  - 1660
+PB  - International Journal of Innovative Science and Research Technology
+DO  - 10.38124/ijisrt/26feb1090
+UR  - http://dx.doi.org/10.38124/ijisrt/26feb1090
+ER  - 
+
+TY  - JOUR
+AU  - Almaghfiroh, Violina
+AU  - Wang, Hui
+AU  - Purposari, Luthfiya Fathi
+TI  - Application of the Jigsaw Learning Model to Improve Student Learning Outcomes in Mathematics
+JO  - IJECA (International Journal of Education and Curriculum Application)
+PY  - 2024
+VL  - 7
+IS  - 1
+SP  - 51
+PB  - Universitas Muhammadiyah Mataram
+DO  - 10.31764/ijeca.v7i1.22499
+UR  - http://dx.doi.org/10.31764/ijeca.v7i1.22499
+ER  - 
+
+TY  - CONF
+AU  - Chen, Qunlin
+AU  - Zhou, Kunwu
+TI  - Large Language Model-Based Multimodal Learning Analytics and Intelligent Path Planning
+JO  - 2025 6th International Conference on Information Science and Education (ICISE-IE)
+PY  - 2025
+SP  - 415â€“419
+PB  - IEEE
+DO  - 10.1109/icise-ie68873.2025.11379719
+UR  - http://dx.doi.org/10.1109/icise-ie68873.2025.11379719
+ER  - 
+
+TY  - CONF
+AU  - Rodrigues, Bárbara
+AU  - Pinto, Rui
+AU  - Gonçalves, Gil
+TI  - EngiBot: An AI-Based Tutoring System for Personalized Learning in Engineering Education
+JO  - 2025 IEEE 12th International Conference on E-Learning in Industrial Electronics (ICELIE)
+PY  - 2025
+SP  - 1–6
+PB  - IEEE
+DO  - 10.1109/icelie64733.2025.11244778
+UR  - http://dx.doi.org/10.1109/icelie64733.2025.11244778
+ER  - 
+
+TY  - CONF
+AU  - Huang, Tianyuan
+AU  - Zhu, Zepeng
+AU  - Xing, Hangdi
+AU  - Shao, Zirui
+AU  - Yu, Zhi
+AU  - Yang, Chaoxiong
+AU  - He, Jiaxian
+AU  - Liu, Xiaozhong
+AU  - Bu, Jiajun
+TI  - BrailleLLM: Braille Instruction Tuning with Large Language Models for Braille Domain Tasks
+JO  - Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing
+PY  - 2025
+SP  - 28589â€“28600
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.emnlp-main.1454
+UR  - http://dx.doi.org/10.18653/v1/2025.emnlp-main.1454
+ER  - 
+
+TY  - CONF
+AU  - Li, Ruosen
+AU  - Luo, Ziming
+AU  - Du, Xinya
+TI  - FG-PRM: Fine-grained Hallucination Detection and Mitigation in Language Model Mathematical Reasoning
+JO  - Findings of the Association for Computational Linguistics: EMNLP 2025
+PY  - 2025
+SP  - 4247â€“4278
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-emnlp.228
+UR  - http://dx.doi.org/10.18653/v1/2025.findings-emnlp.228
+ER  - 
+
+TY  - CONF
+AU  - Boulesnane, Abdennour
+AU  - Souilah, Abdelhakim
+TI  - An Evolutionary Large Language Model for Hallucination Mitigation
+JO  - 2024 1st International Conference on Electrical, Computer, Telecommunication and Energy Technologies (ECTE-Tech)
+PY  - 2024
+SP  - 1â€“8
+PB  - IEEE
+DO  - 10.1109/ecte-tech62477.2024.10851107
+UR  - http://dx.doi.org/10.1109/ecte-tech62477.2024.10851107
+ER  - 
+
+TY  - JOUR
+AU  - Martín, Carlos A.
+AU  - Torres, Jesús M.
+AU  - Aguilar, Rosa M.
+AU  - Alayón, Silvia
+AU  - Bacallado, Manuel A.
+TI  - Agentic Knowledge Curation Versus Full-Context Retrieval: An Empirical Study of Retrieval Failure Topology in Long-Context LLM Systems
+JO  - Applied Sciences
+PY  - 2026
+VL  - 16
+IS  - 13
+SP  - 6793
+PB  - MDPI AG
+DO  - 10.3390/app16136793
+UR  - http://dx.doi.org/10.3390/app16136793
+ER  - 
+
+TY  - JOUR
+AU  - Carrillo, Juan-Carlos
+AU  - Martin-Navarro, Jose Luis
+AU  - Ma, Rongjun
+AU  - Such, Jose
+TI  - Personal Data Flows and Privacy Policy Traceability in Third-party LLM Apps in the GPT Ecosystem
+JO  - Proceedings on Privacy Enhancing Technologies
+PY  - 2026
+VL  - 2026
+IS  - 1
+SP  - 273â€“295
+PB  - Privacy Enhancing Technologies Symposium Advisory Board
+DO  - 10.56553/popets-2026-0015
+UR  - http://dx.doi.org/10.56553/popets-2026-0015
+ER  - 
+
+TY  - JOUR
+AU  - Canal, Miquel
+AU  - Abreu, José Ignacio
+AU  - Gutiérrez, Yoan
+TI  - SEMA at LLMs4OL 2025 Task C: Prompt-Decoupled Fine-Tuning on MatOnto with LLaMA
+JO  - Open Conference Proceedings
+PY  - 2025
+VL  - 6
+PB  - TIB Open Publishing
+DO  - 10.52825/ocp.v6i.2901
+UR  - http://dx.doi.org/10.52825/ocp.v6i.2901
+ER  - 
+
+TY  - JOUR
+AU  - Ünsal, Emre
+AU  - Karakuş, Ahmet Turan
+TI  - A Comparative Benchmark Study of Large Language Models on Turkish NLP Tasks: A Comparison of ChatGPT and DeepSeek
+JO  - International Journal of Innovative Engineering Applications
+PY  - 2025
+VL  - 9
+IS  - 2
+SP  - 184–192
+PB  - International Journal of Innovative Engineering Applications
+DO  - 10.46460/ijiea.1737325
+UR  - http://dx.doi.org/10.46460/ijiea.1737325
+ER  - 
+
+TY  - JOUR
+AU  - Leung, Jonathan
+AU  - Wang, Yongjie
+AU  - Shen, Zhiqi
+TI  - From entity-centric to goal-oriented graphs: Enhancing LLM knowledge retrieval in minecraft
+JO  - Knowledge-Based Systems
+PY  - 2026
+VL  - 341
+SP  - 115706
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2026.115706
+UR  - http://dx.doi.org/10.1016/j.knosys.2026.115706
+ER  - 
+
+TY  - CONF
+AU  - Chen, Liuqiao
+AU  - Huang, Yan
+AU  - Jiang, Zhenglin
+AU  - Chen, Ying
+TI  - Generative Feedback for Code Learning: A Study on LLM-Driven Formative Assessment
+JO  - Proceedings of the 2025 International Conference on AI-enabled Education
+PY  - 2025
+SP  - 253â€“259
+PB  - ACM
+DO  - 10.1145/3768421.3768464
+UR  - http://dx.doi.org/10.1145/3768421.3768464
+ER  - 
+
+TY  - JOUR
+AU  - Covington, Natalie V.
+AU  - Vruwink, Olivia
+TI  - ChatGPT in Undergraduate Education: Performance of GPT-3.5 and Identification of AI-Generated Text in Introductory Neuroscience
+JO  - International Journal of Artificial Intelligence in Education
+PY  - 2025
+VL  - 35
+IS  - 2
+SP  - 627â€“650
+PB  - Elsevier BV
+DO  - 10.1007/s40593-024-00427-9
+UR  - http://dx.doi.org/10.1007/s40593-024-00427-9
+ER  - 
+
+TY  - CONF
+AU  - Zou, Long
+TI  - ChatGPT in Improving College English Learning Outcomes: A Comparative Study of Traditional vs. AI-Assisted Coursework
+JO  - Proceedings of the 2025 2nd International Symposium on Artificial Intelligence for Education
+PY  - 2025
+SP  - 367â€“370
+PB  - ACM
+DO  - 10.1145/3775073.3775132
+UR  - http://dx.doi.org/10.1145/3775073.3775132
+ER  - 
+
+TY  - CONF
+AU  - Kolekar, Shivani Sanjay
+AU  - Kim, Kyungbaek
+TI  - Resource-Efficient Federated Fine-Tuning of LLMs for Downstream Tasks of Speech Recognition
+JO  - NOMS 2025-2025 IEEE Network Operations and Management Symposium
+PY  - 2025
+SP  - 1â€“5
+PB  - IEEE
+DO  - 10.1109/noms57970.2025.11073667
+UR  - http://dx.doi.org/10.1109/noms57970.2025.11073667
+ER  - 
+
+TY  - CONF
+AU  - Laki, László János
+AU  - Yang, Zijian Győző
+TI  - Improving Machine Translation Capabilities by Fine-Tuning Large Language Models and Prompt Engineering with Domain-Specific Data
+JO  - 2024 IEEE 3rd Conference on Information Technology and Data Science (CITDS)
+PY  - 2024
+SP  - 1–5
+PB  - IEEE
+DO  - 10.1109/citds62610.2024.10791375
+UR  - http://dx.doi.org/10.1109/citds62610.2024.10791375
+ER  - 
+
+TY  - CONF
+AU  - Nie, Haoyu
+TI  - Fine-Tuning Large Language Models for Solving Math Word Problems: A Case Study with LLaMA-3
+JO  - 2024 4th International Signal Processing, Communications and Engineering Management Conference (ISPCEM)
+PY  - 2024
+SP  - 100â€“104
+PB  - IEEE
+DO  - 10.1109/ispcem64498.2024.00024
+UR  - http://dx.doi.org/10.1109/ispcem64498.2024.00024
+ER  - 
+
+TY  - CONF
+AU  - Tommasel, Antonela
+AU  - Assent, Ira
+TI  - Semantic grounding of LLMs using knowledge graphs for query reformulation in medical information retrieval
+JO  - 2024 IEEE International Conference on Big Data (BigData)
+PY  - 2024
+SP  - 4048â€“4057
+PB  - IEEE
+DO  - 10.1109/bigdata62323.2024.10826117
+UR  - http://dx.doi.org/10.1109/bigdata62323.2024.10826117
+ER  - 
+
+TY  - CONF
+AU  - Rocca, Roberta
+AU  - de la Vega, Alejandro
+TI  - Evaluating the role of non-lexical markers in GPT-2’s language modeling behavior
+JO  - Proceedings of the 3rd Workshop on Evaluation and Comparison of NLP Systems
+PY  - 2022
+SP  - 96–102
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2022.eval4nlp-1.10
+UR  - http://dx.doi.org/10.18653/v1/2022.eval4nlp-1.10
+ER  - 
+
+TY  - JOUR
+AU  - Sangamnerkar, Bhavana
+AU  - Namdev, Swati
+TI  - Lightweight and Data-Efficient Fine-Tuning of Language Models for Bidirectional Text-to-SQL and SQL-to-Text Tasks: A Systematic Review
+JO  - Advanced International Journal for Research
+PY  - 2025
+VL  - 6
+IS  - 6
+PB  - Global Research Publication and Journals
+DO  - 10.63363/aijfr.2025.v06i06.2745
+UR  - http://dx.doi.org/10.63363/aijfr.2025.v06i06.2745
+ER  - 
+
+TY  - CONF
+AU  - Belanec, Robert
+AU  - Srba, Ivan
+AU  - Bielikova, Maria
+TI  - PEFT-Factory: Unified Parameter-Efficient Fine-Tuning of Autoregressive Large Language Models
+JO  - Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 3: System Demonstrations)
+PY  - 2026
+SP  - 188â€“202
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2026.eacl-demo.15
+UR  - http://dx.doi.org/10.18653/v1/2026.eacl-demo.15
+ER  - 
+
+TY  - JOUR
+AU  - Yadav, Sourabh
+AU  - Verma, Nishchal K.
+TI  - A Hybrid Framework for Hallucination Detection in Large Language Models
+JO  - IEEE Transactions on Artificial Intelligence
+PY  - 2026
+SP  - 1â€“13
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/tai.2026.3653354
+UR  - http://dx.doi.org/10.1109/tai.2026.3653354
+ER  - 
+
+TY  - CONF
+AU  - Pai, Aaditya
+TI  - PARSE: Provenance-Aware Retrieval Sanitization for Professional Domain LLM Agents
+JO  - Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026)
+PY  - 2026
+SP  - 185â€“194
+PB  - Association for Computational Linguistics
+DO  - 10.18653/2026.groundlm-1.15
+UR  - http://dx.doi.org/10.18653/2026.groundlm-1.15
+ER  - 
+
+TY  - CONF
+AU  - Nizar, Faheem
+AU  - Lumer, Elias
+AU  - Gulati, Anmol
+AU  - Basavaraju, Pradeep
+AU  - Subbiah, Vamse
+TI  - Agent-as-a-Graph: Knowledge Graph-Based Tool and Agent Retrieval for LLM Multi-Agent Systems
+JO  - Proceedings of the 18th International Conference on Agents and Artificial Intelligence
+PY  - 2026
+SP  - 1975â€“1984
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0014473600004052
+UR  - http://dx.doi.org/10.5220/0014473600004052
+ER  - 
+
+TY  - JOUR
+AU  - Dharaskar, Dr. Bhagyashree
+TI  - An Intelligent Multi-Agent RAG System for Attributed Question Answering
+JO  - International Journal for Research in Applied Science and Engineering Technology
+PY  - 2026
+VL  - 14
+IS  - 4
+SP  - 6396â€“6400
+PB  - International Journal for Research in Applied Science and Engineering Technology
+DO  - 10.22214/ijraset.2026.80663
+UR  - http://dx.doi.org/10.22214/ijraset.2026.80663
+ER  - 
+
+TY  - CONF
+AU  - Zisad, Sharif Noor
+AU  - Hasan, Ragib
+TI  - ComplianceGPT: LLM-driven Context-Aware Agent for Automated Medical Data Privacy Compliance
+JO  - ICC 2026 - IEEE International Conference on Communications
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icc59461.2026.11588232
+UR  - http://dx.doi.org/10.1109/icc59461.2026.11588232
+ER  - 
+
+TY  - CONF
+AU  - Guo, Huiru
+TI  - Research on Curriculum Optimization Based on a Vocational Education Large Model: Multidimensional Reconstruction and Practical Path
+JO  - 2025 International Conference on Distance Education and Learning (ICDEL)
+PY  - 2025
+SP  - 254â€“258
+PB  - IEEE
+DO  - 10.1109/icdel65868.2025.11193425
+UR  - http://dx.doi.org/10.1109/icdel65868.2025.11193425
+ER  - 
+
+TY  - CONF
+AU  - Singh, Simardeep
+TI  - From Teacher to Student: Tracking Memorization Through Model Distillation
+JO  - Proceedings of the First Workshop on Large Language Model Memorization (L2M2)
+PY  - 2025
+SP  - 78â€“82
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.l2m2-1.6
+UR  - http://dx.doi.org/10.18653/v1/2025.l2m2-1.6
+ER  - 
+
+TY  - CONF
+AU  - Feng, Qi
+AU  - Liu, Yihong
+AU  - Schuetze, Hinrich
+TI  - Your Pretrained Model Tells the Difficulty Itself: A Self-Adaptive Curriculum Learning Paradigm for Natural Language Understanding
+JO  - Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop)
+PY  - 2025
+SP  - 222â€“239
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.acl-srw.15
+UR  - http://dx.doi.org/10.18653/v1/2025.acl-srw.15
+ER  - 
+
+TY  - JOUR
+AU  - Kaplunovich, Alex
+TI  - LangGraph-Orchestrated LLM Agents for Scalable Movie Knowledge Graphs and Question Answering
+JO  - International Conference on AI Research
+PY  - 2025
+VL  - 5
+IS  - 1
+SP  - 181â€“191
+PB  - Academic Conferences and Publishing International Ltd
+DO  - 10.34190/icair.5.1.4142
+UR  - http://dx.doi.org/10.34190/icair.5.1.4142
+ER  - 
+
+TY  - CONF
+AU  - Holland, Anna
+AU  - Ciachir, Constantin
+TI  - AN EXPLORATORY STUDY OF STUDENT PERSPECTIVES ON THE USE OF GENERATIVE AI FOR SUMMATIVE ASSESSMENT GRADING AND FEEDBACK IN HIGHER EDUCATION
+JO  - EDULEARN25 Proceedings
+PY  - 2025
+VL  - 1
+SP  - 8415â€“8421
+PB  - IATED
+DO  - 10.21125/edulearn.2025.2183
+UR  - http://dx.doi.org/10.21125/edulearn.2025.2183
+ER  - 
+
+TY  - CONF
+AU  - Zamora-Hernández, Israel
+AU  - Rodriguez-Paz, Miguel X.
+AU  - González-Mendivil, Jorge A.
+TI  - Flexible Learning Pathways with AI-Powered Personalized Tutoring: Design and Implementation of an Innovative Educational Model
+JO  - 2025 International Conference on Education Technology and Computers (ICETC)
+PY  - 2025
+SP  - 298–302
+PB  - IEEE
+DO  - 10.1109/icetc66579.2025.11387344
+UR  - http://dx.doi.org/10.1109/icetc66579.2025.11387344
+ER  - 
+
+TY  - CONF
+AU  - Wang, Zezhou
+AU  - Du, Yaxin
+AU  - Ma, Xingjun
+AU  - Jiang, Yu-Gang
+AU  - Qian, Zhuzhong
+AU  - Chen, Siheng
+TI  - Optimizing Cross-Client Domain Coverage for Federated Instruction Tuning of Large Language Models
+JO  - Findings of the Association for Computational Linguistics: EMNLP 2025
+PY  - 2025
+SP  - 991â€“1011
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-emnlp.52
+UR  - http://dx.doi.org/10.18653/v1/2025.findings-emnlp.52
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Yihan
+TI  - Research on Hallucination Mitigation in Large Language Models
+JO  - Exploring Science Academic Conference Series
+PY  - 2025
+VL  - 9
+SP  - 86â€“91
+PB  - Zeus Press
+DO  - 10.70267/ic-aimees.202511
+UR  - http://dx.doi.org/10.70267/ic-aimees.202511
+ER  - 
+
+TY  - JOUR
+AU  - Sutriawan
+AU  - Sasoko, Wasis Haryo
+AU  - Alamin, Zumhur
+AU  - Ritzkal
+TI  - Benchmarking Text Embedding Models for Multi-Dataset Semantic Textual Similarity: A Machine Learning-Based Evaluation Framework
+JO  - Acadlore Transactions on AI and Machine Learning
+PY  - 2025
+VL  - 4
+IS  - 2
+SP  - 82â€“96
+PB  - Acadlore Publishing Services Limited
+DO  - 10.56578/ataiml040202
+UR  - http://dx.doi.org/10.56578/ataiml040202
+ER  - 
+
+TY  - JOUR
+AU  - Yan, Jianhao
+AU  - Luo, Yun
+AU  - Zhang, Yue
+TI  - RefuteBench 2.0 – Agentic Benchmark for Dynamic Evaluation of LLM Responses to Refutation Instruction
+JO  - IEEE Transactions on Audio, Speech and Language Processing
+PY  - 2025
+VL  - 33
+SP  - 4760–4770
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/taslpro.2025.3626926
+UR  - http://dx.doi.org/10.1109/taslpro.2025.3626926
+ER  - 
+
+TY  - CONF
+AU  - Hanif, Tio Haidar
+AU  - Kusumo, Dana Susilo
+AU  - Selviandro, Nungki
+TI  - Comparison of Process Efficiency Between GPT and Claude for Backend API Code Generation Using GitHub Copilot Agent Mode
+JO  - 2025 International Conference on Artificial Intelligence, Blockchain, Cloud Computing, and Data Analytics (ICoABCD)
+PY  - 2025
+SP  - 1â€“7
+PB  - IEEE
+DO  - 10.1109/icoabcd67551.2025.11470978
+UR  - http://dx.doi.org/10.1109/icoabcd67551.2025.11470978
+ER  - 
+
+TY  - CONF
+AU  - Williamson, Ashley
+AU  - Murray, John
+TI  - SO WE’RE EMBRACING LLMS? NOW WHAT?: A STUDY ON ENHANCING FEEDBACK AND ASSESSMENT IN HIGHER EDUCATION THROUGH GENERATIVE AI
+JO  - EDULEARN24 Proceedings
+PY  - 2024
+VL  - 1
+SP  - 2486–2494
+PB  - IATED
+DO  - 10.21125/edulearn.2024.0683
+UR  - http://dx.doi.org/10.21125/edulearn.2024.0683
+ER  - 
+
+TY  - JOUR
+AU  - Vangalapat, Tharakesavulu
+TI  - Fine-Tuning Large Language Models with Domain-Specific Data: A Comprehensive Analysis of Parameter-Efficient Methods and Performance Optimization
+JO  - International Journal of Science and Research (IJSR)
+PY  - 2024
+SP  - 1917â€“1927
+PB  - International Journal of Science and Research
+DO  - 10.21275/sr24228092614
+UR  - http://dx.doi.org/10.21275/sr24228092614
+ER  - 
+
+TY  - CONF
+AU  - Zhang, Shenglin
+AU  - Zhu, Pengtian
+AU  - Ma, Minghua
+AU  - Wang, Jiagang
+AU  - Sun, Yongqian
+AU  - Li, Dongwen
+AU  - Wang, Jingyu
+AU  - Guo, Qianying
+AU  - Hua, Xiaolei
+AU  - Zhu, Lin
+AU  - Pei, Dan
+TI  - Enhanced Fine-Tuning of Lightweight Domain-Specific Q&amp;A Model Based on Large Language Models
+JO  - 2024 IEEE 35th International Symposium on Software Reliability Engineering Workshops (ISSREW)
+PY  - 2024
+SP  - 61â€“66
+PB  - IEEE
+DO  - 10.1109/issrew63542.2024.00048
+UR  - http://dx.doi.org/10.1109/issrew63542.2024.00048
+ER  - 
+
+TY  - CONF
+AU  - Aghakhani, Sina
+AU  - Hu, Guiping
+TI  - Llama-Time: Fine-Tuning a Large Language Model for Advanced Time Series Prediction
+JO  - 2024 IEEE International Conference on Service Operations and Logistics, and Informatics (SOLI)
+PY  - 2024
+SP  - 1â€“7
+PB  - IEEE
+DO  - 10.1109/soli63266.2024.10956097
+UR  - http://dx.doi.org/10.1109/soli63266.2024.10956097
+ER  - 
+
+TY  - JOUR
+AU  - SAYIN, Ayfer
+AU  - GIERL, Mark J.
+TI  - Automatic item generation for online measurement and evaluation: Turkish literature items
+JO  - International Journal of Assessment Tools in Education
+PY  - 2023
+VL  - 10
+IS  - 2
+SP  - 218â€“231
+PB  - International Journal of Assessment Tools in Education
+DO  - 10.21449/ijate.1249297
+UR  - http://dx.doi.org/10.21449/ijate.1249297
+ER  - 
+
+TY  - JOUR
+AU  - Gaftandzhieva, Silvia
+AU  - Doneva, Rositsa
+AU  - Zhekova, Mariya
+AU  - Pashev, George
+TI  - Towards Automated Evaluation of the Quality of Educational Services in HEIs
+JO  - International Journal of Advanced Computer Science and Applications
+PY  - 2023
+VL  - 14
+IS  - 8
+PB  - The Science and Information Organization
+DO  - 10.14569/ijacsa.2023.0140818
+UR  - http://dx.doi.org/10.14569/ijacsa.2023.0140818
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Fuyang
+TI  - Retrieval-Augmented Generation for Student-Affairs Policy Question Answering: An Empirical Evaluation of Small Open-Weight Language Models at a Chinese Regional University
+JO  - International Journal of Research and Innovation in Social Science
+PY  - 2026
+VL  - 10
+IS  - 12
+SP  - 2399â€“2412
+PB  - RSIS International
+DO  - 10.47772/ijriss.2026.101200166
+UR  - http://dx.doi.org/10.47772/ijriss.2026.101200166
+ER  - 
+
+TY  - JOUR
+AU  - Hua, Linxin
+AU  - Xu, Jia
+AU  - Guo, Lirui
+AU  - Zheng, Nan
+AU  - Shen, Qingtan
+AU  - Tan, Dilang
+AU  - Lu, Ye
+TI  - Curriculum-aligned analysis of assessment feedback: a retrieval-augmented large language model approach for revealing fine-grained student error patterns in higher education
+JO  - International Journal of Educational Technology in Higher Education
+PY  - 2026
+VL  - 23
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1186/s41239-026-00640-7
+UR  - http://dx.doi.org/10.1186/s41239-026-00640-7
+ER  - 
+
+TY  - CONF
+AU  - Liyakat, Tasvvur
+AU  - M S, Guru Prasad
+AU  - Jahan, Afsar
+AU  - Kumar, Utsav
+TI  - An Empirical Evaluation of Hallucination in Large Language Models: A Comparative Study of GPT, Claude, and Gemini
+JO  - 2026 2nd International Conference on Information, Implementation and Innovation in Technology (I2ITCON)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/i2itcon69735.2026.11747668
+UR  - http://dx.doi.org/10.1109/i2itcon69735.2026.11747668
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Jia
+AU  - Tang, Jianhao
+TI  - Graph retrieval-augmented generation for legal academic viewpoint question answering: knowledge-graph retrieval, evaluation, and hallucination analysis
+JO  - Frontiers in Artificial Intelligence
+PY  - 2026
+VL  - 9
+PB  - Frontiers Media SA
+DO  - 10.3389/frai.2026.1922684
+UR  - http://dx.doi.org/10.3389/frai.2026.1922684
+ER  - 
+
+TY  - JOUR
+AU  - Bano, Rahisa
+AU  - Amandeep, Amandeep
+TI  - Intent-Aware Adaptive Trust Retrieval-Augmented Generation (IAT-RAG): A Framework for Trustworthy Document Question Answering Using Open-Source Large Language Models
+JO  - International Journal of Creative and Open Research in Engineering and Management
+PY  - 2026
+VL  - 02
+IS  - 07
+SP  - 1â€“9
+PB  - Edtech Publishers (OPC) Private Limited
+DO  - 10.55041/ijcope.v2i7.255
+UR  - http://dx.doi.org/10.55041/ijcope.v2i7.255
+ER  - 
+
+TY  - CONF
+AU  - Nurhaibah, Raysa Hasna
+AU  - Asniar
+AU  - Kotjoprayudi, Raswyshnoe Boing
+AU  - Fahrudin, Tora
+TI  - Personalized Accounting Learning Using LLMs: A Case Study of GPT-4o and Gemini 3 Flash in Vocational Education
+JO  - 2026 4th International Conference on Software Engineering and Information Technology (ICoSEIT)
+PY  - 2026
+SP  - 316â€“321
+PB  - IEEE
+DO  - 10.1109/icoseit71717.2026.11789883
+UR  - http://dx.doi.org/10.1109/icoseit71717.2026.11789883
+ER  - 
+
+TY  - CONF
+AU  - Agawin, Maricris P.
+AU  - Gonzales, Kimry Danielle S.
+TI  - ChatGPT Use as Mediator between Teaching Strategies and Students’ Learning Outcomes Attainment in Philippine General Education Courses
+JO  - 2025 2nd International Conference on Artificial Intelligence and Teacher Education (ICAITE)
+PY  - 2025
+SP  - 282–285
+PB  - IEEE
+DO  - 10.1109/icaite68636.2025.11442315
+UR  - http://dx.doi.org/10.1109/icaite68636.2025.11442315
+ER  - 
+
+TY  - JOUR
+AU  - MS, Sidharth
+TI  - A Comprehensive Evaluation of a Retrieval-Augmented Generation (RAG) Pipeline for Document Question Answering Using FAISS and Llama3
+JO  - International Journal for Research in Applied Science and Engineering Technology
+PY  - 2025
+VL  - 13
+IS  - 11
+SP  - 3056â€“3059
+PB  - International Journal for Research in Applied Science and Engineering Technology
+DO  - 10.22214/ijraset.2025.75775
+UR  - http://dx.doi.org/10.22214/ijraset.2025.75775
+ER  - 
+
+TY  - JOUR
+AU  - Yang, Xiaojie
+TI  - Retrieval-Augmented Generation for Hallucination Mitigation in Large Language Models: Basic RAG, Self-RAG, and Corrective RAG
+JO  - ITM Web of Conferences
+PY  - 2026
+VL  - 93
+SP  - 01009
+PB  - EDP Sciences
+DO  - 10.1051/itmconf/20269301009
+UR  - http://dx.doi.org/10.1051/itmconf/20269301009
+ER  - 
+
+TY  - CONF
+AU  - Dhole, Kaustubh
+AU  - Agichtein, Eugene
+TI  - RubricRAG: Towards Interpretable and Reliable LLM Evaluation via Domain Knowledge Retrieval for Rubric Generation
+JO  - Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval
+PY  - 2026
+SP  - 3681â€“3687
+PB  - ACM
+DO  - 10.1145/3805712.3809940
+UR  - http://dx.doi.org/10.1145/3805712.3809940
+ER  - 
+
+TY  - CONF
+AU  - G, Tarunya
+AU  - P, Swarnalatha
+TI  - CRAG-VQA: Context Aware Retrieval-Augmented Generation for Hallucination-Resistant Knowledge based Visual Question Answering
+JO  - 2026 Fourth International Conference on Secure Cyber Computing and Communications (ICSCCC)
+PY  - 2026
+SP  - 739â€“744
+PB  - IEEE
+DO  - 10.1109/icsccc69031.2026.11600251
+UR  - http://dx.doi.org/10.1109/icsccc69031.2026.11600251
+ER  - 
+
+TY  - JOUR
+AU  - Gadepalli, Dheeraj
+TI  - Evaluating Hybrid Retrieval-Augmented Generation for Faithful Higher-Education Question Answering: The CEREBRO System
+JO  - International Journal of Research and Analytical Reviews
+PY  - 2026
+VL  - 13
+IS  - 3
+PB  - IJ Research Organization
+DO  - 10.56975/ijrar.v13i3.340778
+UR  - http://dx.doi.org/10.56975/ijrar.v13i3.340778
+ER  - 
+
+TY  - JOUR
+AU  - K, Prem Kumar
+AU  - B, Geethika
+AU  - C, Mythri
+AU  - B, Varshith
+AU  - K, Vaishnavi
+TI  - Rag Based Chatbot for PDF Question Answering: An Intelligent Document Interaction System Using Retrieval-Augmented Generation
+JO  - International Journal of Emerging Trends in Computer Science and Information Technology
+PY  - 2026
+VL  - 7
+IS  - 2
+SP  - 246â€“253
+PB  - ScienceTech Xplore
+DO  - 10.63282/3050-9246.ijetcsit-v7i2p131
+UR  - http://dx.doi.org/10.63282/3050-9246.ijetcsit-v7i2p131
+ER  - 
+
+TY  - JOUR
+AU  - Saikrishna, L.
+AU  - Narayana, S. Sreman
+AU  - Sriyan, P. Cheenu
+TI  - Leveraging LLAMA for Financial Chatbots: Domain-Specific Fine-Tuning and Performance Evaluation
+JO  - AVE Trends in Intelligent Management Letters
+PY  - 2025
+VL  - 1
+IS  - 1
+SP  - 49â€“58
+PB  - AVE Trends Publishing Company
+DO  - 10.64091/atiml.2025.000100
+UR  - http://dx.doi.org/10.64091/atiml.2025.000100
+ER  - 
+
+TY  - JOUR
+AU  - Li, Zan
+AU  - Ren, Yuheng
+AU  - Lu, Fan
+TI  - A cognition-aware large language model framework for student cognitive profiling and personalized learning feedback in higher education and online learning
+JO  - PLOS One
+PY  - 2026
+VL  - 21
+IS  - 12
+SP  - e0354648
+PB  - Public Library of Science (PLoS)
+DO  - 10.1371/journal.pone.0354648
+UR  - http://dx.doi.org/10.1371/journal.pone.0354648
+ER  - 
+
+TY  - JOUR
+AU  - Tawar, Sophia N.
+AU  - Peing, Liam K.
+AU  - Bellow, Amani
+TI  - Parameter-Efficient Contextual Calibration for Hallucination Mitigation in Domain-Specific Large Language Model Retrieval-Augmented Generation
+JO  - International Journal of Applied Engineering and Intelligent Computing
+PY  - 2026
+VL  - 1
+IS  - 1
+SP  - 14â€“16
+PB  - Modern Science and Intelligent System (MSIS)
+DO  - 10.66917/ijaeic.a000015
+UR  - http://dx.doi.org/10.66917/ijaeic.a000015
+ER  - 
+
+TY  - JOUR
+AU  - Shinde, Shruti
+AU  - Bhat, Sneha
+AU  - Patil, Shridhar
+AU  - Umale, Prachi
+AU  - Owhal, Reshma
+TI  - Retrieval-Augmented Generation for Question Answering: Architecture, Evaluation, and Future Directions
+JO  - International Journal of All Research Education &amp; Scientific Methods
+PY  - 2026
+VL  - 14
+IS  - 04
+SP  - 2903â€“2910
+PB  - International Journal of All Research Education and Scientific Methods (IJARESM) Publication
+DO  - 10.56025/ijaresm.2026.140426414
+UR  - http://dx.doi.org/10.56025/ijaresm.2026.140426414
+ER  - 
+
+TY  - JOUR
+AU  - Bashir, BUHARI
+AU  - Abdullahi Audu, SALIHU
+AU  - Asmau Abdullahi, RABIU
+AU  - Muhammad, JIBRIL
+AU  - Umar Faruk, USMAN
+TI  - Comparative Evaluation of Embedding Models for Retrieval-Augmented Generation in Biomedical Question Answering
+JO  - International Journal of Artificial Intelligence and Cognitive Psychology
+PY  - 2026
+VL  - 2
+IS  - 1
+SP  - 79
+PB  - Artificial Intelligence Journals and Books
+DO  - 10.66419/ijaicp.5996
+UR  - http://dx.doi.org/10.66419/ijaicp.5996
+ER  - 
+
+TY  - JOUR
+AU  - Aggarwal, Shaurya
+AU  - Lohar, Ishani
+AU  - Kumar, Gireesh
+AU  - Sharma, Richa
+TI  - Reward-driven hallucination control in retrieval-augmented generation via bandit learning
+JO  - EPJ Web of Conferences
+PY  - 2026
+VL  - 391
+SP  - 01004
+PB  - EDP Sciences
+DO  - 10.1051/epjconf/202639101004
+UR  - http://dx.doi.org/10.1051/epjconf/202639101004
+ER  - 
+
+TY  - CONF
+AU  - Pallewela, S. M.
+TI  - Dual-source retrieval-augmented generation (RAG) for real-time classroom support: question answering, lecture summarisation, and outcome-aligned assessment
+JO  - Eighth International Conference on Information Technology and Computer Communications (ITCC 2026)
+PY  - 2026
+SP  - 12
+PB  - SPIE
+DO  - 10.1117/12.3136324
+UR  - http://dx.doi.org/10.1117/12.3136324
+ER  - 
+
+TY  - CONF
+AU  - Harun, Ahmad Nizar
+AU  - Azmi, Muhammad Afiq
+AU  - Ahmad Soobni, Mohd Suhairi
+TI  - Comparative Evaluation of Large Language Models for Sentiment Analysis: Performance Evaluation of ChatGPT, Gemini, Claude, DeepSeek, Qwen and Llama
+JO  - 2026 6th International Conference on Smart Sensors and Applications (ICSSA)
+PY  - 2026
+SP  - 31â€“36
+PB  - IEEE
+DO  - 10.1109/icssa70263.2026.11765711
+UR  - http://dx.doi.org/10.1109/icssa70263.2026.11765711
+ER  - 
+
+TY  - JOUR
+AU  - and Huu, Dat Tao
+TI  - A Student Dropout Risk Prediction Model Based on Supervised Learning Techniques and Large Language Models (LLMs)
+JO  - International Journal of Human Research and Social Science Studies
+PY  - 2025
+VL  - 02
+IS  - 04
+PB  - International Journal of Clinical Science and Medical Research
+DO  - 10.55677/ijhrsss/04-2025-vol02i4
+UR  - http://dx.doi.org/10.55677/ijhrsss/04-2025-vol02i4
+ER  - 
+
+TY  - JOUR
+AU  - Bashir, Buhari
+AU  - Ibrahim, Ismail Ahmad
+AU  - Rabiu, Ameenu Abdulhameed
+AU  - Salihu Abdullahi, Salihu Abdullahi
+TI  - Analyzing the Impact of Various Indexing Techniques on Retrieval-Augmented Generation (RAG) Performance in Closed-Domain Question Answering
+JO  - International Journal of Science for Global Sustainability
+PY  - 2025
+VL  - 11
+IS  - 2
+SP  - 226â€“235
+PB  - Federal University Gusau
+DO  - 10.57233/ijsgs.v11i2.872
+UR  - http://dx.doi.org/10.57233/ijsgs.v11i2.872
+ER  - 
+
+TY  - CONF
+AU  - Ibitoye, Opetunde Oluwadolapo
+TI  - Large Language Model Tools for Enhancing Student Learning Processes in Computing Education
+JO  - Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.2
+PY  - 2026
+SP  - 1746â€“1746
+PB  - ACM
+DO  - 10.1145/3770761.3779183
+UR  - http://dx.doi.org/10.1145/3770761.3779183
+ER  - 
+
+TY  - CONF
+AU  - Tran, Van Luong
+AU  - Chang, Dong Eui
+TI  - Large Language Model Guided Teacher-Student Reinforcement Learning for Terrain-Aware Bipedal Locomotion
+JO  - 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+PY  - 2026
+SP  - 7977â€“7984
+PB  - IEEE
+DO  - 10.1109/iros61738.2026.11776902
+UR  - http://dx.doi.org/10.1109/iros61738.2026.11776902
+ER  - 
+
+TY  - CONF
+AU  - Meacham, Sofia
+AU  - Phalp, Keith
+TI  - Enhancing Educational Support for JetBrains MPS with a Retrieval-Augmented LLM Chatbot: A Structured Knowledge Integration Approach
+JO  - Proceedings of the 14th International Conference on Model-Based Software and Systems Engineering
+PY  - 2026
+SP  - 214â€“225
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0014260200004058
+UR  - http://dx.doi.org/10.5220/0014260200004058
+ER  - 
+
+TY  - JOUR
+AU  - Anantharajan, Shenbagarajan
+AU  - Loganathan, Saranraj
+AU  - Soundarraj, Rajkumaran
+AU  - Emerson Nithiyaraj, E
+TI  - PharmAI: domain-specific QA generation by adaptive learning and fine-tuning of small language models
+JO  - Frontiers in Artificial Intelligence
+PY  - 2026
+VL  - 9
+PB  - Frontiers Media SA
+DO  - 10.3389/frai.2026.1944175
+UR  - http://dx.doi.org/10.3389/frai.2026.1944175
+ER  - 
+
+TY  - JOUR
+AU  - Ozturk, Tolgahan
+AU  - Yuksel, Mehmet Erkan
+AU  - Sevgen, Selcuk
+AU  - Kayar, Abdullah
+TI  - Comparative evaluation of pretrained large language models for veterinary question answering: model-specific fine-tuning and a shared evaluation benchmark
+JO  - Frontiers in Veterinary Science
+PY  - 2026
+VL  - 13
+PB  - Frontiers Media SA
+DO  - 10.3389/fvets.2026.1982362
+UR  - http://dx.doi.org/10.3389/fvets.2026.1982362
+ER  - 
+
+TY  - JOUR
+AU  - Gao, Junzhe
+TI  - Addressing AI Hallucinations: Solutions Derived from Traditional Retrieval-Augmented Generation (RAG)
+JO  - Frontiers in Computing and Intelligent Systems
+PY  - 2026
+VL  - 18
+IS  - 3
+SP  - 106â€“113
+PB  - Darcy & Roy Press Co. Ltd.
+DO  - 10.54097/pn8pk425
+UR  - http://dx.doi.org/10.54097/pn8pk425
+ER  - 
+
+TY  - JOUR
+AU  - Robert Harrison
+AU  - Amelia Rossi
+AU  - Thomas Mitchell
+AU  - Samantha Wright
+TI  - Performance Evaluation and Error Analysis of Retrieval Augmented Generation for Specialized Question Answering
+JO  - International Journal of Information and Communication Technology Trends
+PY  - 2026
+VL  - 6
+IS  - 1
+SP  - 93â€“105
+PB  - Worldwide Educational Research Center
+DO  - 10.66525/ijictt78
+UR  - http://dx.doi.org/10.66525/ijictt78
+ER  - 
+
+TY  - JOUR
+AU  - Seepana, Praveenkumar
+TI  - Quantum-Enhanced Retrieval-Augmented Generation for Hallucination Reduction in Large Language Models
+JO  - International Journal of Computational Science and Engineering Research
+PY  - 2026
+VL  - 3
+IS  - 3
+SP  - 41
+PB  - Jack Sparrow Publishers
+DO  - 10.63328/ijcser-v3ri3p6
+UR  - http://dx.doi.org/10.63328/ijcser-v3ri3p6
+ER  - 
+
+TY  - JOUR
+AU  - Nepal, Sarina
+AU  - Giri, Sonu
+AU  - Mahat, Sneha
+AU  - Thapa, Astha
+AU  - Vaidhya, Manil
+TI  - A Retrieval-Augmented Generation Chatbot for Accessible, Hallucination-Resistant Access to the Constitution of Nepal
+JO  - Proceedings of International Conference on Innovation in Computing, Science, Engineering and Technology
+PY  - 2026
+VL  - 3
+IS  - 1
+PB  - Nepal College of Information Technology
+DO  - 10.65091/icicset.v3i1.93
+UR  - http://dx.doi.org/10.65091/icicset.v3i1.93
+ER  - 
+
+TY  - JOUR
+AU  - Dubey, Neeraj Kumar
+AU  - Jahid, Shekh
+TI  - Retrieval-Augmented Generation (RAG): A Comprehensive Review on Its Current Landscape of Question Answering System
+JO  - International Journal of Scientific Research in Computer Science, Engineering and Information Technology
+PY  - 2026
+VL  - 12
+IS  - 6
+SP  - 411â€“428
+PB  - Technoscience Academy
+DO  - 10.32628/cseit2612656
+UR  - http://dx.doi.org/10.32628/cseit2612656
+ER  - 
+
+TY  - CONF
+AU  - Li, Zesheng
+AU  - Lu, Haiyan
+AU  - Liang, Christy
+AU  - Wu, Robert M.X.
+TI  - Evaluating the Bibliographic Retrieval Accuracy of Large Language Models: A Controlled Comparison of GPT, Gemini, and Grok Across Prompt Variants
+JO  - 2026 IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC)
+PY  - 2026
+SP  - 1â€“9
+PB  - IEEE
+DO  - 10.1109/ice/itmc69012.2026.11814871
+UR  - http://dx.doi.org/10.1109/ice/itmc69012.2026.11814871
+ER  - 
+
+TY  - CONF
+AU  - He, Shan
+AU  - Kang, Xuran
+AU  - Rui, Ling
+AU  - Chen, Lijia
+AU  - Shen, Yayue
+AU  - Pan, Yan
+AU  - Feng, Chengxin
+TI  - Curriculum Design and Teaching Reform of Large Language Model Courses in Artificial Intelligence Education
+JO  - Proceedings of the 2025 2nd International Symposium on Artificial Intelligence for Education
+PY  - 2025
+SP  - 132â€“135
+PB  - ACM
+DO  - 10.1145/3775073.3775096
+UR  - http://dx.doi.org/10.1145/3775073.3775096
+ER  - 
+
+TY  - CONF
+AU  - Pajarillo, Armeiza
+TI  - Exploring the Utilization of ChatGPT in Education: Frequency, Applications and Impact on Student Learning Outcomes
+JO  - Proceedings of the 1st International Conference on Intelligent Methods and Advanced Computer Scientific Innovations
+PY  - 2025
+SP  - 789â€“793
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0014164500004932
+UR  - http://dx.doi.org/10.5220/0014164500004932
+ER  - 
+
+TY  - CONF
+AU  - Jha, Raghvendra Kumar
+AU  - Arora, Mamta
+AU  - Bansal, Dipali
+TI  - A Rigorous Mathematical Comparison of Retrieval-Augmented Generation and Fine-Tuning for Domain-Specific Language Model Customization
+JO  - 2026 International Conference on Intelligent Computing and Automation for Sustainable Solutions (ICASS)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icass69550.2026.11547478
+UR  - http://dx.doi.org/10.1109/icass69550.2026.11547478
+ER  - 
+
+TY  - CONF
+AU  - Ding, Tianyu
+AU  - Nannapaneni, Aditya
+AU  - Weinstein, Juan Pablo De La Cruz
+TI  - Do LLM Attribution Metrics Transfer? Auditing Retrieval-Augmented Generation Evaluation Across Datasets and Constructs
+JO  - Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026)
+PY  - 2026
+SP  - 241â€“256
+PB  - Association for Computational Linguistics
+DO  - 10.18653/2026.groundlm-1.19
+UR  - http://dx.doi.org/10.18653/2026.groundlm-1.19
+ER  - 
+
+TY  - JOUR
+AU  - M.AKHILESH
+TI  - Universal DOC Retrieval-Augmented Generation(RAG) Chatbot
+JO  - International Journal of Scientific Research in Engineering and Management
+PY  - 2026
+VL  - 10
+IS  - 11
+PB  - Edtech Publishers (OPC) Private Limited
+DO  - 10.55041/ijsrem69466
+UR  - http://dx.doi.org/10.55041/ijsrem69466
+ER  - 
+
+TY  - CONF
+AU  - Marinheiro, Orlando Martins
+AU  - Loureiro, Nuno
+AU  - Slavov, Tsonyo
+AU  - Georgieva, Petia
+TI  - Retrieval Augmented Generation (RAG-Based) Chatbot enhanced with Chain-of-Thought Augmented Generation
+JO  - 2026 International Conference Automatics, Robotics and Artificial Intelligence (ICARAI)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icarai70085.2026.11635755
+UR  - http://dx.doi.org/10.1109/icarai70085.2026.11635755
+ER  - 
+
+TY  - CONF
+AU  - Marinheiro, Orlando Martins
+AU  - Loureiro, Nuno
+AU  - Slavov, Tsonyo
+AU  - Georgieva, Petia
+TI  - Retrieval Augmented Generation (RAG-Based) Chatbot enhanced with Chain-of-Thought Augmented Generation
+JO  - 2026 International Conference Automatics, Robotics and Artificial Intelligence (ICARAI)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icarai70085.2026.11635749
+UR  - http://dx.doi.org/10.1109/icarai70085.2026.11635749
+ER  - 
+
+TY  - CONF
+AU  - Dalal, Abdul Hannan R.
+AU  - Patil, Kailas
+AU  - Batule, Radhakrishna
+TI  - AgentFusion-RAG: An Adaptive Multi-Agent Retrieval-Augmented Framework for Hallucination-Resistant Domain-Specific Question Answering
+JO  - 2026 International Conference on Innovations in Computing and Emerging Technologies (ICoICET)
+PY  - 2026
+SP  - 1â€“8
+PB  - IEEE
+DO  - 10.1109/icoicet68875.2026.11761155
+UR  - http://dx.doi.org/10.1109/icoicet68875.2026.11761155
+ER  - 
+
+TY  - CONF
+AU  - Kargar, Masoud
+TI  - OffRAG-HM: Offline Retrieval-Augmented Generation with Hallucination Mitigation: Enhancing Privacy and Reliability in Restricted Environments
+JO  - 2026 12th International Conference on Web Research (ICWR)
+PY  - 2026
+SP  - 454â€“463
+PB  - IEEE
+DO  - 10.1109/icwr69602.2026.11513356
+UR  - http://dx.doi.org/10.1109/icwr69602.2026.11513356
+ER  - 
+
+TY  - CONF
+AU  - Singh, Akanksha
+AU  - Kumar, Chandan
+TI  - LightweightRAG: A Statistically Validated, Training-Free Hybrid Retrieval-Augmented Generation Framework for Hallucination Reduction on CPU-Only Infrastructure
+JO  - 2026 International Conference on Sustainability, Innovation &amp; Technology (ICSIT)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icsit70359.2026.11765393
+UR  - http://dx.doi.org/10.1109/icsit70359.2026.11765393
+ER  - 
+
+TY  - CONF
+AU  - ElKafrawy, Passent
+AU  - Hakim, Ahmad
+AU  - Balubaid, Ahmad
+AU  - Alkhalili, Faisal
+TI  - Lawsuit AraRAG: A Retrieval-Augmented Generation Framework for Arabic Legal Document Understanding and Hallucination Reduction
+JO  - 2026 23rd International Learning and Technology Conference (L&amp;amp;T)
+PY  - 2026
+SP  - 178â€“183
+PB  - IEEE
+DO  - 10.1109/lt68265.2026.11592520
+UR  - http://dx.doi.org/10.1109/lt68265.2026.11592520
+ER  - 
+
+TY  - JOUR
+AU  - Jaddoa, Ahmed Sami
+AU  - Karimpour, Jaber
+AU  - Salehpour, Pedram
+TI  - Evaluation RAG-Based Information Retrieval through Summarization and Question Answering: An Analysis of Answer Quality and Response Time
+JO  - The Eurasia Proceedings of Science, Technology, Engineering and Mathematics
+PY  - 2026
+VL  - 43
+IS  - Early Pub
+SP  - 981â€“995
+PB  - ISRES Publishing
+DO  - 10.55549/epstem.1675
+UR  - http://dx.doi.org/10.55549/epstem.1675
+ER  - 
+
+TY  - CONF
+AU  - Petrova, Tatiana
+AU  - Koriakov, Dmitrii
+AU  - State, Radu
+TI  - CAR-RAG: Category-Aware Hybrid Retrieval-Augmented Generation for Hallucination Mitigation
+JO  - 2025 IEEE International Conference on Big Data (BigData)
+PY  - 2025
+SP  - 1547â€“1554
+PB  - IEEE
+DO  - 10.1109/bigdata66926.2025.11401077
+UR  - http://dx.doi.org/10.1109/bigdata66926.2025.11401077
+ER  - 
+
+TY  - CONF
+AU  - Kanaujia, Avinash
+AU  - Singh, Bharat
+AU  - Kushwaha, Nidhi
+AU  - Howladar, Pampa
+TI  - Multilingual Retrieval-Augmented Generation Chatbot with Trust Scoring for Institutional Question Answering
+JO  - 2026 International Conference on Sustainability, Innovation &amp; Technology (ICSIT)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icsit70359.2026.11765097
+UR  - http://dx.doi.org/10.1109/icsit70359.2026.11765097
+ER  - 
+
+TY  - CONF
+AU  - Li, Songming
+AU  - Long, Jun
+TI  - EC-RAG: Evidence-Centric Retrieval-Augmented Generation for Medical Visual Question Answering
+JO  - Proceedings of the 2026 International Conference on Multimedia Retrieval
+PY  - 2026
+SP  - 2760–2767
+PB  - ACM
+DO  - 10.1145/3805622.3810670
+UR  - http://dx.doi.org/10.1145/3805622.3810670
+ER  - 
+
+TY  - JOUR
+AU  - Satpute, Babasaheb
+AU  - Rahane, Wasudeo P.
+AU  - Kale, Rashmi B.
+AU  - Singamaneni, Kranthi Kumar
+AU  - Parhad, Saurabh Vijay
+AU  - Vanjari, Hrishikesh
+AU  - Kulkarni, Rohan
+TI  - A multimodal cross-modal explainable retrieval-augmented generation framework for hallucination-grounded visual question answering
+JO  - Scientific Reports
+PY  - 2026
+VL  - 16
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1038/s41598-026-69199-7
+UR  - http://dx.doi.org/10.1038/s41598-026-69199-7
+ER  - 
+
+TY  - CONF
+AU  - Dipangegara, Dzulfaqor Ali
+AU  - Gambetta, Windy
+AU  - Brahmantyo, Kresno
+TI  - Retrieval-Augmented Generation for Reducing Hallucination in an Indonesian History Question Answering System
+JO  - 2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icaicta72237.2026.11811785
+UR  - http://dx.doi.org/10.1109/icaicta72237.2026.11811785
+ER  - 
+
+TY  - JOUR
+AU  - Atharv Sarang Jadhav, Atharv Sarang Jadhav
+TI  - MultiPDF RAG: An Intelligent Retrieval-Augmented Generation Framework for Multi-Document Question Answering
+JO  - International Journal of Scientific Research in Engineering and Management
+PY  - 2026
+VL  - 10
+IS  - 6
+PB  - Edtech Publishers (OPC) Private Limited
+DO  - 10.55041/ijsrem64532
+UR  - http://dx.doi.org/10.55041/ijsrem64532
+ER  - 
+
+TY  - JOUR
+AU  - Prudvi Saisaran Ponduru, Prudvi Saisaran Ponduru
+TI  - CARE-RAG: Clinically Aligned Risk-Calibrated Evidence-Aware Retrieval-Augmented Generation for Safe Medical Question Answering
+JO  - International Journal of Scientific Research in Engineering and Management
+PY  - 2026
+VL  - 10
+IS  - 4
+PB  - Edtech Publishers (OPC) Private Limited
+DO  - 10.55041/ijsrem62213
+UR  - http://dx.doi.org/10.55041/ijsrem62213
+ER  - 
+
+TY  - CONF
+AU  - Naidu, Gudipati Rajesh
+AU  - Rai, Ila
+AU  - Badi, Manjulata
+TI  - Retrieval-Augmented Generation (RAG) for Document-Based Question Answering
+JO  - 2026 IEEE International Conference on AI Engineering and Innovations (AIEI)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/aiei69164.2026.11496706
+UR  - http://dx.doi.org/10.1109/aiei69164.2026.11496706
+ER  - 
+
+TY  - CONF
+AU  - Li, Xuze
+AU  - Wang, Haozhao
+AU  - Huang, Zhenyu
+AU  - Wang, Zhongxu
+AU  - Zhang, Jinghua
+AU  - Li, Ruixuan
+TI  - MR-RAG: Multimodal Relevance-Aware Retrieval-Augmented Generation for Medical Visual Question Answering
+JO  - 2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+PY  - 2026
+SP  - 14947â€“14956
+PB  - IEEE
+DO  - 10.1109/cvpr54509.2026.01402
+UR  - http://dx.doi.org/10.1109/cvpr54509.2026.01402
+ER  - 
+
+TY  - CONF
+AU  - Xue, Xiaoyu
+AU  - Zhang, Beike
+AU  - Gao, Dong
+TI  - DR-RAG: A Domain-Adaptive and Reranking-Enhanced Retrieval-Augmented Generation Framework for Intelligent Hazard and Operability Analysis Question Answering
+JO  - 2026 41st Youth Academic Annual Conference of Chinese Association of Automation (YAC)
+PY  - 2026
+SP  - 2732â€“2737
+PB  - IEEE
+DO  - 10.1109/yac71005.2026.11615625
+UR  - http://dx.doi.org/10.1109/yac71005.2026.11615625
+ER  - 
+
+TY  - CONF
+AU  - Lv, Changbin
+AU  - Wang, Weihua
+AU  - Tao, Lianlong
+AU  - Xing, Jiale
+AU  - Bao, Feilong
+TI  - HEAR-RAG: A Hypergraph-Based Evidence-Aware Retrieval-Augmented Generation Framework for Multi-Hop Question Answering
+JO  - Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing
+PY  - 2026
+SP  - 50274â€“50289
+PB  - Association for Computational Linguistics
+DO  - 10.18653/2026.emnlp-main.2210
+UR  - http://dx.doi.org/10.18653/2026.emnlp-main.2210
+ER  - 
+
+TY  - CONF
+AU  - Banerjee, Debopriyo
+AU  - Aijaz, Owais
+AU  - Tabassum, Ahmer
+AU  - Xie, Zhuohan
+AU  - Nakov, Preslav
+AU  - Stoyanov, Veselin
+TI  - The Bottleneck Is Retrieval, Not Reading: Diagnosing Evidence-Based Generation with RAG for Long Context Question Answering
+JO  - Findings of the Association for Computational Linguistics: EMNLP 2026
+PY  - 2026
+SP  - 47578â€“47613
+PB  - Association for Computational Linguistics
+DO  - 10.18653/2026.findings-emnlp.2222
+UR  - http://dx.doi.org/10.18653/2026.findings-emnlp.2222
+ER  - 
+
+TY  - CHAP
+AU  - Scaria, Nicy
+AU  - Dharani Chenna, Suma
+AU  - Subramani, Deepak
+TI  - Automated Educational Question Generation at Different Bloom’s Skill Levels Using Large Language Models: Strategies and Evaluation
+JO  - Artificial Intelligence in Education
+PY  - 2024
+SP  - 165–179
+PB  - Springer Nature Switzerland
+DO  - 10.1007/978-3-031-64299-9_12
+UR  - http://dx.doi.org/10.1007/978-3-031-64299-9_12
+ER  - 
+
+TY  - JOUR
+AU  - Kurt Pehlivanoğlu, Meltem
+AU  - Çoban, Murat Görkem
+TI  - Detection of Malicious Codes Generated by Large Language Models: A Comparison of GPT-3.5, GPT-4o, Gemini, and Claude
+JO  - International Journal of Information Security Science
+PY  - 2025
+VL  - 14
+IS  - 1
+SP  - 1–12
+PB  - Seref Sagiroglu
+DO  - 10.55859/ijiss.1634763
+UR  - http://dx.doi.org/10.55859/ijiss.1634763
+ER  - 
+
+TY  - JOUR
+AU  - Alhamadi, Asma Abdulmana
+TI  - Knowledge Graph-Enhanced Large Language Model for Intelligent Curriculum Adaptation and Learning Outcome Improvement
+JO  - JOIV : International Journal on Informatics Visualization
+PY  - 2026
+VL  - 10
+IS  - 4
+SP  - 1702
+PB  - Society of Visual Informatics
+DO  - 10.62527/joiv.10.4.6017
+UR  - http://dx.doi.org/10.62527/joiv.10.4.6017
+ER  - 
+
+TY  - JOUR
+AU  - Shalehah, Nabila Putri
+AU  - Efgivia, Mohammad Givi
+TI  - Development and Query Analysis of an LLM-Powered Police Chatbot with Expert Accuracy Evaluation
+JO  - International Journal of Mathematics And Computer Research
+PY  - 2026
+VL  - 14
+IS  - 07
+PB  - Everant Journals
+DO  - 10.47191/ijmcr/v14i7.03
+UR  - http://dx.doi.org/10.47191/ijmcr/v14i7.03
+ER  - 
+
+TY  - JOUR
+AU  - Cao, Chengwei
+TI  - Medical Question Answering System Based on Retrieval-augmented Generation
+JO  - ITM Web of Conferences
+PY  - 2026
+VL  - 84
+SP  - 01001
+PB  - EDP Sciences
+DO  - 10.1051/itmconf/20268401001
+UR  - http://dx.doi.org/10.1051/itmconf/20268401001
+ER  - 
+
+TY  - JOUR
+AU  - Yeruva, Vishnu Vardhan Reddy
+TI  - Hybrid Vectorâ€“Graph Retrieval-Augmented Generation for Enterprise Resource Planning: Contextual Grounding, Referential Integrity, and Hallucination Mitigation
+JO  - International Journal For Multidisciplinary Research
+PY  - 2026
+VL  - 8
+IS  - 5
+PB  - International Journal for Multidisciplinary Research (IJFMR)
+DO  - 10.36948/ijfmr.2026.v08i05.89416
+UR  - http://dx.doi.org/10.36948/ijfmr.2026.v08i05.89416
+ER  - 
+
+TY  - JOUR
+AU  - Sarıyıldız, Samet
+AU  - Yağcı, Mustafa
+TI  - A Layout-Aware Hybrid Retrieval-Augmented Generation Framework for Mitigating Hallucination in Turkish Texts: Evidence from the Turkish Official Gazette
+JO  - Applied Sciences
+PY  - 2026
+VL  - 16
+IS  - 21
+SP  - 10554
+PB  - MDPI AG
+DO  - 10.3390/app162110554
+UR  - http://dx.doi.org/10.3390/app162110554
+ER  - 
+
+TY  - JOUR
+AU  - Patel, Dr Chintal Kumar
+TI  - Hallucination Detection, Mitigation, And Evaluation in Large Language Model
+JO  - European International Journal of Multidisciplinary Research and Management Studies
+PY  - 2026
+VL  - 6
+IS  - 11
+SP  - 33â€“41
+PB  - Next Scientists
+DO  - 10.55640/eijmrms-06-11-06
+UR  - http://dx.doi.org/10.55640/eijmrms-06-11-06
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Zijiao
+TI  - Factual Hallucination in Medical Large Language Models: Typology, Evaluation, and Systematic Governance
+JO  - Exploring Science Academic Conference Series
+PY  - 2026
+VL  - 16
+SP  - 223â€“232
+PB  - Zeus Press
+DO  - 10.70267/aitia.2026223232
+UR  - http://dx.doi.org/10.70267/aitia.2026223232
+ER  - 
+
+TY  - JOUR
+AU  - Aryan, Ayush
+AU  - Ranjan, Sudhakar
+TI  - Query Optimization Techniques in Retrieval-Augmented Generation (RAG) Systems
+JO  - International Journal For Multidisciplinary Research
+PY  - 2026
+VL  - 8
+IS  - 4
+PB  - International Journal for Multidisciplinary Research (IJFMR)
+DO  - 10.36948/ijfmr.2026.v08i04.86868
+UR  - http://dx.doi.org/10.36948/ijfmr.2026.v08i04.86868
+ER  - 
+
+TY  - JOUR
+AU  - Kumar, Pardeep
+AU  - Dhir, Vijay
+TI  - Enhancing Legal Question Answering with Evidence-Grounded RAG, Multi-Model Evaluation, and Safe-Template Repair
+JO  - International Journal of Drug Delivery Technology
+PY  - 2026
+VL  - 16
+IS  - 59s
+PB  - Dr. Yashwant Research Labs Pvt. Ltd.
+DO  - 10.25258/ijddt.16.59s.125
+UR  - http://dx.doi.org/10.25258/ijddt.16.59s.125
+ER  - 
+
+TY  - CONF
+AU  - Boutsikaris, Leonidas
+AU  - Polykalas, Spyros
+TI  - Ethical Analysis of Large Language Models: A Comparison of GPT, DeepSeek, Claude, Gemini, LLaMA, and Qwen
+JO  - 2025 IEEE International Symposium on Technology and Society (ISTAS)
+PY  - 2025
+SP  - 1â€“7
+PB  - IEEE
+DO  - 10.1109/istas65609.2025.11269621
+UR  - http://dx.doi.org/10.1109/istas65609.2025.11269621
+ER  - 
+
+TY  - JOUR
+AU  - Yang, Haotian
+TI  - Python Language Teaching Evaluation System Based on LLM large model
+JO  - International Journal of Computer Science and Information Technology
+PY  - 2024
+VL  - 4
+IS  - 1
+SP  - 93â€“100
+PB  - Warwick Evans Publishing
+DO  - 10.62051/ijcsit.v4n1.11
+UR  - http://dx.doi.org/10.62051/ijcsit.v4n1.11
+ER  - 
+
+TY  - CONF
+AU  - Simon, Barbara
+AU  - Hartveg, Ádám
+AU  - Szász, László
+AU  - Dénes-Fazakas, Lehel
+AU  - Eigner, György
+AU  - Kovács, Levente
+TI  - Review of Large Language Model-Enhanced Curriculum Design in E-Learning
+JO  - 2026 IEEE 30th International Conference on Intelligent Engineering Systems (INES)
+PY  - 2026
+SP  - 213–218
+PB  - IEEE
+DO  - 10.1109/ines69513.2026.11661260
+UR  - http://dx.doi.org/10.1109/ines69513.2026.11661260
+ER  - 
+
+TY  - CONF
+AU  - Balindan, Alvin L.
+AU  - Villanueva, Joselito Christian Paulus M.
+AU  - Aron, Jezelle C.
+AU  - Cuadra, Ann Rachel Y.
+AU  - Mengote, Donnalyn L.
+AU  - Marto, Jhon Lee R.
+TI  - Comparative Analysis of Large Language Model Chatbots in Assessing Student Writing Using the SOLO Taxonomy
+JO  - 2026 17th International Conference on E-Education, E-Business, E-Management and E-Learning (IC4e)
+PY  - 2026
+SP  - 223â€“227
+PB  - IEEE
+DO  - 10.1109/ic4e69618.2026.11631403
+UR  - http://dx.doi.org/10.1109/ic4e69618.2026.11631403
+ER  - 
+
+TY  - CONF
+AU  - Gangavarapu, Haritha
+TI  - hgkai26 at MEDIQA-EVAL 2026: Automated Evaluation of Visual Medical Question Answering Using LLM-as-a-Judge
+JO  - Proceedings of the 8th Workshop on Clinical Natural Language Processing (Clinical NLP) @ LREC 2026
+PY  - 2026
+SP  - 257â€“261
+PB  - European Language Resources Association (ELRA)
+DO  - 10.63317/4n9skmf9rive
+UR  - http://dx.doi.org/10.63317/4n9skmf9rive
+ER  - 
+
+TY  - JOUR
+AU  - D, Rajasekaran
+TI  - Evaluating the Impact of Generative AIâ€“Based Assessment and Feedback Systems on Student Learning Outcomes in Higher Education
+JO  - International Journal For Multidisciplinary Research
+PY  - 2026
+VL  - 8
+IS  - 3
+PB  - International Journal for Multidisciplinary Research (IJFMR)
+DO  - 10.36948/ijfmr.2026.v08i03.81825
+UR  - http://dx.doi.org/10.36948/ijfmr.2026.v08i03.81825
+ER  - 
+
+TY  - JOUR
+AU  - S, Umesh
+TI  - Generative AI Chatbots in Higher Education: An Exploratory Study of Student Support, Satisfaction, and Challenges
+JO  - International Journal of Science and Research (IJSR)
+PY  - 2026
+SP  - 1814â€“1816
+PB  - International Journal of Science and Research
+DO  - 10.21275/sr26927144349
+UR  - http://dx.doi.org/10.21275/sr26927144349
+ER  - 
+
+TY  - CONF
+AU  - Zhu, Suyang
+AU  - Liu, Zhengtao
+TI  - Generative AI in Programming Education: An Empirical Analysis of Student Performance and Assessment Challenges in the LLM Era
+JO  - Proceedings of the 2026 International Conference on Big Data and Informatization Education
+PY  - 2026
+SP  - 26â€“32
+PB  - ACM
+DO  - 10.1145/3806980.3806985
+UR  - http://dx.doi.org/10.1145/3806980.3806985
+ER  - 
+
+TY  - JOUR
+AU  - Rekhi, Aryanka
+AU  - Dutta, RajKaran
+TI  - ChatGPT Adoption Patterns and Academic Outcomes Among Higher Education Students
+JO  - International Journal of AI in Pedagogy, Innovation, and Learning Futures
+PY  - 2026
+VL  - 3
+IS  - 1
+PB  - California State University, Office of the Chancellor
+DO  - 10.46787/ijaipil.v3i1.7518
+UR  - http://dx.doi.org/10.46787/ijaipil.v3i1.7518
+ER  - 
+
+TY  - CONF
+AU  - Sutherland, Eric
+AU  - LÃ³pez-Cabrera, Victor
+TI  - AI-GPT TOOLS AS AUTONOMOUS LEARNING AIDS IN PORT MACHINERY EDUCATION: A COMPARATIVE STUDY IN HIGHER EDUCATION
+JO  - INTED2026 Proceedings
+PY  - 2026
+VL  - 1
+PB  - IATED
+DO  - 10.21125/inted.2026.1595
+UR  - http://dx.doi.org/10.21125/inted.2026.1595
+ER  - 
+
+TY  - JOUR
+AU  - Li, Xiaodong
+AU  - Liu, Peiwei
+TI  - When financial fine-tuning fails: A three-level detectability analysis of numerical hallucination in domain-adapted language models
+JO  - Neurocomputing
+PY  - 2026
+VL  - 706
+SP  - 135011
+PB  - Elsevier BV
+DO  - 10.1016/j.neucom.2026.135011
+UR  - http://dx.doi.org/10.1016/j.neucom.2026.135011
+ER  - 
+
+TY  - CONF
+AU  - Revankar, Pratibha
+AU  - Kim, Jihye
+AU  - Azirakhmet, Umit
+TI  - SlugRAG at SemEval-2026 Task 8: Domain-Specific Fine-Tuning and Model Scaling for Multi-Turn RAG Retrieval
+JO  - Proceedings of the 20th International Workshop on Semantic Evaluation (2026)
+PY  - 2026
+SP  - 981â€“987
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2026.semeval-1.135
+UR  - http://dx.doi.org/10.18653/v1/2026.semeval-1.135
+ER  - 
+
+TY  - JOUR
+AU  - Rezaei, Abdolazim
+AU  - Sookhak, Mehdi
+TI  - PEFT-DML: Parameter-Efficient Fine-Tuning Deep Metric Learning for Robust Multi-Modal 3D Object Detection in Autonomous Driving (Student Abstract)
+JO  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2026
+VL  - 40
+IS  - 48
+SP  - 41362â€“41364
+PB  - Association for the Advancement of Artificial Intelligence (AAAI)
+DO  - 10.1609/aaai.v40i48.42270
+UR  - http://dx.doi.org/10.1609/aaai.v40i48.42270
+ER  - 
+
+TY  - JOUR
+AU  - Nguyen, Van-Viet
+AU  - Nguyen, The-Vinh
+AU  - Nguyen, Huu-Khanh
+AU  - Vu, Duc-Quang
+TI  - Parameter-efficient fine-tuning of small language models for code generation: a comparative study of Gemma, Qwen 2.5 and Llama 3.2
+JO  - International Journal of Electrical and Computer Engineering (IJECE)
+PY  - 2026
+VL  - 16
+IS  - 1
+SP  - 278
+PB  - Institute of Advanced Engineering and Science
+DO  - 10.11591/ijece.v16i1.pp278-287
+UR  - http://dx.doi.org/10.11591/ijece.v16i1.pp278-287
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Yunrui
+AU  - Zheng, Zhaoyang
+AU  - Sui, Xintong
+AU  - Yv, Man
+TI  - LoRA-SFIE-LLM: Synergistic LoRA and RAG retrieval optimization for shearer fault information extraction
+JO  - Knowledge-Based Systems
+PY  - 2026
+VL  - 351
+SP  - 116826
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2026.116826
+UR  - http://dx.doi.org/10.1016/j.knosys.2026.116826
+ER  - 
+
+TY  - JOUR
+AU  - Edgell, James
+AU  - Kennedy, Wm. Matthew
+AU  - Knight, Ben
+AU  - Carvalho, Danielle
+AU  - Ku, Martin
+AU  - Pattis, Isaac
+TI  - L2-Bench: An Evaluation Benchmark for Measuring LLM Capabilities in Second Language Education (Extended Abstract)
+JO  - Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society
+PY  - 2026
+VL  - 9
+IS  - 2
+SP  - 873â€“874
+PB  - Association for the Advancement of Artificial Intelligence (AAAI)
+DO  - 10.1609/aies.v9i2.43189
+UR  - http://dx.doi.org/10.1609/aies.v9i2.43189
+ER  - 
+
+TY  - JOUR
+AU  - H., Sanchita
+AU  - V. M., Skandamahima
+AU  - Katkeri, Akshitha
+TI  - Why Retrieval Doesn't Cure Everything: A Review of Hallucination in Retrieval-Augmented Generation
+JO  - International Journal of Innovative Science and Research Technology
+PY  - 2026
+SP  - 1063
+PB  - International Journal of Innovative Science and Research Technology
+DO  - 10.38124/ijisrt/26sep724
+UR  - http://dx.doi.org/10.38124/ijisrt/26sep724
+ER  - 
+
+TY  - JOUR
+AU  - Buwade, Khushboo
+AU  - Bedmutha, Mitali
+TI  - Comparative Analysis of Confidence-Aware and Verification Based Hallucination Reduction Techniques in Retrieval-Augmented Generation Systems
+JO  - INTERNATIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT
+PY  - 2026
+VL  - 10
+IS  - 09
+SP  - 1â€“9
+PB  - Edtech Publishers (OPC) Private Limited
+DO  - 10.55041/ijsrem67393
+UR  - http://dx.doi.org/10.55041/ijsrem67393
+ER  - 
+
+TY  - CONF
+AU  - Alqadi, Sadam
+AU  - Abbas, Faris
+AU  - Alsaid, Manar
+TI  - Benchmark Leadership Is Not General Capability: A Validity-Centered Evaluation Framework Applied to GPT-5 and Gemini 2.5 Pro
+JO  - 2026 IEEE 38th International Conference on Tools with Artificial Intelligence (ICTAI)
+PY  - 2026
+SP  - 246â€“253
+PB  - IEEE
+DO  - 10.1109/ictai70596.2026.00041
+UR  - http://dx.doi.org/10.1109/ictai70596.2026.00041
+ER  - 
+
+TY  - CONF
+AU  - Raharjo, .
+AU  - Solihatin, Etin
+AU  - Rukmana, Kusman
+AU  - Kardiman, Yuyus
+TI  - A Service Learning Based Instructional Model for Enhancing Student Empathy in Higher Education
+JO  - Proceedings of the 6th Annual Civic Education Conference
+PY  - 2025
+SP  - 430â€“434
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0014789100004936
+UR  - http://dx.doi.org/10.5220/0014789100004936
+ER  - 
+
+TY  - CONF
+AU  - Sundawa, Dadang
+AU  - Masyitoh, Iim
+AU  - Muthaqin, Dwi
+AU  - Baeihaqi, .
+AU  - Ali, Muhammad
+TI  - Learning Design Democratic Education Model in Pancasila and Civic Education Base on Development Student Legal Literacy
+JO  - Proceedings of the 6th Annual Civic Education Conference
+PY  - 2025
+SP  - 368â€“376
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0014788300004936
+UR  - http://dx.doi.org/10.5220/0014788300004936
+ER  - 
+
+TY  - JOUR
+AU  - Razmerita, Liana
+AU  - Hockerts, Kai N.
+AU  - Hueske, Anne-Karen
+TI  - Artifical Intelligence in Education: The Effect of Customized GPT Use on Learning Outcomes
+JO  - Academy of Management Proceedings
+PY  - 2025
+VL  - 2025
+IS  - 1
+PB  - Academy of Management
+DO  - 10.5465/amproc.2025.15205abstract
+UR  - http://dx.doi.org/10.5465/amproc.2025.15205abstract
+ER  - 
+
+TY  - JOUR
+AU  - Ama, Amiel Cerdan G.
+AU  - Caragan, Mark Daven Paul G.
+AU  - Collantes, Angel R.
+AU  - Melicio, Ma. Daniela Jane G.
+AU  - Mole, Cristine Joyce B.
+TI  - Implications of ChatGPT as AI Tutoring System on Student Learning Outcome
+JO  - International Journal of Research Publication and Reviews
+PY  - 2025
+VL  - 6
+IS  - 3
+SP  - 6295â€“6304
+PB  - Genesis Global Publication
+DO  - 10.55248/gengpi.6.0325.1290
+UR  - http://dx.doi.org/10.55248/gengpi.6.0325.1290
+ER  - 
+
+TY  - JOUR
+AU  - Awotunde, Opeyemi Joseph
+TI  - Continuous Model Calibration: Leveraging Feedback-Driven Fine-Tuning for Self- Correcting Large Language Models
+JO  - International Journal of Research Publication and Reviews
+PY  - 2025
+VL  - 6
+IS  - 3
+SP  - 4145â€“4158
+PB  - Genesis Global Publication
+DO  - 10.55248/gengpi.6.0325.1208
+UR  - http://dx.doi.org/10.55248/gengpi.6.0325.1208
+ER  - 
+
+TY  - CONF
+AU  - Chaudhuri, Soham
+AU  - Saha, Dipanjan
+AU  - Das, Dipankar
+TI  - LLMForum-RAG: A Multilingual, Multi-domain Framework for Factual Reasoning via Weighted Retrieval and LLM Collaboration
+JO  - Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics
+PY  - 2025
+SP  - 1426â€“1431
+PB  - The Asian Federation of Natural Language Processing and The Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-ijcnlp.88
+UR  - http://dx.doi.org/10.18653/v1/2025.findings-ijcnlp.88
+ER  - 
+
+TY  - CONF
+AU  - TIWARI, SRIJAN
+AU  - BALASUBRAMANIAM, KRISHNAN
+TI  - Bridging the Knowledge Gap in NDE 4.0: AI-Augmented Insights Through Retrieval-Augmented Generation (RAG)
+JO  - Proceedings of the 15th International Workshop on Structural Health Monitoring
+PY  - 2025
+PB  - Destech Publications, Inc.
+DO  - 10.12783/shm2025/37402
+UR  - http://dx.doi.org/10.12783/shm2025/37402
+ER  - 
+
+TY  - JOUR
+AU  - Henriques
+AU  - Oliveira
+TI  - Exploring the Impact of Game-Based Learning on English Language Proficiency: Student Engagement, Educator Perceptions, and Implementation Challenges
+JO  - International Journal of Curriculum Development, Teaching and Learning Innovation
+PY  - 2024
+VL  - 2
+IS  - 2
+SP  - 53â€“60
+PB  - Institute of Computer Science
+DO  - 10.35335/curriculum.v2i2.162
+UR  - http://dx.doi.org/10.35335/curriculum.v2i2.162
+ER  - 
+
+TY  - CONF
+AU  - Inoshita, Keito
+AU  - Zhou, Xiaokang
+AU  - Kawai, Akira
+TI  - Multi-Stage Evolutionary Model Merging with Meta Data Driven Curriculum Learning for Sentiment-Specialized Large Language Modeling
+JO  - 2024 IEEE International Conference on Data Science and Systems (DSS)
+PY  - 2024
+SP  - 58â€“65
+PB  - IEEE
+DO  - 10.1109/dss64273.2024.00018
+UR  - http://dx.doi.org/10.1109/dss64273.2024.00018
+ER  - 
+
+TY  - CONF
+AU  - Grace, Sarah
+TI  - Democratizing Education Through Generative AI: Impacts on Diverse Student Learning Experiences
+JO  - Proceedings of the 2024 AERA Annual Meeting
+PY  - 2024
+PB  - AERA
+DO  - 10.3102/2110693
+UR  - http://dx.doi.org/10.3102/2110693
+ER  - 
+
+TY  - JOUR
+AU  - Daneshyari, Ryan Daniel
+TI  - Enhancing llama large language model (llm) for retail analytics through fine-tuning
+JO  - International Journal of Engineering in Computer Science
+PY  - 2024
+VL  - 6
+IS  - 2
+SP  - 199â€“203
+PB  - Comprehensive Publications
+DO  - 10.33545/26633582.2024.v6.i2c.141
+UR  - http://dx.doi.org/10.33545/26633582.2024.v6.i2c.141
+ER  - 
+
+TY  - JOUR
+AU  - Xiong, Jun
+AU  - Ji, Yuejun
+AU  - Wu, Gaoxiang
+AU  - Wang, Yunqian
+TI  - SaR-RAG: A selective and refined retrieval-augmented generation framework for high-quality query answering
+JO  - Expert Systems with Applications
+PY  - 2027
+VL  - 332
+SP  - 133604
+PB  - Elsevier BV
+DO  - 10.1016/j.eswa.2026.133604
+UR  - http://dx.doi.org/10.1016/j.eswa.2026.133604
+ER  - 
+
+TY  - JOUR
+AU  - ABHINANTH, ABHINANTH
+AU  - ASHVA, ASHVA
+AU  - Tharunesh, Tharunesh
+AU  - Sudha, Sudha
+TI  - INTELLIGENT DOCUMENT QUESTION ANSWERING SYSTEM USING LLM AND RAG
+JO  - International Journal of Novel Research and Development
+PY  - 2026
+VL  - 11
+IS  - 3
+PB  - IJ Research Organization
+DO  - 10.56975/ijnrd.v11i3.322511
+UR  - http://dx.doi.org/10.56975/ijnrd.v11i3.322511
+ER  - 
+
+TY  - JOUR
+AU  - Patil, Tejamsinh
+AU  - Budhrani, Gaurav
+AU  - Deshmukh, Samarth
+AU  - Jadhav, Archana
+TI  - EduRAG: Smart Study Assistant Using Retrieval-Augmented Generation (RAG) and Multi Source Data Ingestion
+JO  - International Journal of Research Publication and Reviews
+PY  - 2026
+VL  - 7
+IS  - 2
+SP  - 866â€“871
+PB  - Genesis Global Publication
+DO  - 10.55248/gengpi.07.0226.0253
+UR  - http://dx.doi.org/10.55248/gengpi.07.0226.0253
+ER  - 
+
+TY  - JOUR
+AU  - Xu, Jixin
+AU  - Li, Xingxin
+AU  - Song, Qingqing
+AU  - Zhu, Senlin
+TI  - MoRE-RAG: Bayesian optimal fusion of multiple retrieval experts for retrieval-augmented generation
+JO  - Neurocomputing
+PY  - 2026
+VL  - 701
+SP  - 134536
+PB  - Elsevier BV
+DO  - 10.1016/j.neucom.2026.134536
+UR  - http://dx.doi.org/10.1016/j.neucom.2026.134536
+ER  - 
+
+TY  - JOUR
+AU  - Xing, Chunyu
+AU  - Meng, Hang
+TI  - DC-RAG: a dual-channel retrieval-augmented generation framework for audit analysis
+JO  - Scientific Reports
+PY  - 2026
+VL  - 16
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1038/s41598-026-50062-8
+UR  - http://dx.doi.org/10.1038/s41598-026-50062-8
+ER  - 
+
+TY  - CONF
+AU  - Alshehhi, Abdulla Mohammed
+AU  - Khiati, Zakaria
+TI  - An Intelligent Biomedical Retrieval Pipeline for Reducing Hallucination Risk in Retrieval Augmented Generation
+JO  - 2026 International Conference on Integrated Intelligence and Cognitive Engineering (ICIICE)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/iciice69672.2026.11565268
+UR  - http://dx.doi.org/10.1109/iciice69672.2026.11565268
+ER  - 
+
+TY  - CONF
+AU  - Singh, Ankit Kumar
+AU  - Sharma, Mansi
+TI  - Impact of Embedding Dimensionality on Retrieval Errors and Hallucination in Retrieval-Augmented Generation Systems
+JO  - 2026 IEEE Technology &amp; Engineering Management Conference - Asia Pacific (TEMSCON-ASPAC)
+PY  - 2026
+SP  - 1â€“8
+PB  - IEEE
+DO  - 10.1109/temscon-aspac69489.2026.11832986
+UR  - http://dx.doi.org/10.1109/temscon-aspac69489.2026.11832986
+ER  - 
+
+TY  - CONF
+AU  - Ho, Pearlyn
+AU  - Pal, Amrita
+TI  - FROM STATIC DOCUMENTS TO ACTIONABLE ANSWERS: A RETRIEVAL-AUGMENTED GENERATION (RAG)-BASED SOLUTION FOR STANDARD OPERATING PROCEDURES KNOWLEDGE RETRIEVAL
+JO  - ICERI2026 Proceedings
+PY  - 2026
+VL  - 1
+PB  - IATED
+DO  - 10.21125/iceri.2026.2067
+UR  - http://dx.doi.org/10.21125/iceri.2026.2067
+ER  - 
+
+TY  - CONF
+AU  - Ragupathy, Viswapriyan
+TI  - Retrieval Augmented Generation (RAG) to Reasoning-Augmented (RNA) Architecture: An Enterprise Seam Taxonomy and Migration Playbook
+JO  - 2026 IEEE 5th International Conference on Computing and Machine Intelligence (ICMI)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/icmi68585.2026.11539784
+UR  - http://dx.doi.org/10.1109/icmi68585.2026.11539784
+ER  - 
+
+TY  - CONF
+AU  - Zhu, Lixiang
+TI  - DARE-RAG: Difficulty-Aware Retrieval Expansion for Retrieval-Augmented Generation
+JO  - Poster Volume 0007 The 2026 Twenty-Second International Conference on Intelligent Computing July 23-26, 2026 Toronto, Canada
+PY  - 2026
+SP  - 110â€“123
+PB  - The Society of International Computing
+DO  - 10.65286/icic.v22i1.52618
+UR  - http://dx.doi.org/10.65286/icic.v22i1.52618
+ER  - 
+
+TY  - CONF
+AU  - Szawerna, Maria Irena
+AU  - Suchardt, Jacob Lee
+TI  - Fill-in-the-Blanks: Automatic Generation and Evaluation of Language Models’ Pseudonyms for English and Swedish Texts
+JO  - Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)
+PY  - 2026
+SP  - 1155–1169
+PB  - European Language Resources Association (ELRA)
+DO  - 10.63317/42gh3j2hfmca
+UR  - http://dx.doi.org/10.63317/42gh3j2hfmca
+ER  - 
+
+TY  - CONF
+AU  - Jafari, Sadegh
+AU  - Lefever, Els
+AU  - Hoste, Veronique
+TI  - Towards Reliable Evaluation of Emotional Text Generation in LLMs: Human vs. Automatic Metrics
+JO  - Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)
+PY  - 2026
+SP  - 2836â€“2847
+PB  - European Language Resources Association (ELRA)
+DO  - 10.63317/554t7yighn5u
+UR  - http://dx.doi.org/10.63317/554t7yighn5u
+ER  - 
+
+TY  - CONF
+AU  - Yang, Zhuoyi
+AU  - Song, Yurun
+AU  - Harris, Kyler G.
+AU  - Ahmed, Iftekhar
+AU  - Harris, Ian
+TI  - Fine-Tuning vs. RAG for Multi-Hop Question Answering with Novel Knowledge
+JO  - Proceedings of the Fifth Workshop on Generation, Evaluation and Metrics (GEM)
+PY  - 2026
+SP  - 384â€“392
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2026.gem-main.37
+UR  - http://dx.doi.org/10.18653/v1/2026.gem-main.37
+ER  - 
+
+TY  - CONF
+AU  - Ali, Khurrum
+TI  - A Clinical SKOS Ontology and Evaluation Benchmark for LLM Query Generation over ICU Knowledge Graphs
+JO  - Proceedings of the Knowledge Graphs and Large Language Models Workshop (KG-LLM) @ LREC26
+PY  - 2026
+SP  - 82â€“92
+PB  - European Language Resources Association (ELRA)
+DO  - 10.63317/4ph5haswh86k
+UR  - http://dx.doi.org/10.63317/4ph5haswh86k
+ER  - 
+
+TY  - JOUR
+AU  - Sodanil, Maleerat
+TI  - The Double-Lock Framework: A Multi-Layered System for Grounded Retrieval-Augmented Generation and Hallucination Mitigation
+JO  - International Journal of Computational Linguistics Research
+PY  - 2026
+VL  - 17
+IS  - 2
+SP  - 100â€“126
+PB  - Digital Information Research Foundation
+DO  - 10.6025/ijclr/2026/17/2/100-126
+UR  - http://dx.doi.org/10.6025/ijclr/2026/17/2/100-126
+ER  - 
+
+TY  - CONF
+AU  - Liu, Peidong
+AU  - Wang, Yihang
+TI  - Poetry Generation System Based on Retrieval-Augmented Generation and Fact-Enhanced Decoding: Addressing Imagery-Emotion Hallucination
+JO  - 2026 11th International Conference on Cloud Computing and Big Data Analytics (ICCCBDA)
+PY  - 2026
+SP  - 672â€“677
+PB  - IEEE
+DO  - 10.1109/icccbda69573.2026.11676552
+UR  - http://dx.doi.org/10.1109/icccbda69573.2026.11676552
+ER  - 
+
+TY  - CONF
+AU  - Sambasivarao, Maddela
+AU  - Ramesh, Repudi
+AU  - Sai, Manikonda Srinivasa Sesha
+TI  - A Hallucination-Resistant Document-Centric Conversational Framework Using Fusion Retrieval-Augmented Generation
+JO  - 2026 International Conference on Secure IoT and Cybersecurity (ICOSICS)
+PY  - 2026
+SP  - 1686â€“1691
+PB  - IEEE
+DO  - 10.1109/icosics70095.2026.11746827
+UR  - http://dx.doi.org/10.1109/icosics70095.2026.11746827
+ER  - 
+
+TY  - CONF
+AU  - Balogun, David Taiwo
+AU  - Akinremi, Olajumoke Ore
+AU  - Ashara, Kosisochukwu
+AU  - Okoronkwo, Chinenyengozi
+TI  - Chunking and Retrieval Strategies for Reducing Hallucination in Domain-Specific Retrieval-Augmented Generation Pipelines
+JO  - Proceedings of the 2026 10th International Conference on Advances in Artificial Intelligence
+PY  - 2026
+SP  - 23â€“28
+PB  - ACM
+DO  - 10.1145/3859174.3859178
+UR  - http://dx.doi.org/10.1145/3859174.3859178
+ER  - 
+
+TY  - CONF
+AU  - Su, Wencheng
+AU  - Wang, Qinglong
+AU  - Ba, Zhongjie
+AU  - Chu, Zhixuan
+AU  - Zhong, Zhenyu
+AU  - Yan, Liu
+AU  - Ren, Kui
+TI  - When Attention Escapes: Diagnosing and Mitigating Hallucination in Retrieval-Augmented Generation
+JO  - Findings of the Association for Computational Linguistics: EMNLP 2026
+PY  - 2026
+SP  - 8678â€“8696
+PB  - Association for Computational Linguistics
+DO  - 10.18653/2026.findings-emnlp.411
+UR  - http://dx.doi.org/10.18653/2026.findings-emnlp.411
+ER  - 
+
+TY  - CONF
+AU  - Achkar, Pierre
+AU  - Gollub, Tim
+AU  - Simons, Arno
+AU  - Scells, Harrisen
+AU  - Fröbe, Maik
+AU  - Potthast, Martin
+TI  - A Pipeline to Bootstrap the Evaluation of Retrieval-Augmented Generation for the Automation of Systematic Reviews in Computer Science
+JO  - Proceedings of the 1st Workshop on Multilingual Report Generation via Retrieval Augmented Generation (RAG4Reports 2026)
+PY  - 2026
+SP  - 65–70
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2026.rag4reports-1.8
+UR  - http://dx.doi.org/10.18653/v1/2026.rag4reports-1.8
+ER  - 
+
+TY  - CONF
+AU  - Li, Yinxing
+AU  - Okolie, Victor
+TI  - Hallucination in Retrieval-Augmented Generation is a Context Construction Problem: A Constraint-Driven Cross-Modal Framework
+JO  - Proceedings of the 14th International Conference on Advances in Information Technology
+PY  - 2026
+SP  - 1–8
+PB  - ACM
+DO  - 10.1145/3816713.3819507
+UR  - http://dx.doi.org/10.1145/3816713.3819507
+ER  - 
+
+TY  - CONF
+AU  - Van Campenhout, Rachel
+AU  - Dittel, Jeffrey
+AU  - Jerome, Bill
+AU  - Johnson, Benny
+TI  - Extending an Automatic Question Generation Pipeline with LLM-Based Free-Response Tasks: An Analysis of Performance Metrics Using Student Data
+JO  - Proceedings of the 18th International Conference on Computer Supported Education
+PY  - 2026
+SP  - 26â€“38
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0014655400004021
+UR  - http://dx.doi.org/10.5220/0014655400004021
+ER  - 
+
+TY  - JOUR
+AU  - Rath, Gopal
+TI  - Retrieval-Augmented Generation (RAG) for Real-Time Business Intelligence
+JO  - International Journal For Multidisciplinary Research
+PY  - 2025
+VL  - 7
+IS  - 4
+PB  - International Journal for Multidisciplinary Research (IJFMR)
+DO  - 10.36948/ijfmr.2025.v07i04.52677
+UR  - http://dx.doi.org/10.36948/ijfmr.2025.v07i04.52677
+ER  - 
+
+TY  - JOUR
+AU  - Chandra, Prudhvi
+TI  - ENHANCING INFORMATION RETRIEVAL WITH RETRIEVAL-AUGMENTED GENERATION (RAG) FOR IMPROVED CONVERSATIONAL AI
+JO  - INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING AND TECHNOLOGY
+PY  - 2025
+VL  - 16
+IS  - 1
+SP  - 3344â€“3357
+PB  - IAEME Publication
+DO  - 10.34218/ijcet_16_01_233
+UR  - http://dx.doi.org/10.34218/ijcet_16_01_233
+ER  - 
+
+TY  - JOUR
+AU  - Arya, Sumedha
+AU  - -, Nirmal Gaud
+TI  - Advances in Retrieval-Augmented Generation (RAG) and Related Frameworks
+JO  - International Journal on Science and Technology
+PY  - 2025
+VL  - 16
+IS  - 3
+PB  - International Research Publication and Journals
+DO  - 10.71097/ijsat.v16.i3.7595
+UR  - http://dx.doi.org/10.71097/ijsat.v16.i3.7595
+ER  - 
+
+TY  - CONF
+AU  - Li, Xin
+TI  - Retrieval-Augmented Generation in Law: System Paradigms and Optimization across the RAG Pipeline
+JO  - Proceedings of the 3rd International Conference on Data Science, Advanced Algorithms, and Intelligent Computing
+PY  - 2025
+SP  - 463â€“471
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0014402200004861
+UR  - http://dx.doi.org/10.5220/0014402200004861
+ER  - 
+
+TY  - CONF
+AU  - Sinha, Nimisha
+AU  - Gupta, Shivank
+AU  - Kour, Vaneet
+AU  - Misra, Mukul
+AU  - Misra, Rajiv
+TI  - Insight Lens: Multi-View Summarization via Retrieval-Augmented Generation for Hallucination Reduction
+JO  - 2025 IEEE International Conference on Big Data (BigData)
+PY  - 2025
+SP  - 6177â€“6186
+PB  - IEEE
+DO  - 10.1109/bigdata66926.2025.11400870
+UR  - http://dx.doi.org/10.1109/bigdata66926.2025.11400870
+ER  - 
+
+TY  - CONF
+AU  - Sbai, Aymane
+AU  - Guessous, Imane
+AU  - Nfaoui, El Habib
+TI  - Advanced Trilingual RAG Framework: Progressive Architectures for Robust Educational Question Answering
+JO  - 2025 4th International Conference on Embedded Systems and Artificial Intelligence (ESAI)
+PY  - 2025
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/esai67033.2025.11438335
+UR  - http://dx.doi.org/10.1109/esai67033.2025.11438335
+ER  - 
+
+TY  - CONF
+AU  - Baqar, Mohammad
+AU  - Khanda, Rajat
+TI  - Hallucinations and Truth: A Comprehensive Accuracy Evaluation of RAG, LoRA and DoRA
+JO  - 2026 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)
+PY  - 2026
+SP  - 1â€“8
+PB  - IEEE
+DO  - 10.1109/flics70075.2026.11621926
+UR  - http://dx.doi.org/10.1109/FLICS70075.2026.11621926
+ER  - 
+
+TY  - JOUR
+AU  - Shafee, Samaneh
+AU  - Bessani, Alysson
+AU  - Ferreira, Pedro M.
+TI  - Evaluation of LLM-based chatbots for OSINT-based Cyber Threat Awareness
+JO  - Expert Systems with Applications
+PY  - 2025
+VL  - 261
+SP  - 125509
+PB  - Elsevier BV
+DO  - 10.1016/j.eswa.2024.125509
+UR  - http://dx.doi.org/10.1016/j.eswa.2024.125509
+ER  - 
+
+TY  - JOUR
+AU  - Sankararaman, Hithesh
+AU  - Yasin, Mohammed Nasheed
+AU  - Sorensen, Tanner
+AU  - Di Bari, Alessandro
+AU  - Stolcke, Andreas
+TI  - Provenance: A Light-weight Fact-checker for Retrieval Augmented LLM Generation Output
+PY  - 2024
+PB  - arXiv
+DO  - 10.48550/ARXIV.2411.01022
+UR  - https://arxiv.org/abs/2411.01022
+ER  - 
+
+TY  - CONF
+AU  - Savelka, Jaromir
+AU  - Agarwal, Arav
+AU  - An, Marshall
+AU  - Bogart, Chris
+AU  - Sakr, Majd
+TI  - Thrilled by Your Progress! Large Language Models (GPT-4) No Longer Struggle to Pass Assessments in Higher Education Programming Courses
+JO  - Proceedings of the 2023 ACM Conference on International Computing Education Research V.1
+PY  - 2023
+SP  - 78â€“92
+PB  - ACM
+DO  - 10.1145/3568813.3600142
+UR  - http://dx.doi.org/10.1145/3568813.3600142
+ER  - 
+
+TY  - GEN
+AU  - Jiang, Guanqun
+AU  - Cao, Pengfei
+AU  - Liu, Kang
+AU  - Zhao, Jun
+TI  - When Retrieval Partially Conflicts with Skills: Understanding Procedural Hallucination in Language Models
+PY  - 2026
+PB  - arXiv
+DO  - 10.48550/ARXIV.2610.25827
+UR  - https://arxiv.org/abs/2610.25827
+ER  - 

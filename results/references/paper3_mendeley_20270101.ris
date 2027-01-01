@@ -1,0 +1,1618 @@
+TY  - CONF
+AU  - Mavromatis, Costas
+AU  - Karypis, George
+TI  - GNN-RAG: Graph Neural Retrieval for Efficient Large Language Model Reasoning on Knowledge Graphs
+JO  - Findings of the Association for Computational Linguistics: ACL 2025
+PY  - 2025
+SP  - 16682â€“16699
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-acl.856
+UR  - http://dx.doi.org/10.18653/v1/2025.findings-acl.856
+ER  - 
+
+TY  - JOUR
+AU  - Shi, Daqian
+AU  - Wang, Ting
+AU  - Xing, Hao
+AU  - Xu, Hao
+TI  - A learning path recommendation model based on a multidimensional knowledge graph framework for e-learning
+JO  - Knowledge-Based Systems
+PY  - 2020
+VL  - 195
+SP  - 105618
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2020.105618
+UR  - http://dx.doi.org/10.1016/j.knosys.2020.105618
+ER  - 
+
+TY  - JOUR
+AU  - Knollmeyer, Simon
+AU  - Caymazer, OÄŸuz
+AU  - Grossmann, Daniel
+TI  - Document GraphRAG: Knowledge Graph Enhanced Retrieval Augmented Generation for Document Question Answering Within the Manufacturing Domain
+JO  - Electronics
+PY  - 2025
+VL  - 14
+IS  - 11
+SP  - 2102
+PB  - MDPI AG
+DO  - 10.3390/electronics14112102
+UR  - http://dx.doi.org/10.3390/electronics14112102
+ER  - 
+
+TY  - JOUR
+AU  - Chang, Yaomin
+AU  - Chen, Chuan
+AU  - Hu, Weibo
+AU  - Zheng, Zibin
+AU  - Zhou, Xiaocong
+AU  - Chen, Shouzhi
+TI  - Megnn: Meta-path extracted graph neural network for heterogeneous graph representation learning
+JO  - Knowledge-Based Systems
+PY  - 2022
+VL  - 235
+SP  - 107611
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2021.107611
+UR  - http://dx.doi.org/10.1016/j.knosys.2021.107611
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Xiaoming
+AU  - Liu, Shan
+AU  - Wang, Huiyong
+TI  - Personalized Learning Path Recommendation for E-Learning Based on Knowledge Graph and Graph Convolutional Network
+JO  - International Journal of Software Engineering and Knowledge Engineering
+PY  - 2022
+VL  - 33
+IS  - 01
+SP  - 109â€“131
+PB  - World Scientific Pub Co Pte Ltd
+DO  - 10.1142/s0218194022500681
+UR  - http://dx.doi.org/10.1142/s0218194022500681
+ER  - 
+
+TY  - JOUR
+AU  - Su, Chang
+AU  - Jiang, Qi
+AU  - Han, Yong
+AU  - Wang, Tao
+AU  - He, Qingchen
+TI  - Knowledge graph-driven decision support for manufacturing process: A graph neural network-based knowledge reasoning approach
+JO  - Advanced Engineering Informatics
+PY  - 2025
+VL  - 64
+SP  - 103098
+PB  - Elsevier BV
+DO  - 10.1016/j.aei.2024.103098
+UR  - http://dx.doi.org/10.1016/j.aei.2024.103098
+ER  - 
+
+TY  - CONF
+AU  - Wang, Yanan
+AU  - Yasunaga, Michihiro
+AU  - Ren, Hongyu
+AU  - Wada, Shinya
+AU  - Leskovec, Jure
+TI  - VQA-GNN: Reasoning with Multimodal Knowledge via Graph Neural Networks for Visual Question Answering
+JO  - 2023 IEEE/CVF International Conference on Computer Vision (ICCV)
+PY  - 2023
+SP  - 21525â€“21535
+PB  - IEEE
+DO  - 10.1109/iccv51070.2023.01973
+UR  - http://dx.doi.org/10.1109/iccv51070.2023.01973
+ER  - 
+
+TY  - JOUR
+AU  - Sriramulu, Abishek
+AU  - Fourrier, Nicolas
+AU  - Bergmeir, Christoph
+TI  - Adaptive dependency learning graph neural networks
+JO  - Information Sciences
+PY  - 2023
+VL  - 625
+SP  - 700â€“714
+PB  - Elsevier BV
+DO  - 10.1016/j.ins.2022.12.086
+UR  - http://dx.doi.org/10.1016/j.ins.2022.12.086
+ER  - 
+
+TY  - CONF
+AU  - Dong, Chenxi
+AU  - Yuan, Yimin
+AU  - Chen, Kan
+AU  - Cheng, Shupei
+AU  - Wen, Chujie
+TI  - How to Build an Adaptive AI Tutor for Any Course Using Knowledge Graph-Enhanced Retrieval-Augmented Generation (KG-RAG)
+JO  - 2025 14th International Conference on Educational and Information Technology (ICEIT)
+PY  - 2025
+SP  - 152â€“157
+PB  - IEEE
+DO  - 10.1109/iceit64364.2025.10975937
+UR  - http://dx.doi.org/10.1109/iceit64364.2025.10975937
+ER  - 
+
+TY  - JOUR
+AU  - Zhu, Danhao
+TI  - PRGNN: Modeling high-order proximity with relational graph neural network for knowledge graph completion
+JO  - Neurocomputing
+PY  - 2024
+VL  - 594
+SP  - 127857
+PB  - Elsevier BV
+DO  - 10.1016/j.neucom.2024.127857
+UR  - http://dx.doi.org/10.1016/j.neucom.2024.127857
+ER  - 
+
+TY  - CONF
+AU  - Jia, Chenghao
+AU  - Shen, Yongliang
+AU  - Tang, Yechun
+AU  - Sun, Lu
+AU  - Lu, Weiming
+TI  - Heterogeneous Graph Neural Networks for Concept Prerequisite Relation Learning in Educational Data
+JO  - Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies
+PY  - 2021
+SP  - 2036â€“2047
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2021.naacl-main.164
+UR  - http://dx.doi.org/10.18653/v1/2021.naacl-main.164
+ER  - 
+
+TY  - CONF
+AU  - Liu, Lihui
+TI  - HyperKGR: Knowledge Graph Reasoning in Hyperbolic Space with Graph Neural Network Encoding Symbolic Path
+JO  - Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing
+PY  - 2025
+SP  - 25188â€“25199
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.emnlp-main.1279
+UR  - http://dx.doi.org/10.18653/v1/2025.emnlp-main.1279
+ER  - 
+
+TY  - JOUR
+AU  - Ye, Nanjun
+TI  - Adaptive Learning Path Generation and Optimization for Big Data Courses: A Multimodal Knowledge Graph and Reinforcement Learning Approach
+JO  - Scientific Navigation
+PY  - 2025
+VL  - 1
+IS  - 1
+SP  - 3â€“17
+PB  - Scientific Navigation Publishing Limited
+DO  - 10.64376/tp3kwe32
+UR  - http://dx.doi.org/10.64376/tp3kwe32
+ER  - 
+
+TY  - JOUR
+AU  - Tang, Xin
+AU  - Liu, Kunjia
+AU  - Xu, Hao
+AU  - Xiao, Weidong
+AU  - Tan, Zhen
+TI  - Continual Pre-Training of Language Models for Concept Prerequisite Learning with Graph Neural Networks
+JO  - Mathematics
+PY  - 2023
+VL  - 11
+IS  - 12
+SP  - 2780
+PB  - MDPI AG
+DO  - 10.3390/math11122780
+UR  - http://dx.doi.org/10.3390/math11122780
+ER  - 
+
+TY  - CONF
+AU  - Mazumder, Debjani
+AU  - Paik, Jiaul H.
+AU  - Basu, Anupam
+TI  - A Graph Neural Network Model for Concept Prerequisite Relation Extraction
+JO  - Proceedings of the 32nd ACM International Conference on Information and Knowledge Management
+PY  - 2023
+SP  - 1787–1796
+PB  - ACM
+DO  - 10.1145/3583780.3614761
+UR  - http://dx.doi.org/10.1145/3583780.3614761
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Junhui
+AU  - Zan, Hongying
+AU  - Wu, Shuning
+AU  - Zhang, Kunli
+AU  - Huo, Jianwei
+TI  - Adaptive Graph Neural Network with Incremental Learning Mechanism for Knowledge Graph Reasoning
+JO  - Electronics
+PY  - 2024
+VL  - 13
+IS  - 14
+SP  - 2778
+PB  - MDPI AG
+DO  - 10.3390/electronics13142778
+UR  - http://dx.doi.org/10.3390/electronics13142778
+ER  - 
+
+TY  - CONF
+AU  - Xu, Liming
+AU  - Zhao, Zhibo
+AU  - Liang, Dingyang
+TI  - PreKGAT: Using Course Prerequisite Relation and Knowledge Graph Attention Network for Course Recommendation
+JO  - 2024 International Conference on Networking and Network Applications (NaNA)
+PY  - 2024
+SP  - 351â€“356
+PB  - IEEE
+DO  - 10.1109/nana63151.2024.00065
+UR  - http://dx.doi.org/10.1109/nana63151.2024.00065
+ER  - 
+
+TY  - CONF
+AU  - Hu, Fangru
+AU  - Kong, Xiangxu
+AU  - Song, Yichen
+AU  - Zhao, Yanchen
+AU  - Chen, Ji
+TI  - DynMLP-GNN : A Dynamic Sampling Graph Neural Network with Multi-Layer Perceptron for Knowledge Graph Reasoning
+JO  - 2024 4th International Conference on Artificial Intelligence, Robotics, and Communication (ICAIRC)
+PY  - 2024
+SP  - 1016â€“1020
+PB  - IEEE
+DO  - 10.1109/icairc64177.2024.10900080
+UR  - http://dx.doi.org/10.1109/icairc64177.2024.10900080
+ER  - 
+
+TY  - JOUR
+AU  - Ding, Ling
+AU  - Yu, Zhizhi
+AU  - Jin, Di
+AU  - Huang, Lei
+TI  - ARNS: Adaptive Relation-Aware Negative Sampling with Curriculum Learning for Inductive Knowledge Graph Completion
+JO  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2026
+VL  - 40
+IS  - 17
+SP  - 14657â€“14665
+PB  - Association for the Advancement of Artificial Intelligence (AAAI)
+DO  - 10.1609/aaai.v40i17.38484
+UR  - http://dx.doi.org/10.1609/aaai.v40i17.38484
+ER  - 
+
+TY  - JOUR
+AU  - Fang, Jie
+AU  - Wang, Yi
+TI  - GCL-KGE: Graph-guided curriculum learning for knowledge graph embedding
+JO  - Neurocomputing
+PY  - 2026
+VL  - 672
+SP  - 132821
+PB  - Elsevier BV
+DO  - 10.1016/j.neucom.2026.132821
+UR  - http://dx.doi.org/10.1016/j.neucom.2026.132821
+ER  - 
+
+TY  - CONF
+AU  - Bin, Qiu
+AU  - Zuhairi, Megat F.
+AU  - Morcos, Jacques
+AU  - Zhengqiu, Lu
+TI  - A Ontology Construction Method of Course Knowledge Graph Based on Dependency of Knowledge Points
+JO  - 2025 19th International Conference on Ubiquitous Information Management and Communication (IMCOM)
+PY  - 2025
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/imcom64595.2025.10857583
+UR  - http://dx.doi.org/10.1109/imcom64595.2025.10857583
+ER  - 
+
+TY  - CONF
+AU  - Li, Shan
+TI  - A PERSONALIZED COLLEGE ENGLISH LEARNING PATH RECOMMENDATION MODEL LEVERAGING KNOWLEDGE GRAPH AND ADAPTIVE LEARNING ALGORITHMS
+JO  - Proceedings of the 2025 2nd International Conference on Artificial Intelligence and Future Education
+PY  - 2025
+SP  - 670â€“673
+PB  - ACM
+DO  - 10.1145/3785987.3786098
+UR  - http://dx.doi.org/10.1145/3785987.3786098
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Changgang
+AU  - An, Jun
+AU  - Mu, Gang
+TI  - Power System Network Topology Identification Based on Knowledge Graph and Graph Neural Network
+JO  - Frontiers in Energy Research
+PY  - 2021
+VL  - 8
+PB  - Frontiers Media SA
+DO  - 10.3389/fenrg.2020.613331
+UR  - http://dx.doi.org/10.3389/fenrg.2020.613331
+ER  - 
+
+TY  - CONF
+AU  - Kong, Yajing
+AU  - Liu, Liu
+AU  - Wang, Jun
+AU  - Tao, Dacheng
+TI  - Adaptive Curriculum Learning
+JO  - 2021 IEEE/CVF International Conference on Computer Vision (ICCV)
+PY  - 2021
+SP  - 5047â€“5056
+PB  - IEEE
+DO  - 10.1109/iccv48922.2021.00502
+UR  - http://dx.doi.org/10.1109/iccv48922.2021.00502
+ER  - 
+
+TY  - JOUR
+AU  - Li, Sihao
+AU  - Wang, Jiali
+AU  - Xu, Zhao
+TI  - Automated compliance checking for BIM models based on Chinese-NLP and knowledge graph: an integrative conceptual framework
+JO  - Engineering, Construction and Architectural Management
+PY  - 2024
+VL  - 32
+IS  - 6
+SP  - 3832–3856
+PB  - Emerald
+DO  - 10.1108/ecam-10-2023-1037
+UR  - http://dx.doi.org/10.1108/ecam-10-2023-1037
+ER  - 
+
+TY  - CONF
+AU  - Abu-Rasheed, Hasan
+AU  - Jumbo, Constance
+AU  - Al Amin, Rashed
+AU  - Weber, Christian
+AU  - Wiese, Veit
+AU  - Obermaisser, Roman
+AU  - Fathi, Madjid
+TI  - LLM-Assisted Knowledge Graph Completion for Curriculum and Domain Modelling in Personalized Higher Education Recommendations
+JO  - 2025 IEEE Global Engineering Education Conference (EDUCON)
+PY  - 2025
+SP  - 1â€“5
+PB  - IEEE
+DO  - 10.1109/educon62633.2025.11016377
+UR  - http://dx.doi.org/10.1109/educon62633.2025.11016377
+ER  - 
+
+TY  - JOUR
+AU  - Hsu, Yi-Chu
+TI  - An Action Research in Critical Thinking Concept Designed Curriculum Based on Collaborative Learning for Engineering Ethics Course
+JO  - Sustainability
+PY  - 2021
+VL  - 13
+IS  - 5
+SP  - 2621
+PB  - MDPI AG
+DO  - 10.3390/su13052621
+UR  - http://dx.doi.org/10.3390/su13052621
+ER  - 
+
+TY  - JOUR
+AU  - Farjami, Elnaz
+AU  - Türker, Özlem Olgaç
+TI  - The Extraction of Prerequisite Criteria for Environmentally Certified Adaptive Reuse of Heritage Buildings
+JO  - Sustainability
+PY  - 2021
+VL  - 13
+IS  - 6
+SP  - 3536
+PB  - MDPI AG
+DO  - 10.3390/su13063536
+UR  - http://dx.doi.org/10.3390/su13063536
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Chunhong
+AU  - Zhang, Haoyang
+AU  - Zhang, Jieyu
+AU  - Zhang, Zhengling
+AU  - Yuan, Peiyan
+TI  - Design of a Learning Path Recommendation System Based on a Knowledge Graph
+JO  - International Journal of Information and Communication Technology Education
+PY  - 2023
+VL  - 19
+IS  - 1
+SP  - 1â€“18
+PB  - IGI Global Scientific Publishing
+DO  - 10.4018/ijicte.319962
+UR  - http://dx.doi.org/10.4018/ijicte.319962
+ER  - 
+
+TY  - JOUR
+AU  - Li, Yakun
+AU  - Hou, Lei
+AU  - Li, Dongmei
+AU  - Li, Juanzi
+TI  - HKGCL: Hierarchical graph contrastive learning for multi-domain recommendation over knowledge graph
+JO  - Expert Systems with Applications
+PY  - 2023
+VL  - 233
+SP  - 120963
+PB  - Elsevier BV
+DO  - 10.1016/j.eswa.2023.120963
+UR  - http://dx.doi.org/10.1016/j.eswa.2023.120963
+ER  - 
+
+TY  - JOUR
+AU  - Piriyapongpipat, Pattamaporn
+AU  - Goldin, Sally
+AU  - Ditcharoen, Nadh
+TI  - An alternative approach to ontology-based curriculum development in higher education
+JO  - Smart Learning Environments
+PY  - 2024
+VL  - 11
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1186/s40561-024-00307-8
+UR  - http://dx.doi.org/10.1186/s40561-024-00307-8
+ER  - 
+
+TY  - JOUR
+AU  - Dai, Yuhao
+AU  - Yan, Mengyu
+AU  - Li, Jinhai
+TI  - Granular concept-enhanced relational graph convolution networks for link prediction in knowledge graph
+JO  - Information Sciences
+PY  - 2025
+VL  - 694
+SP  - 121698
+PB  - Elsevier BV
+DO  - 10.1016/j.ins.2024.121698
+UR  - http://dx.doi.org/10.1016/j.ins.2024.121698
+ER  - 
+
+TY  - JOUR
+AU  - Yin, Hong
+AU  - Zhong, Jiang
+AU  - Li, Rongzhen
+AU  - Li, Xue
+TI  - Disentangled Relational Graph Neural Network with Contrastive Learning for knowledge graph completion
+JO  - Knowledge-Based Systems
+PY  - 2024
+VL  - 295
+SP  - 111828
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2024.111828
+UR  - http://dx.doi.org/10.1016/j.knosys.2024.111828
+ER  - 
+
+TY  - JOUR
+AU  - Li, Shanhao
+AU  - Yang, Bang
+AU  - Zou, Yuexian
+TI  - Adaptive Curriculum Learning for Video Captioning
+JO  - IEEE Access
+PY  - 2022
+VL  - 10
+SP  - 31751â€“31759
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/access.2022.3160451
+UR  - http://dx.doi.org/10.1109/access.2022.3160451
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Juntao
+AU  - Lan, Hai
+AU  - Yang, Xiandi
+AU  - Zhang, Shuaichao
+AU  - Song, Wei
+AU  - Peng, Zhiyong
+TI  - Weakly supervised setting for learning concept prerequisite relations using multi-head attention variational graph auto-encoders
+JO  - Knowledge-Based Systems
+PY  - 2022
+VL  - 247
+SP  - 108689
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2022.108689
+UR  - http://dx.doi.org/10.1016/j.knosys.2022.108689
+ER  - 
+
+TY  - CONF
+AU  - Stewart, Michael
+AU  - Liu, Wei
+TI  - Seq2KG: An End-to-End Neural Model for Domain Agnostic Knowledge Graph (not Text Graph) Construction from Text
+JO  - Proceedings of the Seventeenth International Conference on Principles of Knowledge Representation and Reasoning
+PY  - 2020
+SP  - 748â€“757
+PB  - International Joint Conferences on Artificial Intelligence Organization
+DO  - 10.24963/kr.2020/77
+UR  - http://dx.doi.org/10.24963/kr.2020/77
+ER  - 
+
+TY  - JOUR
+AU  - Arumugam, Chockalingam
+AU  - Nallaperumal, Krishnan
+TI  - EIAASG: Emotional Intensive Adaptive Aspect-Specific GCN for sentiment classification
+JO  - Knowledge-Based Systems
+PY  - 2023
+VL  - 260
+SP  - 110149
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2022.110149
+UR  - http://dx.doi.org/10.1016/j.knosys.2022.110149
+ER  - 
+
+TY  - JOUR
+AU  - Fan, Yunxia
+AU  - Tong, Mingwen
+AU  - Li, Duantengchuan
+TI  - Learning path recommendation based on forgetting factors and knowledge graph awareness
+JO  - Information Processing &amp; Management
+PY  - 2026
+VL  - 63
+IS  - 2
+SP  - 104393
+PB  - Elsevier BV
+DO  - 10.1016/j.ipm.2025.104393
+UR  - http://dx.doi.org/10.1016/j.ipm.2025.104393
+ER  - 
+
+TY  - JOUR
+AU  - Popryho, Yaroslav
+AU  - Pal, Debjit
+AU  - Partin-Vaisband, Inna
+TI  - NetVGE: Netwise Hardware Trojan Detection at RTL Using Variable Dependency and Knowledge Graph Embedding
+JO  - IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+PY  - 2025
+VL  - 44
+IS  - 12
+SP  - 4667â€“4678
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/tcad.2025.3569492
+UR  - http://dx.doi.org/10.1109/tcad.2025.3569492
+ER  - 
+
+TY  - JOUR
+AU  - Cai, Linqin
+AU  - Wang, Lingjun
+AU  - Yuan, Rongdi
+AU  - Lai, Tingjie
+TI  - Meta-Learning Based Dynamic Adaptive Relation Learning for Few-Shot Knowledge Graph Completion
+JO  - Big Data Research
+PY  - 2023
+VL  - 33
+SP  - 100394
+PB  - Elsevier BV
+DO  - 10.1016/j.bdr.2023.100394
+UR  - http://dx.doi.org/10.1016/j.bdr.2023.100394
+ER  - 
+
+TY  - JOUR
+AU  - Ding, Cangfeng
+AU  - Yan, Zhaoyao
+AU  - Ma, Lerong
+AU  - Cao, Bohao
+AU  - Cao, Lu
+TI  - AdaMGT: Molecular representation learning via adaptive mixture of GCN-Transformer
+JO  - Knowledge-Based Systems
+PY  - 2025
+VL  - 311
+SP  - 113131
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2025.113131
+UR  - http://dx.doi.org/10.1016/j.knosys.2025.113131
+ER  - 
+
+TY  - JOUR
+AU  - Zheng, Yaqian
+AU  - Wang, Deliang
+AU  - Xu, Yaping
+AU  - Li, Yanyan
+TI  - A Multigranularity Learning Path Recommendation Framework Based on Knowledge Graph and Improved Ant Colony Optimization Algorithm for E-Learning
+JO  - IEEE Transactions on Computational Social Systems
+PY  - 2025
+VL  - 12
+IS  - 2
+SP  - 586–607
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/tcss.2024.3488373
+UR  - http://dx.doi.org/10.1109/tcss.2024.3488373
+ER  - 
+
+TY  - CONF
+AU  - Nie, Kai
+AU  - Zeng, Kejun
+AU  - Meng, Qinghai
+TI  - Knowledge Reasoning Method for Military Decision Support Knowledge Graph Mixing Rule and Graph Neural Networks Learning together
+JO  - 2020 Chinese Automation Congress (CAC)
+PY  - 2020
+SP  - 4013â€“4018
+PB  - IEEE
+DO  - 10.1109/cac51589.2020.9327031
+UR  - http://dx.doi.org/10.1109/cac51589.2020.9327031
+ER  - 
+
+TY  - CONF
+AU  - Ngo, Huy
+AU  - Vo, Khanh
+AU  - Nguyen, Thu
+TI  - Personalized Learning Path Recommendations: Fusing Knowledge Graph Embedding, Sequence Mining, and Collaborative Filtering
+JO  - 2024 IEEE International Conference on Big Data (BigData)
+PY  - 2024
+SP  - 8145â€“8153
+PB  - IEEE
+DO  - 10.1109/bigdata62323.2024.10825001
+UR  - http://dx.doi.org/10.1109/bigdata62323.2024.10825001
+ER  - 
+
+TY  - JOUR
+AU  - Xia, Yuwei
+AU  - Zhang, Mengqi
+AU  - Liu, Qiang
+AU  - Wang, Liang
+AU  - Wu, Shu
+AU  - Zhang, Xiaoyu
+AU  - Wang, Liang
+TI  - MetaTKG++: Learning evolving factor enhanced meta-knowledge for temporal knowledge graph reasoning
+JO  - Pattern Recognition
+PY  - 2024
+VL  - 155
+SP  - 110629
+PB  - Elsevier BV
+DO  - 10.1016/j.patcog.2024.110629
+UR  - http://dx.doi.org/10.1016/j.patcog.2024.110629
+ER  - 
+
+TY  - CONF
+AU  - Du, Junliang
+AU  - Liu, Guiran
+AU  - Gao, Jia
+AU  - Liao, Xiaoxuan
+AU  - Hu, Jiacheng
+AU  - Wu, Linxiao
+TI  - Graph Neural Network-Based Entity Extraction and Relationship Reasoning in Complex Knowledge Graphs
+JO  - 2024 International Conference on Image Processing, Computer Vision and Machine Learning (ICICML)
+PY  - 2024
+SP  - 679â€“683
+PB  - IEEE
+DO  - 10.1109/icicml63543.2024.10958048
+UR  - http://dx.doi.org/10.1109/icicml63543.2024.10958048
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Kai
+AU  - Xu, Yuwei
+AU  - Luo, Siqiang
+TI  - TIGER: Training Inductive Graph Neural Network for Large-Scale Knowledge Graph Reasoning
+JO  - Proceedings of the VLDB Endowment
+PY  - 2024
+VL  - 17
+IS  - 10
+SP  - 2459â€“2472
+PB  - Association for Computing Machinery (ACM)
+DO  - 10.14778/3675034.3675039
+UR  - http://dx.doi.org/10.14778/3675034.3675039
+ER  - 
+
+TY  - JOUR
+AU  - Yue, Hongwei
+AU  - Lin, Hanhui
+AU  - Jin, Yingying
+AU  - Zhang, Hui
+AU  - Cai, Ken
+TI  - Opening Knowledge Graph Model Building of Artificial Intelligence Curriculum
+JO  - International Journal of Emerging Technologies in Learning (iJET)
+PY  - 2022
+VL  - 17
+IS  - 14
+SP  - 64â€“77
+PB  - International Association of Online Engineering (IAOE)
+DO  - 10.3991/ijet.v17i14.32613
+UR  - http://dx.doi.org/10.3991/ijet.v17i14.32613
+ER  - 
+
+TY  - JOUR
+AU  - Li, Yanjie
+AU  - Fayazi, Ali
+AU  - Zadeh, Hossein Ghayoumi
+TI  - Federated knowledge graph-based hybrid personalized curriculum recommendation for privacy-preserving physical education teaching systems
+JO  - Journal of Cloud Computing
+PY  - 2025
+VL  - 15
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1186/s13677-025-00812-2
+UR  - http://dx.doi.org/10.1186/s13677-025-00812-2
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Zihao
+AU  - Wang, Ying
+AU  - Ma, Fuyuan
+AU  - Yuan, Hao
+AU  - Wang, Xin
+TI  - GPL-GNN: Graph prompt learning for graph neural network
+JO  - Knowledge-Based Systems
+PY  - 2024
+VL  - 286
+SP  - 111391
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2024.111391
+UR  - http://dx.doi.org/10.1016/j.knosys.2024.111391
+ER  - 
+
+TY  - JOUR
+AU  - Alzetta, Chiara
+AU  - Torre, Ilaria
+AU  - Koceva, Frosina
+TI  - Annotation Protocol for Textbook Enrichment with Prerequisite Knowledge Graph
+JO  - Technology, Knowledge and Learning
+PY  - 2023
+VL  - 29
+IS  - 1
+SP  - 197â€“228
+PB  - Springer Science and Business Media LLC
+DO  - 10.1007/s10758-023-09682-6
+UR  - http://dx.doi.org/10.1007/s10758-023-09682-6
+ER  - 
+
+TY  - JOUR
+AU  - He, Mingsheng
+AU  - Zhu, Lin
+AU  - Bai, Luyi
+TI  - Learning entity-query dependency and query classification for temporal knowledge graph prediction
+JO  - Expert Systems with Applications
+PY  - 2025
+VL  - 285
+SP  - 128016
+PB  - Elsevier BV
+DO  - 10.1016/j.eswa.2025.128016
+UR  - http://dx.doi.org/10.1016/j.eswa.2025.128016
+ER  - 
+
+TY  - JOUR
+AU  - Meng, Bin
+AU  - Yang, Fan
+TI  - Design of Computer-Aided Instruction Model Based on Knowledge Graph Construction and Learning Path Recommendation
+JO  - International Journal of Web-Based Learning and Teaching Technologies
+PY  - 2025
+VL  - 20
+IS  - 1
+SP  - 1â€“16
+PB  - IGI Global Scientific Publishing
+DO  - 10.4018/ijwltt.366803
+UR  - http://dx.doi.org/10.4018/ijwltt.366803
+ER  - 
+
+TY  - CONF
+AU  - Dimitropoulos, Konstantinos
+AU  - Hatzilygeroudis, Ioannis
+TI  - An Ontology-Knowledge Graph Based Context Representation Scheme for Robotic Problems
+JO  - Proceedings of the 13th Hellenic Conference on Artificial Intelligence
+PY  - 2024
+SP  - 1â€“7
+PB  - ACM
+DO  - 10.1145/3688671.3688735
+UR  - http://dx.doi.org/10.1145/3688671.3688735
+ER  - 
+
+TY  - CONF
+AU  - Romanova, Alex
+TI  - Enhancing NLP through GNN-Driven Knowledge Graph Rewiring and Document Classification
+JO  - 2024 35th Conference of Open Innovations Association (FRUCT)
+PY  - 2024
+SP  - 579â€“587
+PB  - IEEE
+DO  - 10.23919/fruct61870.2024.10516410
+UR  - http://dx.doi.org/10.23919/fruct61870.2024.10516410
+ER  - 
+
+TY  - CONF
+AU  - Sun, Jingwen
+AU  - He, Yu
+AU  - Xu, Yiyu
+AU  - Sun, Jingwei
+AU  - Sun, Guangzhong
+TI  - A Learning-path based Supervised Method for Concept Prerequisite Relations Extraction in Educational Data
+JO  - Proceedings of the 33rd ACM International Conference on Information and Knowledge Management
+PY  - 2024
+SP  - 2168–2177
+PB  - ACM
+DO  - 10.1145/3627673.3679597
+UR  - http://dx.doi.org/10.1145/3627673.3679597
+ER  - 
+
+TY  - JOUR
+AU  - Du, Enjun
+AU  - Liu, Siyi
+AU  - Zhang, Yongqi
+TI  - GraphOracle: Efficient Fully-Inductive Knowledge Graph Reasoning via Relation-Dependency Graphs
+JO  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2026
+VL  - 40
+IS  - 23
+SP  - 19055â€“19063
+PB  - Association for the Advancement of Artificial Intelligence (AAAI)
+DO  - 10.1609/aaai.v40i23.38978
+UR  - http://dx.doi.org/10.1609/aaai.v40i23.38978
+ER  - 
+
+TY  - JOUR
+AU  - Muniraja, Pasupuleti
+AU  - Satapathy, Shashank Mouli
+TI  - KGERA: knowledge graph enhanced reasoning architecture for recommendation systems
+JO  - Scientific Reports
+PY  - 2026
+VL  - 16
+IS  - 1
+PB  - Springer Science and Business Media LLC
+DO  - 10.1038/s41598-026-42865-6
+UR  - http://dx.doi.org/10.1038/s41598-026-42865-6
+ER  - 
+
+TY  - CONF
+AU  - Zhao, Shanguo
+TI  - Personalized Learning Path Recommendation Strategy Based on Subject Knowledge Graph
+JO  - Proceedings of the 2024 3rd International Conference on Artificial Intelligence and Education
+PY  - 2024
+SP  - 398â€“402
+PB  - ACM
+DO  - 10.1145/3722237.3722306
+UR  - http://dx.doi.org/10.1145/3722237.3722306
+ER  - 
+
+TY  - CONF
+AU  - Xiao, Wei
+AU  - Liu, Yu
+AU  - Li, XiangLong
+AU  - Gao, Feng
+AU  - Gu, JinGuang
+TI  - TKG-RAG: A Retrieval-Augmented Generation Framework with Text-chunk Knowledge Graph
+JO  - 2024 25th International Arab Conference on Information Technology (ACIT)
+PY  - 2024
+SP  - 1â€“9
+PB  - IEEE
+DO  - 10.1109/acit62805.2024.10877117
+UR  - http://dx.doi.org/10.1109/acit62805.2024.10877117
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Feng
+AU  - Wu, Mingbo
+AU  - Liu, Yitong
+TI  - A Novel Personalized Learning Path Mining Based on Steiner Tree and Knowledge Graph
+JO  - Procedia Computer Science
+PY  - 2024
+VL  - 242
+SP  - 305â€“312
+PB  - Elsevier BV
+DO  - 10.1016/j.procs.2024.08.229
+UR  - http://dx.doi.org/10.1016/j.procs.2024.08.229
+ER  - 
+
+TY  - CONF
+AU  - Zhang, Canlin
+AU  - Hsu, Chun-Nan
+AU  - Katsis, Yannis
+AU  - Kim, Ho-Cheol
+AU  - Vazquez-Baeza, Yoshiki
+TI  - Theoretical Rule-based Knowledge Graph Reasoning by Connectivity Dependency Discovery
+JO  - 2022 International Joint Conference on Neural Networks (IJCNN)
+PY  - 2022
+SP  - 1â€“9
+PB  - IEEE
+DO  - 10.1109/ijcnn55064.2022.9891938
+UR  - http://dx.doi.org/10.1109/ijcnn55064.2022.9891938
+ER  - 
+
+TY  - JOUR
+AU  - Huda, Irkham
+AU  - Wibowo, Moh Edi
+AU  - Pulungan, Reza
+TI  - Hybrid graph structure learning for improving semantic dependency parsing with robust graph neural networks
+JO  - Neurocomputing
+PY  - 2025
+VL  - 646
+SP  - 130482
+PB  - Elsevier BV
+DO  - 10.1016/j.neucom.2025.130482
+UR  - http://dx.doi.org/10.1016/j.neucom.2025.130482
+ER  - 
+
+TY  - JOUR
+AU  - Yang, Hai-Long
+AU  - Zhou, Yin-Feng
+AU  - Li, Jin-Jin
+AU  - Ding, Weiping
+TI  - A concept fringe-based concept-cognitive learning method in skill context
+JO  - Knowledge-Based Systems
+PY  - 2024
+VL  - 305
+SP  - 112618
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2024.112618
+UR  - http://dx.doi.org/10.1016/j.knosys.2024.112618
+ER  - 
+
+TY  - JOUR
+AU  - Petchhan, Jirayu
+AU  - Su, Shun-Feng
+TI  - Advances in inter-edge transfer learning with self-curriculum-labeling adaptive learning and lightweight attention
+JO  - Computers and Electrical Engineering
+PY  - 2024
+VL  - 116
+SP  - 109201
+PB  - Elsevier BV
+DO  - 10.1016/j.compeleceng.2024.109201
+UR  - http://dx.doi.org/10.1016/j.compeleceng.2024.109201
+ER  - 
+
+TY  - JOUR
+AU  - Zhu, Hongqiang
+TI  - A graph neural network-enhanced knowledge graph framework for intelligent analysis of policing cases
+JO  - Mathematical Biosciences and Engineering
+PY  - 2023
+VL  - 20
+IS  - 7
+SP  - 11585â€“11604
+PB  - American Institute of Mathematical Sciences (AIMS)
+DO  - 10.3934/mbe.2023514
+UR  - http://dx.doi.org/10.3934/mbe.2023514
+ER  - 
+
+TY  - CONF
+AU  - Pei, Pei
+AU  - Xuejing, Ding
+AU  - Deqing, Zhang
+TI  - Construction of Curriculum Knowledge Map based on Ontology
+JO  - Proceedings of the 2020 2nd International Conference on Robotics, Intelligent Control and Artificial Intelligence
+PY  - 2020
+SP  - 259â€“265
+PB  - ACM
+DO  - 10.1145/3438872.3439091
+UR  - http://dx.doi.org/10.1145/3438872.3439091
+ER  - 
+
+TY  - CONF
+AU  - Tang, Ling
+AU  - Tang, Jinguo
+AU  - Tang, Yi
+TI  - Exploration of the Construction Mode of Industry-education Integrated Curriculum System Based on Knowledge Graph
+JO  - 2024 14th International Conference on Information Technology in Medicine and Education (ITME)
+PY  - 2024
+SP  - 1186â€“1190
+PB  - IEEE
+DO  - 10.1109/itme63426.2024.00236
+UR  - http://dx.doi.org/10.1109/itme63426.2024.00236
+ER  - 
+
+TY  - CONF
+AU  - Cheng, Yujuan
+TI  - A Learning Path Recommendation Method for Knowledge Graph of Professional Courses
+JO  - 2022 IEEE 22nd International Conference on Software Quality, Reliability, and Security Companion (QRS-C)
+PY  - 2022
+SP  - 469â€“476
+PB  - IEEE
+DO  - 10.1109/qrs-c57518.2022.00076
+UR  - http://dx.doi.org/10.1109/qrs-c57518.2022.00076
+ER  - 
+
+TY  - JOUR
+AU  - Tian, Xin
+AU  - Meng, Yuan
+TI  - Relgraph: A Multi-Relational Graph Neural Network Framework for Knowledge Graph Reasoning Based on Relation Graph
+JO  - Applied Sciences
+PY  - 2024
+VL  - 14
+IS  - 7
+SP  - 3122
+PB  - MDPI AG
+DO  - 10.3390/app14073122
+UR  - http://dx.doi.org/10.3390/app14073122
+ER  - 
+
+TY  - CONF
+AU  - Yuan, Xu
+AU  - Ning, Liangbo
+AU  - Ye, Qingqing
+AU  - Fan, Wenqi
+AU  - Li, Qing
+TI  - mKG-RAG: Leveraging Multimodal Knowledge Graphs in Retrieval-Augmented Generation for Knowledge-intensive VQA
+JO  - Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval
+PY  - 2026
+SP  - 2274â€“2285
+PB  - ACM
+DO  - 10.1145/3805712.3809680
+UR  - http://dx.doi.org/10.1145/3805712.3809680
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Miao
+AU  - Wang, Jiawei
+AU  - Xiao, Kui
+AU  - Wang, Shihui
+AU  - Zhang, Yan
+AU  - Chen, Hao
+AU  - Li, Zhifei
+TI  - Learning Concept Prerequisite Relation via Global Knowledge Relation Optimization
+JO  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2025
+VL  - 39
+IS  - 2
+SP  - 1638â€“1646
+PB  - Association for the Advancement of Artificial Intelligence (AAAI)
+DO  - 10.1609/aaai.v39i2.32156
+UR  - http://dx.doi.org/10.1609/aaai.v39i2.32156
+ER  - 
+
+TY  - CONF
+AU  - Chen, Qi
+AU  - Ni, Lin
+TI  - TCM MLKG-RAG: Traditional Chinese Medicine Intelligent Diagnosis Based on Multi-Layer Knowledge Graph Retrieval-Augmented Generation
+JO  - 2024 4th International Conference on Electronic Information Engineering and Computer Communication (EIECC)
+PY  - 2024
+SP  - 958â€“962
+PB  - IEEE
+DO  - 10.1109/eiecc64539.2024.10929529
+UR  - http://dx.doi.org/10.1109/eiecc64539.2024.10929529
+ER  - 
+
+TY  - JOUR
+AU  - Wei, Lina
+AU  - Zhu, Xingtu
+TI  - Semantic Recommendation Model via Fusing Knowledge Graph and Formal Concept Analysis
+JO  - IEEE Access
+PY  - 2023
+VL  - 11
+SP  - 62337â€“62347
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/access.2023.3287778
+UR  - http://dx.doi.org/10.1109/access.2023.3287778
+ER  - 
+
+TY  - CONF
+AU  - Liu, Yi-yang
+AU  - Chen, Dong-da
+AU  - Fu, Yu-kai
+AU  - Bai, Hong-fei
+AU  - Cui, Hao
+AU  - Peng, Rui-fei
+TI  - Process Knowledge Graph Reasoning Based on Graph Neural Network
+JO  - 2025 37th Chinese Control and Decision Conference (CCDC)
+PY  - 2025
+SP  - 161â€“165
+PB  - IEEE
+DO  - 10.1109/ccdc65474.2025.11090305
+UR  - http://dx.doi.org/10.1109/ccdc65474.2025.11090305
+ER  - 
+
+TY  - CONF
+AU  - Hu, Xinying
+AU  - He, Yu
+AU  - Sun, Guangzhong
+TI  - Active Learning for Concept Prerequisite Learning in Wikipedia
+JO  - 2021 13th International Conference on Machine Learning and Computing
+PY  - 2021
+SP  - 582â€“587
+PB  - ACM
+DO  - 10.1145/3457682.3457771
+UR  - http://dx.doi.org/10.1145/3457682.3457771
+ER  - 
+
+TY  - JOUR
+AU  - Gu, Qianyi
+TI  - Personalized Learning Path Recommendation based on Knowledge Graph
+JO  - Transactions on Social Science, Education and Humanities Research
+PY  - 2024
+VL  - 8
+IS  - 1
+SP  - 11â€“15
+PB  - Warwick Evans Publishing
+DO  - 10.62051/4r1y9131
+UR  - http://dx.doi.org/10.62051/4r1y9131
+ER  - 
+
+TY  - CONF
+AU  - Zhang, Bin
+AU  - Li, Jiayin
+AU  - Dai, Yuanfei
+TI  - Distilling Knowledge Based on Curriculum Learning for Temporal Knowledge Graph Embeddings
+JO  - Proceedings of the 33rd ACM International Conference on Information and Knowledge Management
+PY  - 2024
+SP  - 4248–4252
+PB  - ACM
+DO  - 10.1145/3627673.3679896
+UR  - http://dx.doi.org/10.1145/3627673.3679896
+ER  - 
+
+TY  - CONF
+AU  - Liu, Qingqing
+AU  - Wang, Zhiguo
+AU  - Yang, Qiping
+TI  - KGBL: A Study on the Design of a Knowledge Graph-based Blended Learning Framework
+JO  - Proceedings of the 2nd International Conference on Educational Knowledge and Informatization
+PY  - 2024
+SP  - 343â€“350
+PB  - ACM
+DO  - 10.1145/3691720.3691779
+UR  - http://dx.doi.org/10.1145/3691720.3691779
+ER  - 
+
+TY  - CONF
+AU  - Yu, Bei
+TI  - Visual analysis of English curriculum research based on knowledge graph
+JO  - 2021 IEEE International Conference on Computer Science, Electronic Information Engineering and Intelligent Control Technology (CEI)
+PY  - 2021
+SP  - 592â€“595
+PB  - IEEE
+DO  - 10.1109/cei52496.2021.9574599
+UR  - http://dx.doi.org/10.1109/cei52496.2021.9574599
+ER  - 
+
+TY  - JOUR
+AU  - Lualhati, Genalyn Panganiban
+TI  - Enhancing Educational Programme Quality in Higher Education through Adaptive Curriculum Leadership in the Digital Era
+JO  - Journal of Learning for Development
+PY  - 2026
+VL  - 13
+IS  - 1
+SP  - 162â€“174
+PB  - Commonwealth of Learning
+DO  - 10.56059/jl4d.v13i1.1912
+UR  - http://dx.doi.org/10.56059/jl4d.v13i1.1912
+ER  - 
+
+TY  - CONF
+AU  - Chen, Yixin
+AU  - Li, Qingnan
+AU  - Hu, Xi
+TI  - A 3D Object Tracking Method Based on Graph Neural Network and Spatio-Temporal Dependency Knowledge
+JO  - 2023 IEEE 3rd International Conference on Electronic Technology, Communication and Information (ICETCI)
+PY  - 2023
+SP  - 398â€“402
+PB  - IEEE
+DO  - 10.1109/icetci57876.2023.10176584
+UR  - http://dx.doi.org/10.1109/icetci57876.2023.10176584
+ER  - 
+
+TY  - CONF
+AU  - Romanova, Alex
+TI  - Rewiring Knowledge Graphs by Graph Neural Network Link Predictions
+JO  - Proceedings of the 15th International Conference on Agents and Artificial Intelligence
+PY  - 2023
+SP  - 149â€“156
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0011664400003393
+UR  - http://dx.doi.org/10.5220/0011664400003393
+ER  - 
+
+TY  - JOUR
+AU  - Widyaningrum, Dewi
+AU  - Utaminingsih, Sri
+AU  - Santoso
+TI  - HOTS - based scientific learning to increase the comprehension concept and science students skill
+JO  - Journal of Physics: Conference Series
+PY  - 2021
+VL  - 1823
+IS  - 1
+SP  - 012092
+PB  - IOP Publishing
+DO  - 10.1088/1742-6596/1823/1/012092
+UR  - http://dx.doi.org/10.1088/1742-6596/1823/1/012092
+ER  - 
+
+TY  - JOUR
+AU  - Ren, Jia
+AU  - Wang, Xiao
+TI  - Knowledge graph-based design of digital-intelligent curriculum modules and teaching reform in auditing
+JO  - Frontiers in Education
+PY  - 2026
+VL  - 11
+PB  - Frontiers Media SA
+DO  - 10.3389/feduc.2026.1757383
+UR  - http://dx.doi.org/10.3389/feduc.2026.1757383
+ER  - 
+
+TY  - CONF
+AU  - Ham, Seunghoon
+AU  - Lee, Kangbae
+AU  - Park, Sungho
+AU  - Kang, Jisu
+AU  - Hwang, Hyeonji
+TI  - Design and Implementation of a Semiconductor Supply Chain Knowledge Graph for Developing a GraphRAG-Based Question Answering Model
+JO  - Proceedings of the 59th Hawaii International Conference on System Sciences
+PY  - 2026
+PB  - Hawaii International Conference on System Sciences
+DO  - 10.24251/hicss.2026.577
+UR  - http://dx.doi.org/10.24251/hicss.2026.577
+ER  - 
+
+TY  - CONF
+AU  - Dong, Jian
+AU  - Huang, Kailin
+AU  - Deng, Dongmei
+TI  - Construction and Empirical Research of a Personalized Learning Path Recommendation Model for “Pharmaceutical E-Commerce” -- A Multi-Objective Optimization Approach Based on Knowledge Graph and Improved Genetic Algorithm
+JO  - Proceedings of the 2026 International Conference on Human-Computer Interaction, Neural Networks and Deep Learning
+PY  - 2026
+SP  - 105–109
+PB  - ACM
+DO  - 10.1145/3795892.3795908
+UR  - http://dx.doi.org/10.1145/3795892.3795908
+ER  - 
+
+TY  - JOUR
+AU  - Lu, Haoli
+AU  - Li, Xiancui
+TI  - Chinese language curriculum resources pushing method based on knowledge graph and similarity algorithm
+JO  - International Journal of Continuing Engineering Education and Life-Long Learning
+PY  - 2025
+VL  - 35
+IS  - 1/2
+SP  - 77â€“94
+PB  - Inderscience Publishers
+DO  - 10.1504/ijceell.2025.143804
+UR  - http://dx.doi.org/10.1504/ijceell.2025.143804
+ER  - 
+
+TY  - CONF
+AU  - Li, Nan
+TI  - Application of Knowledge Graph-Based Personalized Learning Path Recommendation in Management Courses Within Blended Learning Environments
+JO  - 2025 6th International Conference on Modern Education and Information Management (ICMEIM)
+PY  - 2025
+SP  - 73â€“77
+PB  - IEEE
+DO  - 10.1109/icmeim66684.2025.11307103
+UR  - http://dx.doi.org/10.1109/icmeim66684.2025.11307103
+ER  - 
+
+TY  - CONF
+AU  - Chen, Muchao
+AU  - Huang, Junkai
+AU  - Chen, Weike
+TI  - Big Data-Driven Personalized Learning Path Recommendation via Knowledge Graph and Multi-Source Educational Data Fusion
+JO  - Proceedings of the 2025 3rd International Conference on Information Education and Artificial Intelligence
+PY  - 2025
+SP  - 675â€“679
+PB  - ACM
+DO  - 10.1145/3799457.3799568
+UR  - http://dx.doi.org/10.1145/3799457.3799568
+ER  - 
+
+TY  - CONF
+AU  - Zhang, Xinyue
+TI  - Adaptive Curriculum Meta-Learning with Multimodal Graph Transformer for Personalized Recommendation of English Teaching Resources
+JO  - 2025 International Conference on Communication, Computer, and Information Technology (IC3IT)
+PY  - 2025
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/ic3it66137.2025.11340891
+UR  - http://dx.doi.org/10.1109/ic3it66137.2025.11340891
+ER  - 
+
+TY  - CONF
+AU  - Li, Sigeng
+AU  - Xiao, Yifei
+AU  - Li, JinCheng
+AU  - Li, Yuan
+TI  - Automatic Construction System for Curriculum Knowledge Graphs Based on Large Language Models LLM-Based Curriculum Map Construction
+JO  - Proceedings of the 2025 2nd International Conference on Artificial Intelligence and Future Education
+PY  - 2025
+SP  - 252â€“257
+PB  - ACM
+DO  - 10.1145/3785987.3786028
+UR  - http://dx.doi.org/10.1145/3785987.3786028
+ER  - 
+
+TY  - CONF
+AU  - Huang, Hui
+AU  - Yang, Xianmin
+TI  - Research and Implementation of Geography Curriculum Resource Construction Method Based on Knowledge Graph Technology
+JO  - 2024 14th International Conference on Information Technology in Medicine and Education (ITME)
+PY  - 2024
+SP  - 804â€“808
+PB  - IEEE
+DO  - 10.1109/itme63426.2024.00162
+UR  - http://dx.doi.org/10.1109/itme63426.2024.00162
+ER  - 
+
+TY  - CONF
+AU  - Liang, Zheng
+AU  - Zhang, Wenxiang
+TI  - Exploration of the Construction of Curriculum System Based on Knowledge Graph
+JO  - 2024 5th International Conference on Information Science and Education (ICISE-IE)
+PY  - 2024
+SP  - 115â€“118
+PB  - IEEE
+DO  - 10.1109/icise-ie64355.2024.11025427
+UR  - http://dx.doi.org/10.1109/icise-ie64355.2024.11025427
+ER  - 
+
+TY  - CONF
+AU  - Tian, Yunsen
+AU  - Zhao, Zhen
+TI  - Temporal Knowledge Graph Completion Based on Temporal Dependency and Commonsense Guidance
+JO  - 2024 5th International Conference on Artificial Intelligence and Computer Engineering (ICAICE)
+PY  - 2024
+SP  - 192â€“196
+PB  - IEEE
+DO  - 10.1109/icaice63571.2024.10864350
+UR  - http://dx.doi.org/10.1109/icaice63571.2024.10864350
+ER  - 
+
+TY  - CONF
+AU  - Guo, Yancheng
+TI  - Construction of Adaptive Evaluation Model of Educational Knowledge Structure Integrating Knowledge Graph and Convolutional Neural Network
+JO  - 2024 5th International Conference on Information Science and Education (ICISE-IE)
+PY  - 2024
+SP  - 78â€“83
+PB  - IEEE
+DO  - 10.1109/icise-ie64355.2024.11025500
+UR  - http://dx.doi.org/10.1109/icise-ie64355.2024.11025500
+ER  - 
+
+TY  - CONF
+AU  - Guo, Yibo
+AU  - Huang, Yang
+TI  - Spectrum Quality Cognition Driven by GCN-Based with Knowledge Graph Embedding and Knowledge Transfer
+JO  - 2024 IEEE/CIC International Conference on Communications in China (ICCC)
+PY  - 2024
+SP  - 1639â€“1644
+PB  - IEEE
+DO  - 10.1109/iccc62479.2024.10681968
+UR  - http://dx.doi.org/10.1109/iccc62479.2024.10681968
+ER  - 
+
+TY  - CONF
+AU  - Kalathil, Sreejith
+AU  - Li, Tian
+AU  - Dong, Hang
+AU  - Liang, Huizhi
+TI  - HTEKG: A Human-Trait-Enhanced Literary Knowledge Graph with Language Model Evaluation
+JO  - Proceedings of the 16th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management
+PY  - 2024
+SP  - 207â€“215
+PB  - SCITEPRESS - Science and Technology Publications
+DO  - 10.5220/0013013600003838
+UR  - http://dx.doi.org/10.5220/0013013600003838
+ER  - 
+
+TY  - CONF
+AU  - Kakad, Shital
+AU  - Dhage, Sudhir
+TI  - Ontology Construction and Knowledge Graph for Cross Domain Unstructured Text
+JO  - 2022 2nd Asian Conference on Innovation in Technology (ASIANCON)
+PY  - 2022
+SP  - 1â€“4
+PB  - IEEE
+DO  - 10.1109/asiancon55314.2022.9908942
+UR  - http://dx.doi.org/10.1109/asiancon55314.2022.9908942
+ER  - 
+
+TY  - JOUR
+AU  - Khalid, Laila
+AU  - Gong, Wei
+TI  - FABRIC: Fashion adaptive Bi-level representation with imbalance-aware curriculum learning
+JO  - Expert Systems with Applications
+PY  - 2026
+VL  - 308
+SP  - 131161
+PB  - Elsevier BV
+DO  - 10.1016/j.eswa.2026.131161
+UR  - http://dx.doi.org/10.1016/j.eswa.2026.131161
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Zhe
+AU  - Ma, Suxue
+AU  - Wang, Kewen
+AU  - Zhuang, Zhiqiang
+TI  - Rule-Guided Graph Neural Networks for Explainable Knowledge Graph Reasoning
+JO  - Proceedings of the AAAI Conference on Artificial Intelligence
+PY  - 2025
+VL  - 39
+IS  - 12
+SP  - 12784â€“12791
+PB  - Association for the Advancement of Artificial Intelligence (AAAI)
+DO  - 10.1609/aaai.v39i12.33394
+UR  - http://dx.doi.org/10.1609/aaai.v39i12.33394
+ER  - 
+
+TY  - CONF
+AU  - Sridevi, B
+AU  - Immanuel, G
+AU  - S.Durga
+AU  - Musunoori, Sankar
+AU  - Parween, Shagufta
+AU  - Bala, B Kiran
+TI  - Adaptive English Learning System Using Reinforcement Learning for Curriculum Personalization
+JO  - 2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity
+PY  - 2025
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/isssc66652.2025.11388868
+UR  - http://dx.doi.org/10.1109/isssc66652.2025.11388868
+ER  - 
+
+TY  - CONF
+AU  - Kilaru, Mrudula
+AU  - Surya, S.
+AU  - Sindhu Boianapalli, Mrs.
+AU  - Vijaya Kumar, S.
+AU  - Mamta Thakur, Dr.
+AU  - Kalyan Chakravarthi, M.
+TI  - Adaptive Learning Systems: Integrating IoT Sensors with Machine Learning for Dynamic Curriculum Adjustment
+JO  - 2025 International Conference on Pervasive Computational Technologies (ICPCT)
+PY  - 2025
+SP  - 900â€“905
+PB  - IEEE
+DO  - 10.1109/icpct64145.2025.10939112
+UR  - http://dx.doi.org/10.1109/icpct64145.2025.10939112
+ER  - 
+
+TY  - CONF
+AU  - Emara, Salma
+AU  - Liu, Daniel
+AU  - Wang, Fei
+AU  - Li, Baochun
+TI  - Cascade: Enhancing Reinforcement Learning with Curriculum Federated Learning and Interference Avoidance — A Case Study in Adaptive Bitrate Selection
+JO  - IEEE INFOCOM 2024 - IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+PY  - 2024
+SP  - 01–06
+PB  - IEEE
+DO  - 10.1109/infocomwkshps61880.2024.10620892
+UR  - http://dx.doi.org/10.1109/infocomwkshps61880.2024.10620892
+ER  - 
+
+TY  - CONF
+AU  - Ge, Yixuan
+AU  - Yu, Qing
+AU  - Wang, Zuohua
+TI  - SKRAG: Sampling on Knowledge Graph for Recommendation with Relational Path-aware Graph Neural Network
+JO  - 2023 26th International Conference on Computer Supported Cooperative Work in Design (CSCWD)
+PY  - 2023
+SP  - 213â€“218
+PB  - IEEE
+DO  - 10.1109/cscwd57460.2023.10152555
+UR  - http://dx.doi.org/10.1109/cscwd57460.2023.10152555
+ER  - 
+
+TY  - CONF
+AU  - Zhao, Yang
+AU  - Qin, Hua
+AU  - Zhenyu, Wang
+AU  - Zhu, Changxi
+AU  - Wang, Shihan
+TI  - A Versatile Adaptive Curriculum Learning Framework for Task-oriented Dialogue Policy Learning
+JO  - Findings of the Association for Computational Linguistics: NAACL 2022
+PY  - 2022
+SP  - 711â€“723
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2022.findings-naacl.54
+UR  - http://dx.doi.org/10.18653/v1/2022.findings-naacl.54
+ER  - 
+
+TY  - JOUR
+AU  - Lestari, Agustin Puji
+TI  - Didactical Design of Mathematical Communication Skill For Comparing And Sorting Of Fractions Concept By Contextual Teaching And Learning
+JO  - Social, Humanities, and Educational Studies (SHEs): Conference Series
+PY  - 2021
+VL  - 3
+IS  - 4
+SP  - 276
+PB  - Universitas Sebelas Maret
+DO  - 10.20961/shes.v3i4.53344
+UR  - http://dx.doi.org/10.20961/shes.v3i4.53344
+ER  - 
+
+TY  - JOUR
+AU  - Kashish, Gupta
+AU  - Homayoun, Najjaran
+TI  - Curriculum-Based Deep Reinforcement Learning for Adaptive Robotics: A Mini-Review
+JO  - International Journal of Robotic Engineering
+PY  - 2021
+VL  - 6
+IS  - 1
+PB  - VIBGYOR ePress
+DO  - 10.35840/2631-5106/4131
+UR  - http://dx.doi.org/10.35840/2631-5106/4131
+ER  - 
+
+TY  - CONF
+AU  - Gao, Ning
+TI  - Design Foundation Teaching Knowledge Graph Construction and Concept Dependency Mining Using Graph Convolutional Network
+JO  - Proceedings of the 2nd International Conference on Artificial Intelligence, Virtual Reality and Interaction Design
+PY  - 2026
+SP  - 1586â€“1592
+PB  - ACM
+DO  - 10.1145/3820915.3821160
+UR  - http://dx.doi.org/10.1145/3820915.3821160
+ER  - 
+
+TY  - CONF
+AU  - Liu, Yufan
+AU  - Ye, Yuxiang
+AU  - Wang, Yukang
+TI  - Personalized Learning Path Recommendation in Mechanical Design Via Knowledge Graph Embedding and Prerequisite Reasoning
+JO  - 2026 IEEE 8th International Conference on Communications, Information System and Computer Engineering (CISCE)
+PY  - 2026
+SP  - 1180â€“1184
+PB  - IEEE
+DO  - 10.1109/cisce69494.2026.11504755
+UR  - http://dx.doi.org/10.1109/cisce69494.2026.11504755
+ER  - 
+
+TY  - CONF
+AU  - Mohamed, Bouizerguane
+AU  - Mohamed, Lachgar
+TI  - A Review of Knowledge Graph-Driven Adaptive Learning and Learning Path Recommendation
+JO  - 2026 IEEE 13th International Symposium on Signal, Image, Video and Communications (ISIVC)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/isivc69944.2026.11574098
+UR  - http://dx.doi.org/10.1109/isivc69944.2026.11574098
+ER  - 
+
+TY  - CONF
+AU  - Wang, Man
+TI  - Research on Adaptive Learning Path Recommendation Model Integrating Multimodal Signal Perception and Knowledge Graph
+JO  - 2026 6th Asia-Pacific Conference on Communications Technology and Computer Science (ACCTCS)
+PY  - 2026
+SP  - 77â€“82
+PB  - IEEE
+DO  - 10.23919/acctcscps00012.2026.00019
+UR  - http://dx.doi.org/10.23919/acctcscps00012.2026.00019
+ER  - 
+
+TY  - CONF
+AU  - Zheng, Yibo
+AU  - He, Jiarong
+AU  - Zhu, Bingqing
+AU  - Zhao, Ziwen
+AU  - Zhu, Libing
+TI  - Knowledge Graph-Enhanced Adaptive Learning Path Recommendation Method Based on Deep Reinforcement Learning
+JO  - Proceedings of the 2026 International Conference on Smart Education and Data Mining
+PY  - 2026
+SP  - 1â€“7
+PB  - ACM
+DO  - 10.1145/3838921.3838922
+UR  - http://dx.doi.org/10.1145/3838921.3838922
+ER  - 
+
+TY  - CONF
+AU  - Ma, Bo
+AU  - Liu, LuYao
+AU  - Zhang, Xin
+AU  - Li, Din
+AU  - Li, Hang
+TI  - Enhancing GNN-RAG with Adaptive Subgraph Optimization and Bidirectional Feedback for Robust Knowledge Graph Question Answering
+JO  - 2026 International Joint Conference on Neural Networks (IJCNN)
+PY  - 2026
+SP  - 1â€“6
+PB  - IEEE
+DO  - 10.1109/ijcnn69854.2026.11729467
+UR  - http://dx.doi.org/10.1109/ijcnn69854.2026.11729467
+ER  - 
+
+TY  - CONF
+AU  - Pappacoda, Gianmarco
+AU  - Torroni, Paolo
+TI  - LMKG: a flexible method for ontology-aware Knowledge Graph Extraction from text
+JO  - Proceedings of the 11th Workshop on Automated Knowledge Base Construction (AKBC 2026)
+PY  - 2026
+SP  - 334â€“342
+PB  - Association for Computational Linguistics
+DO  - 10.18653/2026.akbc-1.23
+UR  - http://dx.doi.org/10.18653/2026.akbc-1.23
+ER  - 
+
+TY  - CONF
+AU  - Zhu, Xiaolin
+TI  - KG-LECR-IMS: a knowledge graph-driven intelligent management system for labor education curriculum resources in universities
+JO  - International Conference on Algorithms, Image Processing, and Deep Learning (AIPDL 2025)
+PY  - 2025
+SP  - 67
+PB  - SPIE
+DO  - 10.1117/12.3083188
+UR  - http://dx.doi.org/10.1117/12.3083188
+ER  - 
+
+TY  - CONF
+AU  - Chen, Wanglin
+AU  - Zhan, Jieyu
+AU  - Ma, Wenjun
+TI  - RFE-KGQA: A GNN-Enhanced Reasoning-Filter-Evaluation Framework for Knowledge Graph Question Answering
+JO  - 2025 IEEE International Conference on Big Data (BigData)
+PY  - 2025
+SP  - 2118â€“2123
+PB  - IEEE
+DO  - 10.1109/bigdata66926.2025.11402308
+UR  - http://dx.doi.org/10.1109/bigdata66926.2025.11402308
+ER  - 
