@@ -24,9 +24,22 @@ Date: 2027-01-01
 | [50] | "Comparing RAG on educational mathematics" Nayab et al. | Not found |
 | [51] | "Expert and learner evaluations for pedagogical quality" Han et al. | Not found |
 
-## Action required in manuscript body
-In-text citations [2][5][15][17][21][22][29][38][50][51] need to be:
-- Either removed from the text
-- Or replaced with a verified alternative
+## In-text citation fixes — COMPLETED (2027-01-01, commit 02479b2)
 
-[2] in-text → replace with [59] (same authors, correct title/DOI)
+All 10 removed references have been cleared from the manuscript body:
+
+| Citation | Paragraphs affected | Action taken |
+|---|---|---|
+| [2] | 13, 29, 31, 107 | Replaced with [59] (Qu et al., correct title/DOI) |
+| [5] | 29 | Citation marker removed; LangChain descriptive sentence kept uncited |
+| [15] | 33 | Full sentence ("MARK applies hybrid BM25-dense retrieval…") removed |
+| [17] | 33 | Full sentence ("KA-RAG combines knowledge graphs…") removed |
+| [21] | Reference list only | No body occurrence — no action needed |
+| [22] | Reference list only | No body occurrence — no action needed |
+| [29] | 34 | Full sentence ("Maurya et al. benchmark LLMs as mathematics tutors…") removed |
+| [38] | Reference list only | No body occurrence — no action needed |
+| [50] | Reference list only | No body occurrence — no action needed |
+| [51] | Reference list only | No body occurrence — no action needed |
+
+The 10 REMOVED entries remain in the reference list marked `[REMOVED — could not be verified…]`.
+Remove these entries entirely (and renumber) before final journal submission.
