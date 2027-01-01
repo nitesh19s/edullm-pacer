@@ -84,7 +84,7 @@ def _load_pipeline():  # type: ignore[no-untyped-def]
     from edullm_pacer.retrieval.faiss_retriever import FaissRetriever
 
     embedder_model = os.getenv(
-        "EDULLM_EMBEDDER_MODEL", "BAAI/bge-large-en-v1.5"
+        "EDULLM_EMBEDDER_MODEL", "sentence-transformers/all-MiniLM-L6-v2"
     )
     embedder = SentenceTransformerEmbedder(model_name=embedder_model)
     chunker = get_chunker(ChunkingStrategy("educational"))
@@ -139,7 +139,7 @@ def _run_model(
     """Run a single model on shared chunks. Returns (answer, latency_ms)."""
     q = Query(query_id="compare", text=query_text)
     prompt = build_rag_prompt(q, chunks)
-    out = generator.generate(prompt, max_tokens=512)
+    out = generator.generate(prompt, max_tokens=2048)
     return out.text, out.latency_ms or 0.0
 
 
