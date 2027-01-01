@@ -1,0 +1,685 @@
+{
+  "existing": [
+    {
+      "num": 1,
+      "authors": "Lewis, P., et al.",
+      "year": 2020,
+      "title": "Retrieval-augmented generation for knowledge-intensive NLP tasks",
+      "venue": "NeurIPS 33",
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.18653/v1/2020.emnlp-main.550"
+    },
+    {
+      "num": 2,
+      "authors": "Qu, C., Tu, Z., & Bao, Z.",
+      "year": 2025,
+      "title": "Does chunking strategy affect RAG performance",
+      "venue": "NAACL 2025",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.17): The Impact of Chunking Strategies on Domain-Specif"
+    },
+    {
+      "num": 3,
+      "authors": "Zhao, J., et al.",
+      "year": 2024,
+      "title": "Meta-chunking: Learning text segmentation via logical perception",
+      "venue": "arXiv:2410.12788",
+      "doi": "10.48550/arxiv.2410.12788",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2410.12788"
+    },
+    {
+      "num": 4,
+      "authors": "Kiss, A., et al.",
+      "year": 2025,
+      "title": "Max-min semantic chunking for RAG",
+      "venue": "Discover Computing",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=0.62), DOI: 10.1007/s10791-025-09638-7",
+      "oa_doi": "10.1007/s10791-025-09638-7"
+    },
+    {
+      "num": 5,
+      "authors": "Latif, E., et al.",
+      "year": 2025,
+      "title": "Recursive semantic chunking",
+      "venue": "ICNLSP 2025",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.16): Comparative Evaluation of Fixed-Size, Recursive, S"
+    },
+    {
+      "num": 6,
+      "authors": "Merola, C., & Singh, J.",
+      "year": 2025,
+      "title": "Reconstructing context: Advanced chunking for RAG",
+      "venue": "arXiv:2504.19754",
+      "doi": "10.48550/arxiv.2504.19754",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2504.19754"
+    },
+    {
+      "num": 7,
+      "authors": "Zhong, Z., et al.",
+      "year": 2025,
+      "title": "Mix-of-granularity for RAG",
+      "venue": "arXiv:2406.00456",
+      "doi": "10.48550/arxiv.2406.00456",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2406.00456"
+    },
+    {
+      "num": 8,
+      "authors": "Sarthi, P., et al.",
+      "year": 2024,
+      "title": "RAPTOR: Recursive abstractive processing for tree-organized retrieval",
+      "venue": "ICLR 2024",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=1.00), DOI: 10.48550/arxiv.2401.18059",
+      "oa_doi": "10.48550/arxiv.2401.18059"
+    },
+    {
+      "num": 9,
+      "authors": "G\u00fcnther, M., et al.",
+      "year": 2024,
+      "title": "Late chunking: Contextual chunk embeddings using long-context embedding models",
+      "venue": "arXiv:2409.04701",
+      "doi": "10.48550/arxiv.2409.04701",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2409.04701"
+    },
+    {
+      "num": 10,
+      "authors": "Gao, Y., et al.",
+      "year": 2024,
+      "title": "Retrieval-augmented generation for large language models: A survey",
+      "venue": "arXiv:2312.10997",
+      "doi": "10.48550/arxiv.2312.10997",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2312.10997"
+    },
+    {
+      "num": 11,
+      "authors": "Fan, W., et al.",
+      "year": 2024,
+      "title": "A survey on RAG meeting LLMs",
+      "venue": "KDD 2024",
+      "doi": "10.1145/3637528.3671470",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.1145/3637528.3671470"
+    },
+    {
+      "num": 12,
+      "authors": "Izacard, G., & Grave, E.",
+      "year": 2021,
+      "title": "Leveraging passage retrieval with generative models for open domain question answering",
+      "venue": "EACL 2021",
+      "doi": "10.18653/v1/2021.eacl-main.74",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.18653/v1/2021.eacl-main.74"
+    },
+    {
+      "num": 13,
+      "authors": "Guu, K., et al.",
+      "year": 2020,
+      "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "venue": "ICML 2020",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=1.00), DOI: 10.48550/arxiv.2002.08909",
+      "oa_doi": "10.48550/arxiv.2002.08909"
+    },
+    {
+      "num": 14,
+      "authors": "Swacha, J., & Gracel, J.",
+      "year": 2025,
+      "title": "Survey of RAG-based educational chatbots",
+      "venue": "Applied Sciences",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.30): Retrieval-Augmented Generation (RAG) Chatbots for "
+    },
+    {
+      "num": 15,
+      "authors": "Lian, W.",
+      "year": 2025,
+      "title": "MARK: Hybrid retrieval for educational RAG",
+      "venue": "arXiv",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.17): RAG-Tutor: Retrieval-Augmented Generation for Accu"
+    },
+    {
+      "num": 16,
+      "authors": "Ma, Y., et al.",
+      "year": 2024,
+      "title": "RAGMan: Per-assignment RAG tutors",
+      "venue": "ICER 2024",
+      "doi": "10.1145/3632620.3671109",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.1145/3632620.3671109"
+    },
+    {
+      "num": 17,
+      "authors": "Li, X., et al.",
+      "year": 2025,
+      "title": "KA-RAG: Knowledge-augmented RAG for education",
+      "venue": "Applied Sciences",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.12): A Survey of Personalization: From RAG to Agent"
+    },
+    {
+      "num": 18,
+      "authors": "Cabras, A., et al.",
+      "year": 2025,
+      "title": "Educational RAG in institutional deployment",
+      "venue": "IP&M 62(3)",
+      "doi": "10.1016/j.ipm.2024.103956",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.1016/j.ipm.2024.103956"
+    },
+    {
+      "num": 19,
+      "authors": "Yang, L., et al.",
+      "year": 2024,
+      "title": "Graphusion: A RAG framework for knowledge graph construction",
+      "venue": "WWW 2025",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=0.67), DOI: 10.1145/3701716.3717821",
+      "oa_doi": "10.1145/3701716.3717821"
+    },
+    {
+      "num": 20,
+      "authors": "EduScopeQA.",
+      "year": 2025,
+      "title": "EduScopeQA: Benchmarking vector and graph RAG",
+      "venue": "arXiv:2509.07846",
+      "doi": "10.48550/arxiv.2509.07846",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2509.07846"
+    },
+    {
+      "num": 21,
+      "authors": "Alakrot, A., et al.",
+      "year": 2025,
+      "title": "Trustworthy RAG for higher education",
+      "venue": "Data & Policy",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.15): Enlarged Education \u2013 Exploring the Use of Generati"
+    },
+    {
+      "num": 22,
+      "authors": "Alabdulatif, A., et al.",
+      "year": 2025,
+      "title": "FAISS-Ollama for curriculum-aligned SQL support",
+      "venue": "JAIT",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.09): Deep research agentic framework for mitigating bia"
+    },
+    {
+      "num": 23,
+      "authors": "Zhong, K., et al.",
+      "year": 2025,
+      "title": "Evaluating simulated teaching audio using RAG",
+      "venue": "Scientific Reports 15",
+      "doi": "10.1038/s41598-025-85907-1",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.1038/s41598-025-85907-1"
+    },
+    {
+      "num": 24,
+      "authors": "Es, S., et al.",
+      "year": 2024,
+      "title": "RAGAS: Automated evaluation of RAG",
+      "venue": "EACL 2024",
+      "doi": "10.18653/v1/2024.eacl-demo.16",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.18653/v1/2024.eacl-demo.16"
+    },
+    {
+      "num": 25,
+      "authors": "Liu, Y., et al.",
+      "year": 2023,
+      "title": "G-Eval: NLG evaluation using GPT-4 with better human alignment",
+      "venue": "EMNLP 2023",
+      "doi": "10.18653/v1/2023.emnlp-main.153",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.18653/v1/2023.emnlp-main.153"
+    },
+    {
+      "num": 26,
+      "authors": "Saad-Falcon, J., et al.",
+      "year": 2024,
+      "title": "ARES: An automated evaluation framework for RAG systems",
+      "venue": "NAACL 2024",
+      "doi": "10.18653/v1/2024.naacl-long.20",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.18653/v1/2024.naacl-long.20"
+    },
+    {
+      "num": 27,
+      "authors": "Zheng, L., et al.",
+      "year": 2023,
+      "title": "Judging LLM-as-a-judge with MT-bench and chatbot arena",
+      "venue": "NeurIPS 2023",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=1.00), DOI: 10.52202/075280-2020",
+      "oa_doi": "10.52202/075280-2020"
+    },
+    {
+      "num": 28,
+      "authors": "Yang, X., et al.",
+      "year": 2024,
+      "title": "CRAG: Corrective retrieval augmented generation",
+      "venue": "NeurIPS 2024",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=0.80), DOI: 10.18653/2026.findings-aacl.151",
+      "oa_doi": "10.18653/2026.findings-aacl.151"
+    },
+    {
+      "num": 29,
+      "authors": "Maurya, C., et al.",
+      "year": 2025,
+      "title": "MRBench: Multilingual RAG benchmark",
+      "venue": "NAACL 2025",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.00): TRUSTWORTHY OFFLINE ARTIFICIAL INTELLIGENCE TUTORS"
+    },
+    {
+      "num": 30,
+      "authors": "Scaria, N., et al.",
+      "year": 2024,
+      "title": "Automated question generation at Bloom levels",
+      "venue": "AIED 2024",
+      "doi": "10.1007/978-3-031-64302-6_20",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.1007/978-3-031-64302-6_20"
+    },
+    {
+      "num": 31,
+      "authors": "Devlin, J., et al.",
+      "year": 2019,
+      "title": "BERT: Pre-training of deep bidirectional transformers",
+      "venue": "NAACL 2019",
+      "doi": "10.18653/v1/n19-1423",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.18653/v1/n19-1423"
+    },
+    {
+      "num": 32,
+      "authors": "Reimers, N., & Gurevych, I.",
+      "year": 2019,
+      "title": "Sentence-BERT: Sentence embeddings using siamese BERT-networks",
+      "venue": "EMNLP 2019",
+      "doi": "10.18653/v1/d19-1410",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.18653/v1/d19-1410"
+    },
+    {
+      "num": 33,
+      "authors": "Douze, M., et al.",
+      "year": 2024,
+      "title": "The Faiss library",
+      "venue": "arXiv:2401.08281",
+      "doi": "10.48550/arxiv.2401.08281",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2401.08281"
+    },
+    {
+      "num": 34,
+      "authors": "Xiao, S., et al.",
+      "year": 2023,
+      "title": "C-Pack: Packaged resources to advance general Chinese embedding",
+      "venue": "arXiv:2309.07597",
+      "doi": "10.48550/arxiv.2309.07597",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2309.07597"
+    },
+    {
+      "num": 35,
+      "authors": "Anderson, L. W., & Krathwohl, D. R.",
+      "year": 2001,
+      "title": "A taxonomy for learning, teaching, and assessing",
+      "venue": "Longman",
+      "doi": "",
+      "status": "UNVERIFIABLE",
+      "note": "Grey literature / book \u2014 cannot verify via API"
+    },
+    {
+      "num": 36,
+      "authors": "Huber, T., & Niklaus, C.",
+      "year": 2025,
+      "title": "Can LLMs assess Bloom taxonomy levels of learning objectives",
+      "venue": "COLING 2025",
+      "doi": "10.18653/v1/2025.coling-main.534",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.18653/v1/2025.coling-main.534"
+    },
+    {
+      "num": 37,
+      "authors": "Yang, L., et al.",
+      "year": 2024,
+      "title": "Graphusion: RAG for knowledge graph construction from free text",
+      "venue": "arXiv:2410.17600",
+      "doi": "10.48550/arxiv.2410.17600",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2410.17600"
+    },
+    {
+      "num": 38,
+      "authors": "He, X., et al.",
+      "year": 2024,
+      "title": "Knowledge graph-augmented LLMs for textbook question answering",
+      "venue": "ACML 2024",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.29): Extending TriRAG for Advancing Retrieval-Augmented"
+    },
+    {
+      "num": 39,
+      "authors": "Ilkou, E.",
+      "year": 2022,
+      "title": "Personal knowledge graphs: A research agenda",
+      "venue": "The Web Conference 2022",
+      "doi": "10.1145/3487553.3524252",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.1145/3487553.3524252"
+    },
+    {
+      "num": 40,
+      "authors": "Sharma, A., et al.",
+      "year": 2024,
+      "title": "OG-RAG: Ontology-grounded RAG for LLM responses",
+      "venue": "EMNLP 2024",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.38): OG-RAG: Ontology-grounded retrieval-augmented gene"
+    },
+    {
+      "num": 41,
+      "authors": "Ministry of Electronics & IT.",
+      "year": 2023,
+      "title": "Digital Personal Data Protection Act 2023",
+      "venue": "Gazette of India",
+      "doi": "",
+      "status": "UNVERIFIABLE",
+      "note": "Grey literature / book \u2014 cannot verify via API"
+    },
+    {
+      "num": 42,
+      "authors": "Ministry of Education, India.",
+      "year": 2020,
+      "title": "National Education Policy 2020",
+      "venue": "MoE",
+      "doi": "",
+      "status": "UNVERIFIABLE",
+      "note": "Grey literature / book \u2014 cannot verify via API"
+    },
+    {
+      "num": 43,
+      "authors": "CBSE.",
+      "year": 2026,
+      "title": "AI curriculum framework for Classes 3-12 (Draft)",
+      "venue": "CBSE",
+      "doi": "",
+      "status": "UNVERIFIABLE",
+      "note": "Grey literature / book \u2014 cannot verify via API"
+    },
+    {
+      "num": 44,
+      "authors": "Koga, T., et al.",
+      "year": 2024,
+      "title": "Selective differential privacy for language model training",
+      "venue": "ACL Findings 2024",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=0.71), DOI: 10.18653/v1/2022.naacl-main.205",
+      "oa_doi": "10.18653/v1/2022.naacl-main.205"
+    },
+    {
+      "num": 45,
+      "authors": "Bhutoria, A.",
+      "year": 2022,
+      "title": "Personalized education and artificial intelligence in the United States, China, and India",
+      "venue": "Computers & Education: AI 3",
+      "doi": "10.1016/j.caeai.2022.100068",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.1016/j.caeai.2022.100068"
+    },
+    {
+      "num": 46,
+      "authors": "Wei, X., et al.",
+      "year": 2021,
+      "title": "Personalized learning resource recommendation method based on dynamic collaborative filtering",
+      "venue": "Frontiers in Psychology",
+      "doi": "10.3389/fpsyg.2021.666356",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.3389/fpsyg.2021.666356"
+    },
+    {
+      "num": 47,
+      "authors": "Dong, Z., et al.",
+      "year": 2023,
+      "title": "A survey on long text modelling with transformers",
+      "venue": "arXiv:2302.14502",
+      "doi": "10.48550/arxiv.2302.14502",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2302.14502"
+    },
+    {
+      "num": 48,
+      "authors": "Johnson, J., et al.",
+      "year": 2019,
+      "title": "Billion-scale similarity search with GPUs",
+      "venue": "IEEE Trans. Big Data 7(3)",
+      "doi": "10.1109/tbdata.2019.2921572",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.1109/tbdata.2019.2921572"
+    },
+    {
+      "num": 49,
+      "authors": "Huang, Y., et al.",
+      "year": 2025,
+      "title": "RAG for educational applications: A systematic survey",
+      "venue": "Computers & Education: AI",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=0.62), DOI: 10.1016/j.caeai.2025.100417",
+      "oa_doi": "10.1016/j.caeai.2025.100417"
+    },
+    {
+      "num": 50,
+      "authors": "Nayab, S., et al.",
+      "year": 2025,
+      "title": "Comparing RAG approaches for educational mathematics",
+      "venue": "arXiv",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.15): A Comparative Study of Standalone LLM Generation a"
+    },
+    {
+      "num": 51,
+      "authors": "Han, J., et al.",
+      "year": 2024,
+      "title": "Expert and learner evaluations for pedagogical quality",
+      "venue": "EMNLP 2024",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.09): Is My MOOC Learner-Centric? A Framework for Format"
+    },
+    {
+      "num": 52,
+      "authors": "Scaria, N., et al.",
+      "year": 2024,
+      "title": "Automated Bloom-level question generation (extended)",
+      "venue": "arXiv:2408.04394",
+      "doi": "10.48550/arxiv.2408.04394",
+      "status": "VERIFIED",
+      "note": "DOI present: 10.48550/arxiv.2408.04394"
+    },
+    {
+      "num": 53,
+      "authors": "Xu, J., et al.",
+      "year": 2025,
+      "title": "MEGA-RAG: Hallucination mitigation in medical RAG",
+      "venue": "Frontiers Public Health",
+      "doi": "",
+      "status": "SUSPECT",
+      "note": "Best OA match too different (sim=0.11): MEGA-RAG: a retrieval-augmented generation framewo"
+    },
+    {
+      "num": 54,
+      "authors": "Zhao, H., et al.",
+      "year": 2025,
+      "title": "Survey on hallucination in large language models",
+      "venue": "Preprints.org 202510.0540",
+      "doi": "",
+      "status": "VERIFIED",
+      "note": "Found in OpenAlex (sim=0.50), DOI: 10.1145/3703155",
+      "oa_doi": "10.1145/3703155"
+    },
+    {
+      "num": 55,
+      "authors": "CIET-NCERT.",
+      "year": 2024,
+      "title": "AI in Education: Training documentation",
+      "venue": "NCERT, New Delhi",
+      "doi": "",
+      "status": "UNVERIFIABLE",
+      "note": "Grey literature / book \u2014 cannot verify via API"
+    }
+  ],
+  "new_candidates": [
+    {
+      "title": "The Matthews Correlation Coefficient (MCC) is More Informative Than Cohen\u2019s Kappa and Brier Score in Binary Classification Assessment",
+      "authors": "Davide Chicco; Matthijs J. Warrens; Giuseppe Jurman",
+      "year": "2021",
+      "doi": "10.1109/access.2021.3084050",
+      "doi_url": "https://doi.org/10.1109/access.2021.3084050",
+      "venue": "IEEE Access",
+      "citations": 614,
+      "open_access": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09440903.pdf"
+    },
+    {
+      "title": "Inter-Rater Reliability Methods in Qualitative Case Study Research",
+      "authors": "Rosanna Cole",
+      "year": "2023",
+      "doi": "10.1177/00491241231156971",
+      "doi_url": "https://doi.org/10.1177/00491241231156971",
+      "venue": "Sociological Methods & Research",
+      "citations": 491,
+      "open_access": "https://doi.org/10.1177/00491241231156971"
+    },
+    {
+      "title": "Kappa statistic considerations in evaluating inter-rater reliability between two raters: which, when and context matters",
+      "authors": "Ming Li; Qian Gao; Tianfei Yu",
+      "year": "2023",
+      "doi": "10.1186/s12885-023-11325-z",
+      "doi_url": "https://doi.org/10.1186/s12885-023-11325-z",
+      "venue": "BMC Cancer",
+      "citations": 334,
+      "open_access": "https://bmccancer.biomedcentral.com/counter/pdf/10.1186/s12885-023-11325-z"
+    },
+    {
+      "title": "Is Semantic Chunking Worth the Computational Cost?",
+      "authors": "Renyi Qu; Ruixuan Tu; Forrest Sheng Bao",
+      "year": "2025",
+      "doi": "10.18653/v1/2025.findings-naacl.114",
+      "doi_url": "https://doi.org/10.18653/v1/2025.findings-naacl.114",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "citations": 222,
+      "open_access": "https://aclanthology.org/2025.findings-naacl.114.pdf"
+    },
+    {
+      "title": "The effects of segmentation on cognitive load, vocabulary learning and retention, and reading comprehension in a multimedia learning environment",
+      "authors": "Dongyang Liu",
+      "year": "2024",
+      "doi": "10.1186/s40359-023-01489-5",
+      "doi_url": "https://doi.org/10.1186/s40359-023-01489-5",
+      "venue": "BMC Psychology",
+      "citations": 172,
+      "open_access": "https://bmcpsychology.biomedcentral.com/counter/pdf/10.1186/s40359-023-01489-5"
+    },
+    {
+      "title": "Rethinking Chunk Size For Long-Document Retrieval: A Multi-Dataset Analysis",
+      "authors": "Sinchana Ramakanth Bhat; Max Rudat; Jannis Spiekermann; Nicolas Flores-Herr",
+      "year": "2025",
+      "doi": "10.24406/publica-6290",
+      "doi_url": "https://doi.org/10.24406/publica-6290",
+      "venue": "arXiv",
+      "citations": 101,
+      "open_access": "https://arxiv.org/pdf/2505.21700"
+    },
+    {
+      "title": "Leveraging generative AI for course learning outcome categorization using Bloom's taxonomy",
+      "authors": "Omaima Almatrafi; Aditya Johri",
+      "year": "2025",
+      "doi": "10.1016/j.caeai.2025.100404",
+      "doi_url": "https://doi.org/10.1016/j.caeai.2025.100404",
+      "venue": "Computers and Education: Artificial Intelligence",
+      "citations": 68,
+      "open_access": "https://www.sciencedirect.com/science/article/pii/S2666920X2500044X/pdf"
+    },
+    {
+      "title": "Facilitating learning in immersive virtual reality: Segmentation, summarizing, both or none?",
+      "authors": "Sara Klingenberg; Rachel Fischer; Ingo Zettler; Guido Makransky",
+      "year": "2022",
+      "doi": "10.1111/jcal.12741",
+      "doi_url": "https://doi.org/10.1111/jcal.12741",
+      "venue": "Journal of Computer Assisted Learning",
+      "citations": 68,
+      "open_access": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jcal.12741"
+    },
+    {
+      "title": "Examining Bloom\u2019s Taxonomy in Multiple Choice Questions: Students\u2019 Approach to Questions",
+      "authors": "J. Stringer; S. Santen; Eun D Lee; M. Rawls; Jean M. Bailey et al.",
+      "year": "2021",
+      "doi": "10.1007/s40670-021-01305-y",
+      "doi_url": "https://doi.org/10.1007/s40670-021-01305-y",
+      "venue": "The journal of the International Association of Medical Science Educators : JIAMSE",
+      "citations": 66,
+      "open_access": "https://link.springer.com/content/pdf/10.1007/s40670-021-01305-y.pdf"
+    },
+    {
+      "title": "Cross-replication Reliability - An Empirical Approach to Interpreting Inter-rater Reliability",
+      "authors": "Ka Wong; Praveen K. Paritosh; Lora M. Aroyo",
+      "year": "2021",
+      "doi": "10.18653/v1/2021.acl-long.548",
+      "doi_url": "https://doi.org/10.18653/v1/2021.acl-long.548",
+      "venue": "",
+      "citations": 65,
+      "open_access": "https://aclanthology.org/2021.acl-long.548.pdf"
+    },
+    {
+      "title": "Assessing AI-Generated Questions\u2019 Alignment with Cognitive Frameworks in Educational Assessment",
+      "authors": "Antoun Yaacoub; J\u00e9r\u00f4me Da-Rugna; Zainab Assaghir",
+      "year": "2025",
+      "doi": "10.7763/ijcte.2025.v17.1374",
+      "doi_url": "https://doi.org/10.7763/ijcte.2025.v17.1374",
+      "venue": "International Journal of Computer Theory and Engineering",
+      "citations": 47,
+      "open_access": "https://www.ijcte.org/vol17/IJCTE-V17N3-1374.pdf"
+    },
+    {
+      "title": "Enhancing Retrieval Augmented Generation with Hierarchical Text Segmentation Chunking",
+      "authors": "Hai-Toan Nguyen; Tien-Dat Nguyen; Viet-Ha Nguyen",
+      "year": "2025",
+      "doi": "10.1007/978-981-96-4288-5_17",
+      "doi_url": "https://doi.org/10.1007/978-981-96-4288-5_17",
+      "venue": "Communications in Computer and Information Science",
+      "citations": 36,
+      "open_access": ""
+    }
+  ]
+}
